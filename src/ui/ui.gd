@@ -104,6 +104,13 @@ static func button(text: String, kind := "primary", min_size := Vector2(0, MIN_T
 	return b
 
 
+## Uniform scale that makes a `design` sized area cover `area` completely (1 when the area is empty, e.g. headless).
+static func cover_scale(area: Vector2, design: Vector2) -> float:
+	if area.x <= 0.0 or area.y <= 0.0:
+		return 1.0
+	return maxf(area.x / design.x, area.y / design.y)
+
+
 ## Dresses `b` with the painted frame `id` (normal / hover / pressed / disabled); false (unchanged) when the art is missing.
 static func skin_button(b: Button, id: String, corner: float, pad := Vector2(10, 4), disabled_id := "") -> bool:
 	var n := NineStyle.make(id, corner, pad)

@@ -642,6 +642,22 @@
       "kind": "image",
       "path": "assets/images/ui/photo2.png"
     },
+    "photo3": {
+      "category": "image",
+      "frame_h": 1200,
+      "frame_w": 896,
+      "id": "photo3",
+      "kind": "image",
+      "path": "assets/images/ui/photo3.png"
+    },
+    "photo4": {
+      "category": "image",
+      "frame_h": 1024,
+      "frame_w": 1024,
+      "id": "photo4",
+      "kind": "image",
+      "path": "assets/images/ui/photo4.png"
+    },
     "play_en": {
       "category": "image",
       "frame_h": 653,

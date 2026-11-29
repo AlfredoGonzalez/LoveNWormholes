@@ -6,7 +6,7 @@ func _initialize() -> void:
 	await process_frame
 	var Game = root.get_node("Game")
 	DirAccess.make_dir_recursive_absolute("res://build/shots")
-	root.size = Vector2i(540, 960)
+	root.size = Vector2i(540, int(OS.get_environment("LNW_SHOT_H")) if OS.get_environment("LNW_SHOT_H") != "" else 960)   # LNW_SHOT_H=1170 tests a tall phone
 	Game.boot("user://shots_save.json")
 	Game.save.delete_all()
 	Game.boot("user://shots_save.json")

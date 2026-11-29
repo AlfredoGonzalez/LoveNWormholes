@@ -57,9 +57,9 @@ func test_photo_overlay_opens_and_closes() -> void:
 	if s.photo_nodes.is_empty():
 		_drop(s)
 		return   # art not imported in this environment
-	s.show_photo("photo1", "house.photo1")
+	s.show_photo("photo3", "house.photo3")
 	assert_true(s.overlay != null and is_instance_valid(s.overlay))
-	assert_eq((s.overlay.find_child("photo_caption", true, false) as Label).text, "Our favorite spot in the garden.")
+	assert_eq((s.overlay.find_child("photo_caption", true, false) as Label).text, "A stroll with the castle in the background.")
 	s.back()   # Back closes the photo first
 	assert_true(s.overlay == null)
 	assert_eq(r[1].calls.size(), 0)

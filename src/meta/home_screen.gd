@@ -41,6 +41,7 @@ const HINT_PX := 100.0
 
 var play_button: Button
 var settings_button: Button
+var static_stage: Control    # fixed-background scene (bg, house, Squirmy), scaled to cover the screen
 var daily_button: Button
 var daily_badge: Label
 var nav_buttons := {}          # nav id -> Button
@@ -180,7 +181,14 @@ func _build_static() -> bool:
 	bg.size = size
 	bg.position = (SCREEN - size) * 0.5
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	add_child(bg)
+	# everything of the scene lives in a 540 x 960 stage scaled to cover the real (maybe taller) screen
+	static_stage = Control.new()
+	static_stage.name = "stage"
+	static_stage.size = SCREEN
+	static_stage.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(static_stage)
+	resized.connect(_fit_static_stage)
+	static_stage.add_child(bg)
 	var path_y := SCREEN.y * STATIC_PATH_FRAC
 	var bt := SpriteFactory.texture_of("home_burrow")
 	var burrow: Control
@@ -199,9 +207,18 @@ func _build_static() -> bool:
 		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
 				or (e is InputEventScreenTouch and e.pressed):
 			_open_house())
-	add_child(burrow)
-	_spawn_squirmy(self, Vector2(SCREEN.x * STATIC_SQUIRMY_X, path_y), SCREEN.x * STATIC_SQUIRMY_W / SQUIRMY_VISIBLE_W)
+	static_stage.add_child(burrow)
+	_spawn_squirmy(static_stage, Vector2(SCREEN.x * STATIC_SQUIRMY_X, path_y), SCREEN.x * STATIC_SQUIRMY_W / SQUIRMY_VISIBLE_W)
+	_fit_static_stage()
 	return true
+
+
+func _fit_static_stage() -> void:
+	if static_stage == null:
+		return
+	var k := UI.cover_scale(size, SCREEN)
+	static_stage.scale = Vector2(k, k)
+	static_stage.position = (size - SCREEN * k) * 0.5 if size.x > 0.0 and size.y > 0.0 else Vector2.ZERO
 
 
 func _open_house() -> void:

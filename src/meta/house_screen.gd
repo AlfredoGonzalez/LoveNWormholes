@@ -18,14 +18,15 @@ const BED_W := 250.0
 const RUG_CX := 423.0
 const RUG_BOTTOM := 920.0
 const RUG_W := 360.0
-const TABLE_CX := 477.0
-const TABLE_BOTTOM := 809.0
+const TABLE_CX := 423.0       # centred on the rug
+const TABLE_BOTTOM := 832.0
 const TABLE_W := 120.0
-# Photos: id, centre, width (about 35 % larger than the first mock)
+# Photos hang in the empty frame art: id, centre, frame width, tilt in degrees
 const PHOTOS := [
-	{"id": "photo1", "cx": 121.0, "cy": 436.0, "w": 76.0, "caption": "house.photo1"},
-	{"id": "photo2", "cx": 401.0, "cy": 372.0, "w": 76.0, "caption": "house.photo2"},
+	{"id": "photo3", "cx": 121.0, "cy": 436.0, "w": 92.0, "rot": -3.0, "caption": "house.photo3"},
+	{"id": "photo4", "cx": 401.0, "cy": 372.0, "w": 92.0, "rot": 4.0, "caption": "house.photo4"},
 ]
+const FRAME_INNER := Rect2(0.075, 0.075, 0.85, 0.85)   # where the picture sits inside house_frame (fractions)
 const NICHE_X0 := 0.115      # first niche centre / shelf width
 const NICHE_DX := 0.1925     # distance between niches / shelf width
 
@@ -33,6 +34,7 @@ var back_button: Button
 var photo_nodes := {}        # photo id -> Control
 var shard_icons: Array = []  # lit shards on the shelf, in niche order
 var overlay: Control = null
+var stage: Control          # the 540 x 960 design area, scaled to cover the real screen
 var _glow: TextureRect
 var _built := false
 
@@ -45,6 +47,12 @@ func ensure_built() -> void:
 	if _built:
 		return
 	_built = true
+	stage = Control.new()
+	stage.name = "stage"
+	stage.size = SCREEN
+	stage.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(stage)
+	resized.connect(_fit_stage)
 	var t := SpriteFactory.texture_of(BG)
 	if t != null:
 		var sc := maxf(SCREEN.x / float(t.get_width()), SCREEN.y / float(t.get_height()))
@@ -57,9 +65,11 @@ func ensure_built() -> void:
 		bg.size = size
 		bg.position = (SCREEN - size) * 0.5
 		bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		add_child(bg)
+		stage.add_child(bg)
 	else:
-		add_child(UI.background(Color("8B5E3C")))
+		var flat := UI.background(Color("8B5E3C"))
+		flat.size = SCREEN
+		stage.add_child(flat)
 	_place("house_rug", Vector2(RUG_CX, RUG_BOTTOM), RUG_W, true)
 	_place("house_bed", Vector2(BED_X + BED_W * 0.5, BED_BOTTOM), BED_W, true)
 	_place("house_table", Vector2(TABLE_CX, TABLE_BOTTOM), TABLE_W, true)
@@ -68,6 +78,16 @@ func ensure_built() -> void:
 		_build_photo(p)
 	_build_lamp()
 	_build_top()
+	_fit_stage()
+
+
+## The design area covers the whole screen (tall phones show more height, nothing is left grey).
+func _fit_stage() -> void:
+	if stage == null:
+		return
+	var k := UI.cover_scale(size, SCREEN)
+	stage.scale = Vector2(k, k)
+	stage.position = (size - SCREEN * k) * 0.5 if size.x > 0.0 and size.y > 0.0 else Vector2.ZERO
 
 
 ## Adds the art `id` at `anchor` (bottom-centre when `bottom`, top-centre otherwise), `w` px wide. Null when missing.
@@ -80,7 +100,7 @@ func _place(id: String, anchor: Vector2, w: float, bottom: bool) -> TextureRect:
 	r.name = id
 	r.position = Vector2(anchor.x - w * 0.5, anchor.y - (h if bottom else 0.0))
 	r.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	add_child(r)
+	stage.add_child(r)
 	return r
 
 
@@ -109,7 +129,7 @@ func _build_shelf() -> void:
 		var cy := shelf.position.y + shelf.size.y * 0.5
 		s.position = Vector2(cx - 19.0, cy - 19.0)
 		s.modulate = Color.WHITE if i < earned else Color(1, 1, 1, 0.16)
-		add_child(s)
+		stage.add_child(s)
 		if i < earned:
 			shard_icons.append(s)
 
@@ -118,21 +138,38 @@ func _build_photo(p: Dictionary) -> void:
 	var tex := SpriteFactory.texture_of(str(p["id"]))
 	if tex == null:
 		return
+	var ftex := SpriteFactory.texture_of("house_frame")
 	var w := float(p["w"])
-	var h := w * float(tex.get_height()) / float(tex.get_width())
-	var r := SpriteFactory.rect_of(tex, Vector2(w, h))
-	r.name = str(p["id"])
-	r.position = Vector2(float(p["cx"]) - w * 0.5, float(p["cy"]) - h * 0.5)
-	r.mouse_filter = Control.MOUSE_FILTER_STOP
-	r.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	var h := w * (float(ftex.get_height()) / float(ftex.get_width()) if ftex != null else 1.3)
+	var holder := Control.new()
+	holder.name = str(p["id"])
+	holder.size = Vector2(w, h)
+	holder.position = Vector2(float(p["cx"]) - w * 0.5, float(p["cy"]) - h * 0.5)
+	holder.pivot_offset = holder.size * 0.5
+	holder.rotation_degrees = float(p.get("rot", 0.0))
+	holder.mouse_filter = Control.MOUSE_FILTER_STOP
+	holder.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	var pic := TextureRect.new()   # the picture, cropped to fill the inside of the frame
+	pic.texture = tex
+	pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	pic.position = Vector2(FRAME_INNER.position.x * w, FRAME_INNER.position.y * h)
+	pic.size = Vector2(FRAME_INNER.size.x * w, FRAME_INNER.size.y * h)
+	pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	if ftex != null:   # the frame art has a solid cream inside, so it goes first and the picture over it
+		var fr := SpriteFactory.rect_of(ftex, Vector2(w, h))
+		fr.stretch_mode = TextureRect.STRETCH_SCALE
+		fr.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		holder.add_child(fr)
+	holder.add_child(pic)
 	var key: String = str(p["caption"])
 	var id: String = str(p["id"])
-	r.gui_input.connect(func(e: InputEvent):
+	holder.gui_input.connect(func(e: InputEvent):
 		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
 				or (e is InputEventScreenTouch and e.pressed):
 			show_photo(id, key))
-	add_child(r)
-	photo_nodes[id] = r
+	stage.add_child(holder)
+	photo_nodes[id] = holder
 
 
 ## Big view of a photo with its caption; any tap closes it.
@@ -151,20 +188,22 @@ func show_photo(id: String, caption_key: String) -> void:
 	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
 	dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	overlay.add_child(dim)
-	var w := 400.0
+	var area := size if size.x > 0.0 and size.y > 0.0 else SCREEN
+	var w := minf(400.0, area.x - 40.0)
 	var h := w * float(tex.get_height()) / float(tex.get_width())
+	var top := maxf(60.0, (area.y - h - 140.0) * 0.4)
 	var big := SpriteFactory.rect_of(tex, Vector2(w, h))
 	big.name = "photo_big"
-	big.position = Vector2((SCREEN.x - w) * 0.5, 150.0)
+	big.position = Vector2((area.x - w) * 0.5, top)
 	overlay.add_child(big)
 	var cap := UI.label(Game.t(caption_key), 24, Color("FFF7E6"), HORIZONTAL_ALIGNMENT_CENTER)
 	cap.name = "photo_caption"
-	cap.position = Vector2(40.0, 150.0 + h + 18.0)
-	cap.size = Vector2(SCREEN.x - 80.0, 80.0)
+	cap.position = Vector2(40.0, top + h + 18.0)
+	cap.size = Vector2(area.x - 80.0, 80.0)
 	overlay.add_child(cap)
 	var hint := UI.label(Game.t("house.tap_close"), 16, Color("D9CDB4"), HORIZONTAL_ALIGNMENT_CENTER)
-	hint.position = Vector2(40.0, SCREEN.y - 90.0)
-	hint.size = Vector2(SCREEN.x - 80.0, 30.0)
+	hint.position = Vector2(40.0, area.y - 90.0)
+	hint.size = Vector2(area.x - 80.0, 30.0)
 	overlay.add_child(hint)
 	overlay.gui_input.connect(func(e: InputEvent):
 		if (e is InputEventMouseButton and e.pressed) or (e is InputEventScreenTouch and e.pressed):
@@ -200,11 +239,12 @@ func _build_lamp() -> void:
 	_glow.size = Vector2(420, 420)
 	_glow.position = Vector2(LAMP_CX - 210.0, lamp.position.y + lamp.size.y * 0.62 - 210.0)
 	_glow.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_glow.pivot_offset = _glow.size * 0.5
 	var mat := CanvasItemMaterial.new()
 	mat.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
 	_glow.material = mat
-	add_child(_glow)
-	move_child(_glow, lamp.get_index())
+	stage.add_child(_glow)
+	stage.move_child(_glow, lamp.get_index())
 	if DisplayServer.get_name() != "headless":
 		var tw := _glow.create_tween().bind_node(_glow).set_loops()
 		tw.tween_property(_glow, "modulate:a", 0.75, 1.3).set_trans(Tween.TRANS_SINE)
