@@ -160,6 +160,14 @@
       "kind": "image",
       "path": "assets/images/backgrounds/bg_home_static.jpg"
     },
+    "bg_house": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "bg_house",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_house.jpg"
+    },
     "e1_ant_clubber": {
       "anims": {
         "attack": {
@@ -268,8 +276,8 @@
     },
     "home_burrow": {
       "category": "image",
-      "frame_h": 480,
-      "frame_w": 855,
+      "frame_h": 896,
+      "frame_w": 1200,
       "id": "home_burrow",
       "kind": "image",
       "path": "assets/images/home/home_burrow.png"
@@ -313,6 +321,54 @@
       "id": "home_sky",
       "kind": "image",
       "path": "assets/images/home/home_sky.jpg"
+    },
+    "house_bed": {
+      "category": "image",
+      "frame_h": 449,
+      "frame_w": 711,
+      "id": "house_bed",
+      "kind": "image",
+      "path": "assets/images/ui/house_bed.png"
+    },
+    "house_frame": {
+      "category": "image",
+      "frame_h": 720,
+      "frame_w": 549,
+      "id": "house_frame",
+      "kind": "image",
+      "path": "assets/images/ui/house_frame.png"
+    },
+    "house_lamp": {
+      "category": "image",
+      "frame_h": 682,
+      "frame_w": 422,
+      "id": "house_lamp",
+      "kind": "image",
+      "path": "assets/images/ui/house_lamp.png"
+    },
+    "house_rug": {
+      "category": "image",
+      "frame_h": 546,
+      "frame_w": 850,
+      "id": "house_rug",
+      "kind": "image",
+      "path": "assets/images/ui/house_rug.png"
+    },
+    "house_shelf": {
+      "category": "image",
+      "frame_h": 297,
+      "frame_w": 910,
+      "id": "house_shelf",
+      "kind": "image",
+      "path": "assets/images/ui/house_shelf.png"
+    },
+    "house_table": {
+      "category": "image",
+      "frame_h": 587,
+      "frame_w": 556,
+      "id": "house_table",
+      "kind": "image",
+      "path": "assets/images/ui/house_table.png"
     },
     "icon_capsule": {
       "category": "icon",
