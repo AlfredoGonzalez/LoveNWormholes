@@ -201,6 +201,24 @@ def white_to_alpha(img, tol=14):
     return res
 
 
+def clear_white_band(img, tol=14):
+    """The 'empty' middle band of a foreground overlay sometimes comes out plain white instead of magenta: cut every
+    near-white area connected to the left, right or centre of the band (white details inside leaves stay)."""
+    rgba = img.convert("RGBA")
+    w, h = rgba.size
+    px = np.asarray(rgba).astype(np.int16)
+    near_white = (px[..., :3].min(axis=2) >= 255 - tol) & (px[..., 3] > 0)
+    flood = Image.fromarray((near_white * 255).astype(np.uint8)).copy()
+    for pt in ((0, h // 2), (w - 1, h // 2), (w // 2, h // 2), (w // 4, h // 2), (3 * w // 4, h // 2)):
+        if flood.getpixel(pt) == 255:
+            ImageDraw.floodfill(flood, pt, 128, thresh=0)
+    cut = np.asarray(flood) == 128
+    cut = np.asarray(Image.fromarray((cut * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 0   # swallow the pale rim
+    arr = np.asarray(rgba).copy()
+    arr[cut, 3] = 0
+    return Image.fromarray(arr, "RGBA")
+
+
 def alpha_bbox(img):
     return img.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
 
@@ -316,6 +334,8 @@ def process_image(src, out, sid, rel):
         mag = float(((arr[..., 0] > 200) & (arr[..., 1] < 90) & (arr[..., 2] > 200)).mean())
         if mag > 0.02 or sid.startswith(("ui_", "house_", "photo")) or layer:
             img = despill_magenta(remove_key(img.convert("RGB"), (255, 0, 255), t0=95.0, t1=175.0))
+            if layer and layer.group(1) == "front":
+                img = clear_white_band(img)
         else:
             img = white_to_alpha(img)
             box = alpha_bbox(img)

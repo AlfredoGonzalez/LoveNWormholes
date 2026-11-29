@@ -175,3 +175,16 @@ def test_battle_layers_keep_canvas_and_alpha(tmp_path):
     out = Image.open(tmp_path / sp["bg_era1_mid"]["path"])
     assert out.mode == "RGBA" and out.size == (1600, 900) and out.getpixel((10, 10))[3] == 0 and out.getpixel((10, 800))[3] == 255
     assert sp["bg_era1_sky"]["path"].endswith("backgrounds/bg_era1_sky.jpg")
+
+
+def test_front_layer_white_band_is_cut(tmp_path):
+    (tmp_path / "art-inbox").mkdir()
+    (tmp_path / "assets").mkdir()
+    img = Image.new("RGB", (800, 450), (255, 0, 255))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 150, 799, 330], fill=(255, 255, 255))     # the "empty" band drawn white
+    d.ellipse([20, 20, 120, 100], fill=(40, 120, 50))         # a leaf up top
+    img.save(tmp_path / "art-inbox" / "bg_era1_front.png")
+    sp = run(tmp_path)["sprites"]
+    out = Image.open(tmp_path / sp["bg_era1_front"]["path"])
+    assert out.getpixel((400, 240))[3] == 0 and out.getpixel((70, 60))[3] == 255

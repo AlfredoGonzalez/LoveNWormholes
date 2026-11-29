@@ -144,6 +144,46 @@
       "kind": "image",
       "path": "assets/images/backgrounds/bg_era1.jpg"
     },
+    "bg_era1_far": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era1_far",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era1_far.png"
+    },
+    "bg_era1_front": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era1_front",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era1_front.png"
+    },
+    "bg_era1_ground": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era1_ground",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era1_ground.png"
+    },
+    "bg_era1_mid": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era1_mid",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era1_mid.png"
+    },
+    "bg_era1_sky": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era1_sky",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era1_sky.jpg"
+    },
     "bg_home": {
       "category": "image",
       "frame_h": 1376,
@@ -469,6 +509,16 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/icons/icon_quests.png"
+    },
+    "icon_recenter": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 128,
+      "id": "icon_recenter",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_recenter.png"
     },
     "icon_settings": {
       "category": "icon",

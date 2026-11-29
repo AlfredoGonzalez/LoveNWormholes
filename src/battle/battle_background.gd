@@ -54,6 +54,19 @@ static func layer_id(p_era: int, suffix: String) -> String:
 	return "bg_era%d_%s" % [p_era, suffix]
 
 
+## Where the painted path's centre is in each era's ground layer (fraction of the image height, measured on the art).
+const PATH_CENTER := {1: 0.66}
+
+
+## Extra scale of the ground layer so its path centre lands on the lane's foot line (1.0 when no data / no gain).
+func ground_stretch() -> float:
+	var pc := float(PATH_CENTER.get(era, 0.0))
+	var foot := lane_y / maxf(1.0, size.y)
+	if pc <= 0.0 or pc >= 1.0 or foot >= pc:
+		return 1.0
+	return (1.0 - foot) / (1.0 - pc)
+
+
 ## Cover scale of a texture for a parallax factor: fills the screen height and the width screen + travel * factor.
 func cover_scale(tex: Texture2D, factor: float) -> float:
 	return maxf(size.y / float(tex.get_height()), (size.x + max_cam * factor) / float(tex.get_width()))
@@ -75,6 +88,8 @@ func _build_layers() -> bool:
 		r.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		r.stretch_mode = TextureRect.STRETCH_SCALE
 		r.size = Vector2(t.get_width(), t.get_height()) * sc
+		if s == "ground":   # grow the ground (bottom-anchored) so the painted path's centre sits on the units' foot line
+			r.size *= ground_stretch()
 		r.position = Vector2(0.0, size.y - r.size.y)
 		r.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		add_child(r)
