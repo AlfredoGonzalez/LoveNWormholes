@@ -644,16 +644,16 @@
     },
     "photo3": {
       "category": "image",
-      "frame_h": 1200,
-      "frame_w": 896,
+      "frame_h": 878,
+      "frame_w": 681,
       "id": "photo3",
       "kind": "image",
       "path": "assets/images/ui/photo3.png"
     },
     "photo4": {
       "category": "image",
-      "frame_h": 1024,
-      "frame_w": 1024,
+      "frame_h": 834,
+      "frame_w": 581,
       "id": "photo4",
       "kind": "image",
       "path": "assets/images/ui/photo4.png"

@@ -21,12 +21,11 @@ const RUG_W := 360.0
 const TABLE_CX := 423.0       # centred on the rug
 const TABLE_BOTTOM := 832.0
 const TABLE_W := 120.0
-# Photos hang in the empty frame art: id, centre, frame width, tilt in degrees
+# Photos (frame included in the art): id, centre, width, tilt in degrees
 const PHOTOS := [
-	{"id": "photo3", "cx": 121.0, "cy": 436.0, "w": 92.0, "rot": -3.0, "caption": "house.photo3"},
-	{"id": "photo4", "cx": 401.0, "cy": 372.0, "w": 92.0, "rot": 4.0, "caption": "house.photo4"},
+	{"id": "photo3", "cx": 121.0, "cy": 436.0, "w": 104.0, "rot": -2.0, "caption": "house.photo3"},
+	{"id": "photo4", "cx": 401.0, "cy": 372.0, "w": 104.0, "rot": 2.0, "caption": "house.photo4"},
 ]
-const FRAME_INNER := Rect2(0.075, 0.075, 0.85, 0.85)   # where the picture sits inside house_frame (fractions)
 const NICHE_X0 := 0.115      # first niche centre / shelf width
 const NICHE_DX := 0.1925     # distance between niches / shelf width
 
@@ -138,38 +137,23 @@ func _build_photo(p: Dictionary) -> void:
 	var tex := SpriteFactory.texture_of(str(p["id"]))
 	if tex == null:
 		return
-	var ftex := SpriteFactory.texture_of("house_frame")
 	var w := float(p["w"])
-	var h := w * (float(ftex.get_height()) / float(ftex.get_width()) if ftex != null else 1.3)
-	var holder := Control.new()
-	holder.name = str(p["id"])
-	holder.size = Vector2(w, h)
-	holder.position = Vector2(float(p["cx"]) - w * 0.5, float(p["cy"]) - h * 0.5)
-	holder.pivot_offset = holder.size * 0.5
-	holder.rotation_degrees = float(p.get("rot", 0.0))
-	holder.mouse_filter = Control.MOUSE_FILTER_STOP
-	holder.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
-	var pic := TextureRect.new()   # the picture, cropped to fill the inside of the frame
-	pic.texture = tex
-	pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-	pic.position = Vector2(FRAME_INNER.position.x * w, FRAME_INNER.position.y * h)
-	pic.size = Vector2(FRAME_INNER.size.x * w, FRAME_INNER.size.y * h)
-	pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	if ftex != null:   # the frame art has a solid cream inside, so it goes first and the picture over it
-		var fr := SpriteFactory.rect_of(ftex, Vector2(w, h))
-		fr.stretch_mode = TextureRect.STRETCH_SCALE
-		fr.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		holder.add_child(fr)
-	holder.add_child(pic)
+	var h := w * float(tex.get_height()) / float(tex.get_width())
+	var r := SpriteFactory.rect_of(tex, Vector2(w, h))   # the photo art already includes its frame and string
+	r.name = str(p["id"])
+	r.position = Vector2(float(p["cx"]) - w * 0.5, float(p["cy"]) - h * 0.5)
+	r.pivot_offset = Vector2(w * 0.5, 0.0)
+	r.rotation_degrees = float(p.get("rot", 0.0))
+	r.mouse_filter = Control.MOUSE_FILTER_STOP
+	r.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	var key: String = str(p["caption"])
 	var id: String = str(p["id"])
-	holder.gui_input.connect(func(e: InputEvent):
+	r.gui_input.connect(func(e: InputEvent):
 		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
 				or (e is InputEventScreenTouch and e.pressed):
 			show_photo(id, key))
-	stage.add_child(holder)
-	photo_nodes[id] = holder
+	stage.add_child(r)
+	photo_nodes[id] = r
 
 
 ## Big view of a photo with its caption; any tap closes it.
