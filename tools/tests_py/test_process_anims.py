@@ -161,3 +161,17 @@ def test_ui_frame_is_keyed_and_trimmed(tmp_path):
     assert e["kind"] == "image" and e["path"].endswith("images/ui/ui_chip.png")
     out = Image.open(tmp_path / e["path"])
     assert out.mode == "RGBA" and out.size[0] <= 210 and out.getpixel((0, 0))[3] == 0
+
+
+def test_battle_layers_keep_canvas_and_alpha(tmp_path):
+    (tmp_path / "art-inbox").mkdir()
+    (tmp_path / "assets").mkdir()
+    img = Image.new("RGB", (1600, 900), (255, 0, 255))
+    ImageDraw.Draw(img).rectangle([0, 600, 1599, 899], fill=(90, 160, 70))
+    img.save(tmp_path / "art-inbox" / "bg_era1_mid.png")
+    Image.new("RGB", (1600, 900), (240, 200, 150)).save(tmp_path / "art-inbox" / "bg_era1_sky.png")
+    sp = run(tmp_path)["sprites"]
+    assert sp["bg_era1_mid"]["path"].endswith("backgrounds/bg_era1_mid.png") and sp["bg_era1_mid"]["frame_w"] == 1600
+    out = Image.open(tmp_path / sp["bg_era1_mid"]["path"])
+    assert out.mode == "RGBA" and out.size == (1600, 900) and out.getpixel((10, 10))[3] == 0 and out.getpixel((10, 800))[3] == 255
+    assert sp["bg_era1_sky"]["path"].endswith("backgrounds/bg_era1_sky.jpg")

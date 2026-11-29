@@ -2,19 +2,19 @@
 
 Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver su `README.md`).
 
-**28 de 324 piezas listas o en inbox.**
+**30 de 324 piezas listas o en inbox.**
 
 | Fase | Contenido | Total | Integrado | En inbox | Pendiente |
 |---|---|---|---|---|---|
 | A | Era 1 jugable | 58 | 26 | 0 | 32 |
-| B | Menús y Home | 16 | 2 | 0 | 14 |
+| B | Menús y Home | 16 | 4 | 0 | 12 |
 | C | Era 2 (Egipto) | 48 | 0 | 0 | 48 |
 | D | Tienda, cápsulas y reliquias | 40 | 0 | 0 | 40 |
 | E | Era 3 (Medieval) | 49 | 0 | 0 | 49 |
 | F | Era 4 (Industrial) | 49 | 0 | 0 | 49 |
 | G | Era 5 (Futuro lejano) | 48 | 0 | 0 | 48 |
 | H | Historia y tienda de Play | 16 | 0 | 0 | 16 |
-| | **Total** | **324** | **28** | **0** | **296** |
+| | **Total** | **324** | **30** | **0** | **294** |
 
 ## Fase A: Era 1 jugable
 
@@ -86,8 +86,8 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | B-001 | estático | Logo del juego | `logo.png` | integrado |
 | B-002 | estático | Fondo de título y Home | `bg_home.png` | integrado |
 | B-003 | estático | Textura de papel para paneles | `paper_texture.png` | pendiente |
-| B-004 | estático | Icono de gema | `icon_gem.png` | pendiente |
-| B-005 | estático | Icono de cápsula del tiempo | `icon_capsule.png` | pendiente |
+| B-004 | estático | Icono de gema | `icon_gem.png` | integrado |
+| B-005 | estático | Icono de cápsula del tiempo | `icon_capsule.png` | integrado |
 | B-006 | estático | Icono de Chrono Dust | `icon_chrono_dust.png` | pendiente |
 | B-007 | estático | Mapa del mundo (selección de etapa) | `world_map.png` | pendiente |
 | B-008 | estático | Insignia de era: Edad de Piedra | `era_1.png` | pendiente |
