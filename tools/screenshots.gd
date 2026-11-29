@@ -18,6 +18,7 @@ func _initialize() -> void:
 	var shots := [
 		["title", {}, 3],
 		["home", {}, 60],
+		["house", {}, 10],
 		["home", {}, 3, "cam_mid"],
 		["home", {}, 3, "cam_right"],
 		["levels", {}, 3],

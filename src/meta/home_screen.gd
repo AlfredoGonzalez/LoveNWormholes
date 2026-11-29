@@ -193,10 +193,19 @@ func _build_static() -> bool:
 		burrow = UI.placeholder(Game.t("hero.player_base"), Color("B07A4A"), Vector2(190, 150))
 		burrow.position = Vector2(SCREEN.x * STATIC_BURROW_X, path_y - 150.0)
 	burrow.name = "burrow"
-	burrow.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	burrow.mouse_filter = Control.MOUSE_FILTER_STOP   # tap the house: open "Mi casita"
+	burrow.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	burrow.gui_input.connect(func(e: InputEvent):
+		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
+				or (e is InputEventScreenTouch and e.pressed):
+			_open_house())
 	add_child(burrow)
 	_spawn_squirmy(self, Vector2(SCREEN.x * STATIC_SQUIRMY_X, path_y), SCREEN.x * STATIC_SQUIRMY_W / SQUIRMY_VISIBLE_W)
 	return true
+
+
+func _open_house() -> void:
+	Game.nav.go("house")
 
 
 ## Squirmy waves once (one loop of "idle"), then goes back to resting.

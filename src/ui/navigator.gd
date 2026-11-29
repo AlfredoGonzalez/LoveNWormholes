@@ -11,6 +11,7 @@ const SCREENS := {
 	"consent": "res://src/meta/consent_screen.gd",
 	"home": "res://src/meta/home_screen.gd",
 	"levels": "res://src/meta/level_select_screen.gd",   # the World Map (kept under its original route name)
+	"house": "res://src/meta/house_screen.gd",   # "Mi casita": the burrow interior
 	"squad": "res://src/meta/squad_screen.gd",
 	"prebattle": "res://src/meta/pre_battle_screen.gd",
 	"battle": "res://src/battle/battle_screen.gd",
