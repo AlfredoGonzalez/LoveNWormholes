@@ -300,7 +300,7 @@ func test_background_modes_and_fallbacks() -> void:
 			assert_true(x0 <= 0.0 and x0 + l.size.x >= 540.0 - 0.01, "%s covers at cam %d" % [suf, int(cx)])
 		assert_near(l.position.y + l.size.y, 960.0, 0.01, "bottom aligned")
 		assert_true(l.size.y >= 960.0 - 0.01)
-	assert_near((bg.layers["ground"] as TextureRect).size.x, BattleWorld.WORLD_W, 1.0, "ground spans the whole world")
+	assert_true((bg.layers["ground"] as TextureRect).size.x >= BattleWorld.WORLD_W - 1.0, "ground spans the whole world (it may be stretched wider to put the path on the foot line)")
 	var front := bg.take_front()
 	assert_true(front != null and front.get_parent() == null, "front detached for the screen")
 	bg.apply_camera(10.0)
