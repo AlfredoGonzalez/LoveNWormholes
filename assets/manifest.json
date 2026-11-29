@@ -276,8 +276,8 @@
     },
     "home_burrow": {
       "category": "image",
-      "frame_h": 896,
-      "frame_w": 1200,
+      "frame_h": 554,
+      "frame_w": 702,
       "id": "home_burrow",
       "kind": "image",
       "path": "assets/images/home/home_burrow.png"
@@ -332,8 +332,8 @@
     },
     "house_frame": {
       "category": "image",
-      "frame_h": 720,
-      "frame_w": 549,
+      "frame_h": 722,
+      "frame_w": 534,
       "id": "house_frame",
       "kind": "image",
       "path": "assets/images/ui/house_frame.png"
@@ -625,6 +625,22 @@
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
+    },
+    "photo1": {
+      "category": "image",
+      "frame_h": 867,
+      "frame_w": 656,
+      "id": "photo1",
+      "kind": "image",
+      "path": "assets/images/ui/photo1.png"
+    },
+    "photo2": {
+      "category": "image",
+      "frame_h": 936,
+      "frame_w": 754,
+      "id": "photo2",
+      "kind": "image",
+      "path": "assets/images/ui/photo2.png"
     },
     "play_en": {
       "category": "image",

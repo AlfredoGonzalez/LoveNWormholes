@@ -284,7 +284,7 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
     return atlas, fw, fh, anchor, len(cells)
 
 
-IMAGE_PREFIXES = ("bg_", "story_", "logo", "app_icon", "feature_", "paper_", "title_", "map_", "play_", "btn_", "background", "jugar_", "language", "slider", "loader", "progress", "home_", "ui_", "house_")
+IMAGE_PREFIXES = ("bg_", "story_", "logo", "app_icon", "feature_", "paper_", "title_", "map_", "play_", "btn_", "background", "jugar_", "language", "slider", "loader", "progress", "home_", "ui_", "house_", "photo")
 IMAGE_TARGET_W = {"bg_": 1080, "background": 1080, "story_": 1920, "title_": 1080, "map_": 1080}
 
 
@@ -314,7 +314,7 @@ def process_image(src, out, sid, rel):
                 img = img.crop(box)
     if out.suffix == ".jpg" or img.mode != "RGBA":
         img = img.convert("RGB")
-    elif not sid.startswith("home_"):
+    elif not sid.startswith("home_") or sid == "home_burrow":   # scene layers keep their canvas; the house is trimmed
         box = alpha_bbox(img)
         if box is not None:
             img = img.crop(box)
