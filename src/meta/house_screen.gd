@@ -26,6 +26,7 @@ const PHOTOS := [
 	{"id": "photo3", "cx": 121.0, "cy": 436.0, "w": 104.0, "rot": -2.0, "caption": "house.photo3"},
 	{"id": "photo4", "cx": 401.0, "cy": 372.0, "w": 104.0, "rot": 2.0, "caption": "house.photo4"},
 ]
+const OVERLAY_GRACE_MS := 350
 const NICHE_X0 := 0.115      # first niche centre / shelf width
 const NICHE_DX := 0.1925     # distance between niches / shelf width
 
@@ -36,6 +37,7 @@ var overlay: Control = null
 var stage: Control          # the 540 x 960 design area, scaled to cover the real screen
 var _glow: TextureRect
 var _built := false
+var _overlay_opened_ms := 0
 
 
 func _ready() -> void:
@@ -148,9 +150,8 @@ func _build_photo(p: Dictionary) -> void:
 	r.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	var key: String = str(p["caption"])
 	var id: String = str(p["id"])
-	r.gui_input.connect(func(e: InputEvent):
-		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
-				or (e is InputEventScreenTouch and e.pressed):
+	r.gui_input.connect(func(e: InputEvent):   # mouse events only: a touch also emits an emulated mouse press
+		if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
 			show_photo(id, key))
 	stage.add_child(r)
 	photo_nodes[id] = r
@@ -189,8 +190,12 @@ func show_photo(id: String, caption_key: String) -> void:
 	hint.position = Vector2(40.0, area.y - 90.0)
 	hint.size = Vector2(area.x - 80.0, 30.0)
 	overlay.add_child(hint)
+	_overlay_opened_ms = Time.get_ticks_msec()
 	overlay.gui_input.connect(func(e: InputEvent):
-		if (e is InputEventMouseButton and e.pressed) or (e is InputEventScreenTouch and e.pressed):
+		# ignore the tail of the tap that opened it (touch + emulated mouse arrive back to back)
+		if Time.get_ticks_msec() - _overlay_opened_ms < OVERLAY_GRACE_MS:
+			return
+		if e is InputEventMouseButton and e.pressed:
 			close_photo())
 	add_child(overlay)
 

@@ -8,12 +8,15 @@ extends Screen
 ## resulting Economy / Quests signals. params.now (optional) overrides the clock, for tests.
 
 # static background layout (fractions of the screen), tuned with the artist's mock
+const COTTAGE_ID := "home_burrow_ver2"     # house + stone path picture (matted from the black/magenta pair)
+const COTTAGE_HIT := Rect2(0.22, 0.15, 0.59, 0.30)   # the house, as fractions of the picture
+const COTTAGE_SQUIRMY := Vector2(0.56, 0.585)         # Squirmy's feet on the path, fractions of the stage
 const STATIC_PATH_FRAC := 0.51
 const STATIC_BURROW_X := 0.06
 const STATIC_BURROW_W := 0.46
 const STATIC_SQUIRMY_X := 0.78
 const STATIC_SQUIRMY_W := 0.20
-# active tab: only its ICON rises and grows (scale about its bottom-centre), then trembles every so often; the frame stays put
+# active tab: only its ICON rises and grows (scale about its bottom-centre) on entering; every tab icon trembles when tapped
 const ACTIVE_SCALE := 1.75
 const ACTIVE_RISE := 8.0
 const ACTIVE_WOBBLE_DEG := 3.0
@@ -46,6 +49,7 @@ var daily_button: Button
 var daily_badge: Label
 var nav_buttons := {}          # nav id -> Button
 var nav_notes := {}            # nav id -> Label (unlock note / coming soon)
+var nav_icons := {}            # nav id -> its icon (trembles when tapped)
 var nav_dots := {}             # nav id -> Control (alert dot)
 var shards_chip: Control
 var offline_popup: Control
@@ -189,6 +193,30 @@ func _build_static() -> bool:
 	add_child(static_stage)
 	resized.connect(_fit_static_stage)
 	static_stage.add_child(bg)
+	var cottage := SpriteFactory.texture_of(COTTAGE_ID)
+	if cottage != null:   # the cottage + stone path picture lies over the background (same cover rect)
+		var over := TextureRect.new()
+		over.name = "cottage"
+		over.texture = cottage
+		over.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		over.stretch_mode = TextureRect.STRETCH_SCALE
+		over.size = size
+		over.position = bg.position
+		over.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		static_stage.add_child(over)
+		var hit := Control.new()   # tap the house: open "Mi casita"
+		hit.name = "burrow"
+		hit.position = bg.position + Vector2(size.x * COTTAGE_HIT.position.x, size.y * COTTAGE_HIT.position.y)
+		hit.size = Vector2(size.x * COTTAGE_HIT.size.x, size.y * COTTAGE_HIT.size.y)
+		hit.mouse_filter = Control.MOUSE_FILTER_STOP
+		hit.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+		hit.gui_input.connect(func(e: InputEvent):
+			if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+				_open_house())
+		static_stage.add_child(hit)
+		_spawn_squirmy(static_stage, SCREEN * COTTAGE_SQUIRMY, SCREEN.x * STATIC_SQUIRMY_W / SQUIRMY_VISIBLE_W)
+		_fit_static_stage()
+		return true
 	var path_y := SCREEN.y * STATIC_PATH_FRAC
 	var bt := SpriteFactory.texture_of("home_burrow")
 	var burrow: Control
@@ -204,8 +232,7 @@ func _build_static() -> bool:
 	burrow.mouse_filter = Control.MOUSE_FILTER_STOP   # tap the house: open "Mi casita"
 	burrow.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	burrow.gui_input.connect(func(e: InputEvent):
-		if (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT) \
-				or (e is InputEventScreenTouch and e.pressed):
+		if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
 			_open_house())
 	static_stage.add_child(burrow)
 	_spawn_squirmy(static_stage, Vector2(SCREEN.x * STATIC_SQUIRMY_X, path_y), SCREEN.x * STATIC_SQUIRMY_W / SQUIRMY_VISIBLE_W)
@@ -556,7 +583,7 @@ func _build_nav() -> Control:
 			b.disabled = true
 			note = UI.label(Game.t("meta.coming_soon"), 12, UI.LOCKED_INK, HORIZONTAL_ALIGNMENT_CENTER)
 		else:
-			b.pressed.connect(func(): Game.nav.go(route))
+			b.pressed.connect(func(): _tap_tab(f, route))
 			note = UI.label("", 12, UI.LOCKED_INK, HORIZONTAL_ALIGNMENT_CENTER)
 		note.name = "note_" + f
 		if b.disabled and not Progress.feature_unlocked(_profile, f):   # short "Lv. N" note
@@ -617,6 +644,8 @@ func _skin_tab(b: Button, f: String, locked: bool) -> bool:
 		art.offset_left = -isz * 0.5
 		art.offset_right = isz * 0.5
 		b.add_child(art)
+		nav_icons[f] = art
+		art.pivot_offset = Vector2(isz * 0.5, isz * 0.5)
 		if f == "map" and not locked:
 			art.z_index = 2
 			art.pivot_offset = Vector2(isz * 0.5, isz)
@@ -625,7 +654,7 @@ func _skin_tab(b: Button, f: String, locked: bool) -> bool:
 	return true
 
 
-## Selected-tab feel: the icon pops up and grows with a bounce, then trembles quickly every ~2 s.
+## Selected-tab feel: the icon pops up and grows with a bounce.
 func _animate_active_tab(art: Control) -> void:
 	if not is_instance_valid(art) or not art.is_inside_tree():
 		return
@@ -634,19 +663,28 @@ func _animate_active_tab(art: Control) -> void:
 	t.tween_property(art, "scale", Vector2.ONE * ACTIVE_SCALE, 0.45).from(Vector2.ONE).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	for prop in ["offset_top", "offset_bottom"]:
 		t.tween_property(art, prop, float(art.get(prop)) - ACTIVE_RISE, 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	t.chain().tween_callback(func(): _wobble_loop(art))
 
 
-func _wobble_loop(art: Control) -> void:
-	if not is_instance_valid(art) or not art.is_inside_tree():
+## A quick tremble of a tab icon (played when the tab is tapped).
+func _wobble_once(art: Control) -> void:
+	if art == null or not is_instance_valid(art) or not art.is_inside_tree():
 		return
 	var t := art.create_tween().bind_node(art)
 	for i in 3:
-		t.tween_property(art, "rotation_degrees", ACTIVE_WOBBLE_DEG, 0.06)
-		t.tween_property(art, "rotation_degrees", -ACTIVE_WOBBLE_DEG, 0.06)
-	t.tween_property(art, "rotation_degrees", 0.0, 0.06)
-	t.tween_interval(1.8)
-	t.tween_callback(func(): _wobble_loop(art))
+		t.tween_property(art, "rotation_degrees", ACTIVE_WOBBLE_DEG * 2.0, 0.05)
+		t.tween_property(art, "rotation_degrees", -ACTIVE_WOBBLE_DEG * 2.0, 0.05)
+	t.tween_property(art, "rotation_degrees", 0.0, 0.05)
+
+
+## Tab tapped: the icon trembles, then we go (immediately in headless / tests).
+func _tap_tab(f: String, route: String) -> void:
+	var art: Control = nav_icons.get(f)
+	if art != null and DisplayServer.get_name() != "headless":
+		_wobble_once(art)
+		await get_tree().create_timer(0.28).timeout
+		if not is_inside_tree():
+			return
+	Game.nav.go(route)
 
 
 # ------------------------------------------------------------------ chips, alerts

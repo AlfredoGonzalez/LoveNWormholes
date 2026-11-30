@@ -322,6 +322,14 @@
       "kind": "image",
       "path": "assets/images/home/home_burrow.png"
     },
+    "home_burrow_ver2": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "home_burrow_ver2",
+      "kind": "image",
+      "path": "assets/images/home/home_burrow_ver2.png"
+    },
     "home_far": {
       "category": "image",
       "frame_h": 768,

@@ -7,6 +7,7 @@ See docs/ART_PIPELINE.md. Idempotent; safe on an empty inbox.
 Usage: python3 tools/process_sprites.py [--root DIR]
 """
 import argparse
+import tempfile
 import json
 import math
 import re
@@ -217,6 +218,24 @@ def clear_white_band(img, tol=14):
     arr = np.asarray(rgba).copy()
     arr[cut, 3] = 0
     return Image.fromarray(arr, "RGBA")
+
+
+def matte_black_magenta(black_path, magenta_path):
+    """True alpha from the same picture rendered on black and on magenta (no halo, soft edges and smoke survive):
+    on black px = a*C, on magenta px = a*C + (1-a)*(255,0,255)  =>  a = 1 - (M-B)/255 on the red/blue channels."""
+    b = np.asarray(open_image(black_path).convert("RGB")).astype(np.float32)
+    m = np.asarray(open_image(magenta_path).convert("RGB")).astype(np.float32)
+    if b.shape != m.shape:
+        raise ValueError("black and magenta versions must have the same size")
+    a = 1.0 - ((m[..., 0] - b[..., 0]) + (m[..., 2] - b[..., 2])) / (2.0 * 255.0)
+    a = np.clip(a, 0.0, 1.0)
+    a[a < 0.03] = 0.0
+    a[a > 0.985] = 1.0
+    safe = np.maximum(a, 1e-3)[..., None]
+    c = np.clip(b / safe, 0, 255)
+    c[a == 0] = 0
+    out = np.dstack([c, a[..., None] * 255.0]).astype(np.uint8)
+    return Image.fromarray(out, "RGBA")
 
 
 def alpha_bbox(img):
@@ -437,6 +456,21 @@ def main(argv=None):
         files = sorted(p for p in inbox.rglob("*")
                        if p.is_file() and p.suffix.lower() in IMG_EXT
                        and "legacy" not in p.relative_to(inbox).parts[:-1])
+    # <id>_black + <id>_magenta pairs (same picture on two backgrounds) -> one matted PNG, no halo
+    pair_dir = Path(tempfile.mkdtemp(prefix="matte_"))
+    by_stem = {p.stem.lower(): p for p in files}
+    for stem, pth in list(by_stem.items()):
+        base = re.sub(r"[-_ ]black$", "", stem)
+        if base != stem and (base + "_magenta") in by_stem:
+            mp = by_stem[base + "_magenta"]
+            try:
+                out_name = re.sub(r"[-_ ]v(\d+)$", r"_ver\1", base)   # a "_v2" suffix would be dropped as a version tag
+                matte_black_magenta(pth, mp).save(pair_dir / (out_name + ".png"))
+            except Exception as e:
+                print(f"ERROR {pth.name}: {e}", file=sys.stderr)
+                continue
+            files = [f for f in files if f not in (pth, mp)] + [pair_dir / (out_name + ".png")]
+    files.sort()
     done = 0
     new_ids = {parse_name(p.stem)["id"] for p in files if parse_name(p.stem)["kind"] == "anim"}
     for src in files:
