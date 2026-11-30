@@ -1,7 +1,8 @@
 {
   "refs": {
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
-    "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png"
+    "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
+    "squirmy": "assets/sprites/refs/squirmy_ref.png"
   },
   "sprites": {
     "ally": {

@@ -82,7 +82,7 @@ Motion by frames:
 
 ```text
 Using the attached reference image (squirmy_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_power' animation.
-Character identity, to stay consistent: Squirmy: small bright-green earthworm, lighter yellow-green belly, big round brown eyes, peach-pink cheeks, black baseball cap with a letter A.
+Character identity, to stay consistent: Squirmy: small bright-green earthworm, lighter yellow-green belly, big round brown eyes, peach-pink cheeks, curly dark hair and no hat.
 Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
@@ -90,7 +90,7 @@ Animation: Casting a generic power: Squirmy calls on a swirl of golden and teal 
 Not a loop: frame 1 is the neutral pose just before the action starts and frame 25 is back in that neutral idle pose, so it can cut back to idle.
 Motion by frames:
 - Frames 1-5: The head tilts up, he takes a breath, the little hands rise from his sides.
-- Frames 6-10: Both hands stretch toward the sky with a determined open-mouth battle cry, the cap stays on.
+- Frames 6-10: Both hands stretch toward the sky with a determined open-mouth battle cry, his curly hair bounces.
 - Frames 11-15: A swirl of golden and teal light with tiny gears grows around his body, getting bigger each frame.
 - Frames 16-20: The swirl reaches its biggest size and bursts outward at frame 17 with a bright pulse, the body stays stretched up.
 - Frames 21-25: The light and gears fade away, the hands lower, the body returns to the idle standing pose.
