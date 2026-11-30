@@ -39,7 +39,7 @@ func _ready() -> void:
 	_doubled = bool(params.get("_doubled", false))
 	coins_shown = int(settled.get("coins", 0)) + int(params.get("_double_extra", 0))
 
-	var v := MetaUI.scaffold(self, 18)
+	var v := MetaUI.scaffold(self, 18, "bg_result_win" if won else "bg_result_lose")
 	v.add_theme_constant_override("separation", 12)
 	_chips = MetaUI.currency_bar()
 	v.add_child(_chips)
@@ -76,6 +76,11 @@ func _on_currency_changed(_c: String, _v: int, _d: int) -> void:
 	_chips = fresh
 
 
+## Secondary text colour that reads on the painted background (dark forest on defeat, light on victory).
+func _soft_ink() -> Color:
+	return UI.LOCKED_INK if won else Color("E8DCC0")
+
+
 func _stats_row() -> Control:
 	var st: Dictionary = params.get("stats", {}) if params.get("stats", {}) is Dictionary else {}
 	var row := HFlowContainer.new()
@@ -89,10 +94,10 @@ func _stats_row() -> Control:
 		["stat_powers", int(st.get("powers_used", 0))],
 	]
 	for it in items:
-		var l := UI.label(Game.t("result." + str(it[0]), [it[1]]), 16, UI.LOCKED_INK, HORIZONTAL_ALIGNMENT_CENTER)
+		var l := UI.label(Game.t("result." + str(it[0]), [it[1]]), 16, _soft_ink(), HORIZONTAL_ALIGNMENT_CENTER)
 		l.autowrap_mode = TextServer.AUTOWRAP_OFF
 		row.add_child(l)
-	var tl := UI.label(Game.t("result.time", [MetaUI.format_time(float(params.get("time", 0.0)))]), 16, UI.LOCKED_INK, HORIZONTAL_ALIGNMENT_CENTER)
+	var tl := UI.label(Game.t("result.time", [MetaUI.format_time(float(params.get("time", 0.0)))]), 16, _soft_ink(), HORIZONTAL_ALIGNMENT_CENTER)
 	tl.autowrap_mode = TextServer.AUTOWRAP_OFF
 	row.add_child(tl)
 	return row
@@ -120,6 +125,27 @@ func _settle_once() -> void:
 # ------------------------------------------------------------------ layouts
 
 func _banner(text: String, color: Color) -> Control:
+	var tex := SpriteFactory.texture_of("ui_banner_win" if won else "ui_banner_lose")
+	if tex != null:   # painted ribbon with the title over it
+		var c := Control.new()
+		c.name = "banner"
+		c.custom_minimum_size = Vector2(0, 120)
+		var r := TextureRect.new()
+		r.texture = tex
+		r.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		r.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		r.set_anchors_preset(Control.PRESET_FULL_RECT)
+		r.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		c.add_child(r)
+		var t := UI.label(text, 40, UI.INK if won else Color("FFF7E6"), HORIZONTAL_ALIGNMENT_CENTER)
+		t.name = "banner_text"
+		t.autowrap_mode = TextServer.AUTOWRAP_OFF
+		t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		t.set_anchors_preset(Control.PRESET_FULL_RECT)
+		t.offset_top = -6
+		t.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		c.add_child(t)
+		return c
 	var p := UI.panel(color)
 	p.name = "banner"
 	var l := UI.label(text, 44, UI.INK, HORIZONTAL_ALIGNMENT_CENTER)
@@ -128,11 +154,28 @@ func _banner(text: String, color: Color) -> Control:
 	return p
 
 
+## Three painted stars (lit / dim); a text row of ★ when the art is missing.
+func _stars_row(n: int) -> Control:
+	var on := SpriteFactory.texture_of("icon_star_on")
+	var off := SpriteFactory.texture_of("icon_star_off")
+	if on == null or off == null:
+		var st := UI.label(MetaUI.stars_text(n), 48, UI.GOLD, HORIZONTAL_ALIGNMENT_CENTER)
+		st.name = "stars"
+		return st
+	var row := HBoxContainer.new()
+	row.name = "stars"
+	row.alignment = BoxContainer.ALIGNMENT_CENTER
+	row.add_theme_constant_override("separation", 10)
+	for i in 3:
+		var s := SpriteFactory.rect_of(on if i < n else off, 74.0 if i == 1 else 62.0)   # the middle one is bigger
+		s.size_flags_vertical = Control.SIZE_SHRINK_END
+		row.add_child(s)
+	return row
+
+
 func _build_victory(body: VBoxContainer) -> void:
 	body.add_child(_banner(Game.t("victory.title"), UI.GOLD))
-	var st := UI.label(MetaUI.stars_text(stars), 48, UI.GOLD, HORIZONTAL_ALIGNMENT_CENTER)
-	st.name = "stars"
-	body.add_child(st)
+	body.add_child(_stars_row(stars))
 	stats_row = _stats_row()
 	body.add_child(stats_row)
 	var rp := UI.panel()
@@ -195,7 +238,7 @@ func _refresh_double() -> void:
 
 func _build_defeat(body: VBoxContainer) -> void:
 	body.add_child(_banner(Game.t("defeat.title"), UI.LOCKED))
-	var flavor := UI.label(Game.t("defeat.flavor"), 20, UI.INK, HORIZONTAL_ALIGNMENT_CENTER)
+	var flavor := UI.label(Game.t("defeat.flavor"), 20, Color("FFF7E6"), HORIZONTAL_ALIGNMENT_CENTER)
 	flavor.name = "flavor"
 	body.add_child(flavor)
 	stats_row = _stats_row()

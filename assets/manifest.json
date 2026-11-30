@@ -208,6 +208,22 @@
       "kind": "image",
       "path": "assets/images/backgrounds/bg_house.jpg"
     },
+    "bg_result_lose": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "bg_result_lose",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_result_lose.jpg"
+    },
+    "bg_result_win": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "bg_result_win",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_result_win.jpg"
+    },
     "e1_ant_clubber": {
       "anims": {
         "attack": {
@@ -458,6 +474,16 @@
       "kind": "static",
       "path": "assets/sprites/icons/icon_gem.png"
     },
+    "icon_heart": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 123,
+      "frame_w": 128,
+      "id": "icon_heart",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_heart.png"
+    },
     "icon_lock": {
       "category": "icon",
       "facing": "right",
@@ -508,6 +534,16 @@
       "kind": "static",
       "path": "assets/sprites/icons/icon_nav_upgrades.png"
     },
+    "icon_pin_squirmy": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 110,
+      "id": "icon_pin_squirmy",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_pin_squirmy.png"
+    },
     "icon_quests": {
       "category": "icon",
       "facing": "right",
@@ -548,6 +584,26 @@
       "kind": "static",
       "path": "assets/sprites/icons/icon_shard.png"
     },
+    "icon_star_off": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 119,
+      "frame_w": 128,
+      "id": "icon_star_off",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_star_off.png"
+    },
+    "icon_star_on": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 123,
+      "frame_w": 128,
+      "id": "icon_star_on",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_star_on.png"
+    },
     "jugar_en": {
       "category": "image",
       "frame_h": 284,
@@ -587,6 +643,14 @@
       "id": "logo",
       "kind": "image",
       "path": "assets/images/ui/logo.png"
+    },
+    "map_era1": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "map_era1",
+      "kind": "image",
+      "path": "assets/images/backgrounds/map_era1.jpg"
     },
     "p1_club_worm": {
       "anims": {
@@ -882,6 +946,22 @@
       "kind": "image",
       "path": "assets/images/ui/ui_badge.png"
     },
+    "ui_banner_lose": {
+      "category": "image",
+      "frame_h": 270,
+      "frame_w": 832,
+      "id": "ui_banner_lose",
+      "kind": "image",
+      "path": "assets/images/ui/ui_banner_lose.png"
+    },
+    "ui_banner_win": {
+      "category": "image",
+      "frame_h": 274,
+      "frame_w": 882,
+      "id": "ui_banner_win",
+      "kind": "image",
+      "path": "assets/images/ui/ui_banner_win.png"
+    },
     "ui_btn_play": {
       "category": "image",
       "frame_h": 238,
@@ -898,6 +978,14 @@
       "kind": "image",
       "path": "assets/images/ui/ui_btn_square.png"
     },
+    "ui_btn_wide": {
+      "category": "image",
+      "frame_h": 300,
+      "frame_w": 948,
+      "id": "ui_btn_wide",
+      "kind": "image",
+      "path": "assets/images/ui/ui_btn_wide.png"
+    },
     "ui_chip": {
       "category": "image",
       "frame_h": 298,
@@ -905,6 +993,38 @@
       "id": "ui_chip",
       "kind": "image",
       "path": "assets/images/ui/ui_chip.png"
+    },
+    "ui_node_boss": {
+      "category": "image",
+      "frame_h": 632,
+      "frame_w": 605,
+      "id": "ui_node_boss",
+      "kind": "image",
+      "path": "assets/images/ui/ui_node_boss.png"
+    },
+    "ui_node_done": {
+      "category": "image",
+      "frame_h": 602,
+      "frame_w": 600,
+      "id": "ui_node_done",
+      "kind": "image",
+      "path": "assets/images/ui/ui_node_done.png"
+    },
+    "ui_node_locked": {
+      "category": "image",
+      "frame_h": 719,
+      "frame_w": 716,
+      "id": "ui_node_locked",
+      "kind": "image",
+      "path": "assets/images/ui/ui_node_locked.png"
+    },
+    "ui_node_open": {
+      "category": "image",
+      "frame_h": 714,
+      "frame_w": 716,
+      "id": "ui_node_open",
+      "kind": "image",
+      "path": "assets/images/ui/ui_node_open.png"
     },
     "ui_panel_stage": {
       "category": "image",

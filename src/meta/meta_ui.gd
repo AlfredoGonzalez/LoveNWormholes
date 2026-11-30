@@ -53,8 +53,19 @@ static func clear_children(n: Node) -> void:
 
 
 ## Full-screen margin + vertical box on top of the cream background. Returns the VBox.
-static func scaffold(screen: Control, margin := 16) -> VBoxContainer:
-	screen.add_child(UI.background())
+static func scaffold(screen: Control, margin := 16, bg_id := "") -> VBoxContainer:
+	var art := SpriteFactory.texture_of(bg_id) if bg_id != "" else null
+	if art != null:   # painted background, covering the screen
+		var r := TextureRect.new()
+		r.name = "bg_art"
+		r.texture = art
+		r.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		r.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		r.set_anchors_preset(Control.PRESET_FULL_RECT)
+		r.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		screen.add_child(r)
+	else:
+		screen.add_child(UI.background())
 	var m := MarginContainer.new()
 	m.set_anchors_preset(Control.PRESET_FULL_RECT)
 	for side in ["left", "right", "top", "bottom"]:

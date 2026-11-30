@@ -100,6 +100,12 @@ static func button(text: String, kind := "primary", min_size := Vector2(0, MIN_T
 	b.add_theme_color_override("font_disabled_color", LOCKED_INK)
 	if kind == "off":
 		b.disabled = true
+	# painted frames for the two everyday kinds (orange primary, cream ghost); pill corners = half the height
+	var corner := clampf(b.custom_minimum_size.y * 0.5, 14.0, 40.0)
+	if kind == "primary":
+		skin_button(b, "ui_btn_play", corner, Vector2(14, 6))
+	elif kind == "ghost":
+		skin_button(b, "ui_btn_wide", corner, Vector2(14, 6))
 	b.pressed.connect(_tap_sound)
 	return b
 
@@ -139,7 +145,8 @@ static func _tap_sound() -> void:
 
 static func panel(bg := PANEL) -> PanelContainer:
 	var p := PanelContainer.new()
-	p.add_theme_stylebox_override("panel", style(bg, BORDER, 16))
+	var painted := NineStyle.make("ui_panel_stage", 16.0, Vector2(16, 10)) if bg == PANEL else null
+	p.add_theme_stylebox_override("panel", painted if painted != null else style(bg, BORDER, 16))
 	return p
 
 

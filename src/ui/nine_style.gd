@@ -7,7 +7,7 @@ extends StyleBox
 ## Source-pixel margin (all four sides) of each frame: the radius where the painted corner ends.
 const MARGINS := {
 	"ui_chip": 149.0, "ui_tag": 156.0, "ui_btn_play": 119.0, "ui_panel_stage": 70.0,
-	"ui_btn_square": 130.0, "ui_tab": 130.0, "ui_tab_active": 120.0, "ui_tab_locked": 140.0, "ui_badge": 280.0,
+	"ui_btn_square": 130.0, "ui_tab": 130.0, "ui_tab_active": 120.0, "ui_tab_locked": 140.0, "ui_badge": 280.0, "ui_btn_wide": 150.0,
 }
 
 var texture: Texture2D
