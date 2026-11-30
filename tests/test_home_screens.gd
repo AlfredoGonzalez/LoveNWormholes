@@ -458,3 +458,20 @@ func test_home_fallback_without_layer_art() -> void:
 	s._process(0.016)   # must not fail
 	_drop(s)
 	SpriteManifest.reset()
+
+
+func test_squirmy_rests_with_a_blink_cycle() -> void:
+	if _skip():
+		return
+	_fresh()
+	var s = _home()
+	if s._squirmy == null or not s._squirmy.has_row("rest"):
+		_drop(s)
+		return   # art not imported in this environment
+	var seq: Array = s._build_rest_sequence()
+	assert_true(seq.has(HomeScreen.REST_BLINK_START) and seq.has(HomeScreen.REST_BLINK_END), "blink frames are in the cycle")
+	assert_true(seq.size() >= 40, "a few breaths before the blink")
+	for i in 60:
+		s._rest_tick()   # steps through the cycle without errors
+	assert_true(s._squirmy.sprite.frame >= 0)
+	_drop(s)

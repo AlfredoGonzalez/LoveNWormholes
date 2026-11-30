@@ -10,7 +10,13 @@ extends Screen
 # static background layout (fractions of the screen), tuned with the artist's mock
 const COTTAGE_ID := "home_burrow_ver2"     # house + stone path picture (matted from the black/magenta pair)
 const COTTAGE_HIT := Rect2(0.22, 0.15, 0.59, 0.30)   # the house, as fractions of the picture
-const COTTAGE_SQUIRMY := Vector2(0.56, 0.585)         # Squirmy's feet on the path, fractions of the stage
+const COTTAGE_SQUIRMY := Vector2(0.66, 0.585)         # Squirmy's feet on the path, fractions of the stage
+const SQUIRMY_HIT_SIZE := Vector2(250.0, 300.0)   # tap area around Squirmy in art px (scaled with him)
+const REST_FPS := 10.0
+const REST_BLINK_START := 2     # frames of the "rest" sheet: blink = 2..6, the rest is breathing
+const REST_BLINK_END := 6
+const DOOR_POINT := Vector2(0.43, 0.365)    # where the camera dives into the house (fractions of the stage)
+const ZOOM_DOOR := 2.6
 const STATIC_PATH_FRAC := 0.51
 const STATIC_BURROW_X := 0.06
 const STATIC_BURROW_W := 0.46
@@ -44,6 +50,12 @@ const HINT_PX := 100.0
 
 var play_button: Button
 var settings_button: Button
+var _squirmy: Node = null
+var _rest_timer: Timer
+var _rest_seq: Array = []
+var _rest_i := 0
+var _reacting := false
+var _leaving := false
 var static_stage: Control    # fixed-background scene (bg, house, Squirmy), scaled to cover the screen
 var daily_button: Button
 var daily_badge: Label
@@ -92,6 +104,7 @@ func _ready() -> void:
 		return
 	next_stage = Progress.next_stage(_profile)
 	_build()
+	_zoom_out_arrival()
 	_connect_signals()
 	# Offline Worm Farm: shown once per Home visit, only when something is pending.
 	_offline_pending = Game.economy.offline_pending(_now(), Game.shop.offline_extra_hours())
@@ -155,18 +168,89 @@ func _spawn_squirmy(parent: Node, feet: Vector2, sc: float) -> void:
 	squirmy.position = feet
 	squirmy.scale = Vector2(sc, sc)
 	parent.add_child(squirmy)
-	if squirmy.has_method("play_row"):
-		if squirmy.has_method("has_row") and squirmy.has_row("rest"):
-			squirmy.play_row("rest")   # calm loop (blinks); the wave ("idle") plays now and then
-			var tm := Timer.new()
-			tm.name = "wave_timer"
-			tm.one_shot = true
-			tm.wait_time = randf_range(5.0, 9.0)
-			tm.timeout.connect(func(): _squirmy_wave(squirmy, tm))
-			squirmy.add_child(tm)
-			tm.start()
-		else:
-			squirmy.play_row("idle")
+	if not squirmy.has_method("play_row"):
+		return
+	if squirmy.has_method("has_row") and squirmy.has_row("rest"):
+		_start_rest(squirmy)
+		# tap Squirmy: he waves or celebrates (random)
+		var hit := Control.new()
+		hit.name = "squirmy_hit"
+		var w := SQUIRMY_HIT_SIZE.x * sc
+		var h := SQUIRMY_HIT_SIZE.y * sc
+		hit.size = Vector2(w, h)
+		hit.position = feet + Vector2(-w * 0.5, -h)
+		hit.mouse_filter = Control.MOUSE_FILTER_STOP
+		hit.gui_input.connect(func(e: InputEvent):
+			if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+				squirmy_react())
+		parent.add_child(hit)
+	else:
+		squirmy.play_row("idle")
+
+
+## Rest behaviour: a few calm breaths, then one blink, repeat. Driven frame by frame from the "rest" sheet (frames
+## 2-6 are the blink, the others are breathing with open eyes).
+func _start_rest(squirmy: Node) -> void:
+	_squirmy = squirmy
+	squirmy.play_row("rest")
+	squirmy.sprite.pause()
+	_rest_seq = _build_rest_sequence()
+	_rest_i = 0
+	squirmy.sprite.frame = int(_rest_seq[0])
+	_rest_timer = Timer.new()
+	_rest_timer.name = "rest_timer"
+	_rest_timer.wait_time = 1.0 / REST_FPS
+	_rest_timer.timeout.connect(_rest_tick)
+	squirmy.add_child(_rest_timer)
+	_rest_timer.start()
+
+
+func _build_rest_sequence() -> Array:
+	var seq: Array = []
+	var breaths := randi_range(2, 3)
+	for _b in breaths:
+		for f in range(REST_BLINK_END + 1, 25):
+			seq.append(f)
+		for f in range(0, REST_BLINK_START):
+			seq.append(f)
+	for f in range(REST_BLINK_START, REST_BLINK_END + 1):
+		seq.append(f)
+	return seq
+
+
+func _rest_tick() -> void:
+	if _squirmy == null or not is_instance_valid(_squirmy) or _reacting:
+		return
+	_rest_i += 1
+	if _rest_i >= _rest_seq.size():
+		_rest_seq = _build_rest_sequence()
+		_rest_i = 0
+	_squirmy.sprite.frame = int(_rest_seq[_rest_i])
+
+
+## Tap on Squirmy: wave ("idle") or celebrate, chosen at random, once; then back to resting.
+func squirmy_react(row := "") -> void:
+	if _squirmy == null or not is_instance_valid(_squirmy) or _reacting:
+		return
+	var rows: Array = []
+	for r in ["idle", "celebrate"]:
+		if _squirmy.has_row(r):
+			rows.append(r)
+	if rows.is_empty():
+		return
+	var pick: String = row if row != "" and rows.has(row) else str(rows[randi() % rows.size()])
+	_reacting = true
+	_squirmy.play_row(pick)
+	var sf: SpriteFrames = _squirmy.sprite.sprite_frames
+	var secs := float(sf.get_frame_count(pick)) / maxf(1.0, sf.get_animation_speed(pick))
+	await get_tree().create_timer(secs).timeout
+	_reacting = false
+	if is_instance_valid(_squirmy) and _squirmy.is_inside_tree():
+		_squirmy.play_row("rest")
+		_squirmy.sprite.pause()
+		_rest_seq = _build_rest_sequence()
+		_rest_i = 0
+		_squirmy.sprite.frame = int(_rest_seq[0])
 
 
 ## Fixed one-picture background (`bg_home_static`): covers the screen, burrow and Squirmy stand on its path.
@@ -249,21 +333,51 @@ func _fit_static_stage() -> void:
 
 
 func _open_house() -> void:
-	Game.nav.go("house")
-
-
-## Squirmy waves once (one loop of "idle"), then goes back to resting.
-func _squirmy_wave(squirmy: Node, tm: Timer) -> void:
-	if not is_instance_valid(squirmy) or not squirmy.is_inside_tree():
+	if _leaving:
 		return
-	squirmy.play_row("idle")
-	var sf: SpriteFrames = squirmy.sprite.sprite_frames
-	var secs := float(sf.get_frame_count("idle")) / maxf(1.0, sf.get_animation_speed("idle"))
-	await get_tree().create_timer(secs).timeout
-	if is_instance_valid(squirmy) and squirmy.is_inside_tree():
-		squirmy.play_row("rest")
-		tm.wait_time = randf_range(7.0, 12.0)
-		tm.start()
+	_leaving = true
+	if static_stage == null or DisplayServer.get_name() == "headless":
+		Game.nav.go("house")
+		return
+	var fade := _black_overlay(0.0)
+	var tw := create_tween().set_parallel(true)
+	tw.tween_method(_set_zoom, 1.0, ZOOM_DOOR, 0.55).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	tw.tween_property(fade, "color:a", 1.0, 0.35).set_delay(0.22)
+	tw.chain().tween_callback(func(): Game.nav.go("house", {"zoom": "in"}))
+
+
+func _black_overlay(alpha: float) -> ColorRect:
+	var fade := ColorRect.new()
+	fade.name = "zoom_fade"
+	fade.color = Color(0.05, 0.03, 0.02, alpha)
+	fade.set_anchors_preset(Control.PRESET_FULL_RECT)
+	fade.mouse_filter = Control.MOUSE_FILTER_STOP
+	add_child(fade)
+	return fade
+
+
+## Zooms the fixed scene about the house door (z = 1 is the normal cover fit).
+func _set_zoom(z: float) -> void:
+	if static_stage == null:
+		return
+	var k := UI.cover_scale(size, SCREEN)
+	var base := (size - SCREEN * k) * 0.5 if size.x > 0.0 and size.y > 0.0 else Vector2.ZERO
+	var d := SCREEN * DOOR_POINT
+	static_stage.scale = Vector2(k, k) * z
+	static_stage.position = base + k * d * (1.0 - z)
+
+
+## Coming back from "Mi casita": start zoomed on the door and settle out, fading in from dark.
+func _zoom_out_arrival() -> void:
+	if static_stage == null or DisplayServer.get_name() == "headless" or str(params.get("zoom", "")) != "out":
+		return
+	var fade := _black_overlay(1.0)
+	fade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_set_zoom(ZOOM_DOOR)
+	var tw := create_tween().set_parallel(true)
+	tw.tween_method(_set_zoom, ZOOM_DOOR, 1.0, 0.55).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	tw.tween_property(fade, "color:a", 0.0, 0.45)
+	tw.chain().tween_callback(fade.queue_free)
 
 
 ## Builds the parallax world; false (nothing added) when any layer art is missing.

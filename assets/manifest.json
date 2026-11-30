@@ -840,6 +840,21 @@
           "loop": true,
           "path": "assets/sprites/hero/squirmy_idle_sheet.png",
           "x2": false
+        },
+        "rest": {
+          "anchor": [
+            150,
+            297
+          ],
+          "cols": 5,
+          "fps": 10,
+          "frame_h": 302,
+          "frame_w": 262,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/hero/squirmy_rest_sheet.png",
+          "x2": false
         }
       },
       "category": "hero",

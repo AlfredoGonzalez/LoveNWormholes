@@ -38,6 +38,7 @@ var stage: Control          # the 540 x 960 design area, scaled to cover the rea
 var _glow: TextureRect
 var _built := false
 var _overlay_opened_ms := 0
+var _leaving := false
 
 
 func _ready() -> void:
@@ -48,6 +49,7 @@ func ensure_built() -> void:
 	if _built:
 		return
 	_built = true
+	var arriving := str(params.get("zoom", "")) == "in" and DisplayServer.get_name() != "headless"
 	stage = Control.new()
 	stage.name = "stage"
 	stage.size = SCREEN
@@ -80,6 +82,35 @@ func ensure_built() -> void:
 	_build_lamp()
 	_build_top()
 	_fit_stage()
+	if arriving:   # we just came through the door: settle from a slight zoom-in, fading in from dark
+		var fade := _dark_overlay(1.0)
+		fade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_set_zoom(1.25)
+		var tw := create_tween().set_parallel(true)
+		tw.tween_method(_set_zoom, 1.25, 1.0, 0.55).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		tw.tween_property(fade, "color:a", 0.0, 0.45)
+		tw.chain().tween_callback(fade.queue_free)
+
+
+func _dark_overlay(alpha: float) -> ColorRect:
+	var fade := ColorRect.new()
+	fade.name = "zoom_fade"
+	fade.color = Color(0.05, 0.03, 0.02, alpha)
+	fade.set_anchors_preset(Control.PRESET_FULL_RECT)
+	fade.mouse_filter = Control.MOUSE_FILTER_STOP
+	add_child(fade)
+	return fade
+
+
+## Zoom of the whole room about its centre (z = 1 is the normal cover fit).
+func _set_zoom(z: float) -> void:
+	if stage == null:
+		return
+	var k := UI.cover_scale(size, SCREEN)
+	var base := (size - SCREEN * k) * 0.5 if size.x > 0.0 and size.y > 0.0 else Vector2.ZERO
+	var d := SCREEN * 0.5
+	stage.scale = Vector2(k, k) * z
+	stage.position = base + k * d * (1.0 - z)
 
 
 ## The design area covers the whole screen (tall phones show more height, nothing is left grey).
@@ -261,4 +292,14 @@ func back() -> void:
 	if overlay != null and is_instance_valid(overlay):
 		close_photo()
 		return
-	Game.nav.go("home")
+	if _leaving:
+		return
+	_leaving = true
+	if stage == null or DisplayServer.get_name() == "headless":
+		Game.nav.go("home")
+		return
+	var fade := _dark_overlay(0.0)   # step back out through the door: zoom out while fading to dark
+	var tw := create_tween().set_parallel(true)
+	tw.tween_method(_set_zoom, 1.0, 0.78, 0.4).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	tw.tween_property(fade, "color:a", 1.0, 0.32).set_delay(0.08)
+	tw.chain().tween_callback(func(): Game.nav.go("home", {"zoom": "out"}))
