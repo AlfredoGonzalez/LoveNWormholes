@@ -305,6 +305,9 @@ func _make_node(idx: int, center: Vector2, is_current: bool) -> Control:
 	if boss:
 		var bl := UI.label(Game.t("glossary.boss"), 14, UI.RED, HORIZONTAL_ALIGNMENT_CENTER)
 		bl.autowrap_mode = TextServer.AUTOWRAP_OFF
+		bl.add_theme_color_override("font_color", Color("C8453B"))
+		bl.add_theme_color_override("font_outline_color", Color("FFF7E6"))
+		bl.add_theme_constant_override("outline_size", 6)   # readable on light and dark maps
 		bl.position = Vector2(sz * 0.5 - 40.0, -20.0)   # above the medallion (below it the trail arrives)
 		bl.size = Vector2(80, 18)
 		bl.mouse_filter = Control.MOUSE_FILTER_IGNORE

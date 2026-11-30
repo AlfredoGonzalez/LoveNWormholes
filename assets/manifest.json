@@ -434,6 +434,56 @@
       "kind": "image",
       "path": "assets/images/ui/house_table.png"
     },
+    "icon_boss_1": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 128,
+      "id": "icon_boss_1",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_boss_1.png"
+    },
+    "icon_boss_2": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 120,
+      "id": "icon_boss_2",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_boss_2.png"
+    },
+    "icon_boss_3": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 118,
+      "frame_w": 128,
+      "id": "icon_boss_3",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_boss_3.png"
+    },
+    "icon_boss_4": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 124,
+      "frame_w": 128,
+      "id": "icon_boss_4",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_boss_4.png"
+    },
+    "icon_boss_5": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 124,
+      "id": "icon_boss_5",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/icon_boss_5.png"
+    },
     "icon_capsule": {
       "category": "icon",
       "facing": "right",
@@ -651,6 +701,38 @@
       "id": "map_era1",
       "kind": "image",
       "path": "assets/images/backgrounds/map_era1.jpg"
+    },
+    "map_era2": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "map_era2",
+      "kind": "image",
+      "path": "assets/images/backgrounds/map_era2.jpg"
+    },
+    "map_era3": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "map_era3",
+      "kind": "image",
+      "path": "assets/images/backgrounds/map_era3.jpg"
+    },
+    "map_era4": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "map_era4",
+      "kind": "image",
+      "path": "assets/images/backgrounds/map_era4.jpg"
+    },
+    "map_era5": {
+      "category": "image",
+      "frame_h": 1376,
+      "frame_w": 768,
+      "id": "map_era5",
+      "kind": "image",
+      "path": "assets/images/backgrounds/map_era5.jpg"
     },
     "p1_club_worm": {
       "anims": {
