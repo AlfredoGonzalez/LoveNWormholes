@@ -13,7 +13,7 @@ const NODE_POS := [
 	Vector2(0.50, 0.850), Vector2(0.33, 0.780), Vector2(0.50, 0.715), Vector2(0.68, 0.650), Vector2(0.50, 0.585),
 	Vector2(0.30, 0.520), Vector2(0.48, 0.455), Vector2(0.68, 0.400), Vector2(0.50, 0.335), Vector2(0.45, 0.255),
 ]
-const TRAIL_DOT_GAP := 13.0
+const TRAIL_DOT_GAP := 15.0
 const TRAIL_BEND := 18.0
 
 var selected_era := 1
@@ -242,6 +242,14 @@ func _make_node(idx: int, center: Vector2, is_current: bool) -> Control:
 		flat.set_anchors_preset(Control.PRESET_FULL_RECT)
 		flat.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		holder.add_child(flat)
+	var portrait: Control = null
+	if boss:   # the boss's face inside the medallion (dim while locked); the "B" / padlock only without that art
+		portrait = SpriteFactory.icon("icon_boss_%d" % selected_era, sz * 0.66)
+		if portrait != null:
+			portrait.name = "boss_portrait"
+			portrait.position = Vector2(sz * 0.17, sz * 0.14)
+			portrait.modulate = Color.WHITE if unlocked else Color(0.32, 0.3, 0.3, 1.0)
+			holder.add_child(portrait)
 	var b := Button.new()
 	b.name = "stage_%d" % idx
 	b.size = Vector2(sz, sz)
@@ -260,20 +268,21 @@ func _make_node(idx: int, center: Vector2, is_current: bool) -> Control:
 		b.add_theme_color_override("font_outline_color", Color("5B3A22"))
 		b.add_theme_constant_override("outline_size", 5)
 	if not unlocked:
-		var lock := SpriteFactory.icon("icon_lock", sz * 0.5)
+		var lock := SpriteFactory.icon("icon_lock", sz * (0.3 if portrait != null else 0.5))
 		if lock != null:
 			b.text = ""
 			lock.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-			lock.offset_left = -sz * 0.25
-			lock.offset_right = sz * 0.25
-			lock.offset_top = -sz * 0.25
-			lock.offset_bottom = sz * 0.25
+			var half := sz * (0.15 if portrait != null else 0.25)
+			lock.offset_left = -half
+			lock.offset_right = half
+			lock.offset_top = -half + (sz * 0.2 if portrait != null else 0.0)
+			lock.offset_bottom = half + (sz * 0.2 if portrait != null else 0.0)
 			b.add_child(lock)
 		else:
 			b.text = "🔒"
 		b.disabled = true
 	else:
-		b.text = "B" if boss else str(idx)
+		b.text = "" if portrait != null else ("B" if boss else str(idx))
 		b.pressed.connect(UI._tap_sound)
 		b.pressed.connect(open_stage.bind(selected_era, idx))
 	holder.add_child(b)
@@ -348,7 +357,8 @@ class TrailDots extends Control:
 			var mid := (a + b) * 0.5
 			var perp := (b - a).orthogonal().normalized() * (LevelSelectScreen.TRAIL_BEND if i % 2 == 0 else -LevelSelectScreen.TRAIL_BEND)
 			var ctrl := mid + perp
-			var col := Color(0.36, 0.23, 0.13, 0.85 if i < _open_upto else 0.35)
+			var col := Color(0.33, 0.2, 0.1, 1.0 if i < _open_upto else 0.7)
+			var rim := Color(1.0, 0.97, 0.88, 0.95 if i < _open_upto else 0.7)
 			var prev := a
 			var acc := 0.0
 			var steps := 48
@@ -359,4 +369,5 @@ class TrailDots extends Control:
 				prev = p
 				if acc >= LevelSelectScreen.TRAIL_DOT_GAP:
 					acc = 0.0
-					draw_circle(p, 3.0, col)
+					draw_circle(p, 5.6, rim)   # cream rim so the dots read on rivers and rocks too
+					draw_circle(p, 3.9, col)
