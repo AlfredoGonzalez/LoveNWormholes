@@ -16,7 +16,7 @@
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Dino Valley: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, has just tumbled out of a small swirling portal onto the grass of a prehistoric valley with giant ferns, a smoking volcano in the distance and a few grumpy black ants with red head bands peeking out from behind a rock. Warm morning light. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Dino Valley: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, has just tumbled out of a small swirling portal onto the grass of a prehistoric valley with giant ferns, a smoking volcano in the distance and a few grumpy black ants with red head bands peeking out from behind a rock. Warm morning light. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-002 · Historia: Era 1 cierre: Rexy cae
@@ -30,7 +30,7 @@ Dino Valley: Squirmy, a bright-green worm with a lighter yellow-green belly, big
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Rexy, a big chubby green T-Rex with a red bandana and tiny arms, sits dazed on the ground with little stars around his head, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, holds up a glowing golden shard of a clockwork orb in wonder, and a single white daisy petal floats down through the air between them. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Rexy, a big chubby green T-Rex with a red bandana and tiny arms, sits dazed on the ground with little stars around his head, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, holds up a glowing golden shard of a clockwork orb in wonder, and a single white daisy petal floats down through the air between them. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-003 · Historia: Era 2 apertura: Arenas Escarabajo
@@ -44,7 +44,7 @@ Rexy, a big chubby green T-Rex with a red bandana and tiny arms, sits dazed on t
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Scarab Sands: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, stands on a golden dune with a small pile of sand on his cap and sand in his eyes, squinting under a hot noon sun, while a legion of golden scarab beetle soldiers marches over the dunes toward him and three pyramids shine in the distance. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Scarab Sands: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, stands on a golden dune with a small pile of sand on his cap and sand in his eyes, squinting under a hot noon sun, while a legion of golden scarab beetle soldiers marches over the dunes toward him and three pyramids shine in the distance. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-004 · Historia: Era 2 cierre: Faraón y nota
@@ -58,7 +58,7 @@ Scarab Sands: Squirmy, a bright-green worm with a lighter yellow-green belly, bi
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-The Pharaoh Scarab, a giant golden scarab with a striped pharaoh headdress, gently hands a glowing golden shard to Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, while a small rolled papyrus note with a tiny doodle of a daisy flutters between them (no readable text); a sphinx statue sits in the background. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+The Pharaoh Scarab, a giant golden scarab with a striped pharaoh headdress, gently hands a glowing golden shard to Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, while a small rolled papyrus note with a tiny doodle of a daisy flutters between them (no readable text); a sphinx statue sits in the background. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-005 · Historia: Era 3 apertura: Reino de las Migajas
@@ -72,7 +72,7 @@ The Pharaoh Scarab, a giant golden scarab with a striped pharaoh headdress, gent
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-The Kingdom of Crumbs: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks hungrily and determinedly up at a medieval village where the towers and walls look like giant loaves of bread and cheese crumbs, with beetle knights on patrol, colorful banners and two windmills, soft afternoon light. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+The Kingdom of Crumbs: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks hungrily and determinedly up at a medieval village where the towers and walls look like giant loaves of bread and cheese crumbs, with beetle knights on patrol, colorful banners and two windmills, soft afternoon light. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-006 · Historia: Era 3 cierre: Sir Sizzle llora
@@ -86,7 +86,7 @@ The Kingdom of Crumbs: Squirmy, a bright-green worm with a lighter yellow-green 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Sir Sizzle, a chubby red-orange dragon in a dented tin helmet, sniffles with a big tear and a runny nose while holding out a glowing golden shard in one claw; a stick with a toasted marshmallow lies on the ground by a tiny campfire, and Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks up at him kindly. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Sir Sizzle, a chubby red-orange dragon in a dented tin helmet, sniffles with a big tear and a runny nose while holding out a glowing golden shard in one claw; a stick with a toasted marshmallow lies on the ground by a tiny campfire, and Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks up at him kindly. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-007 · Historia: Era 4 apertura: Ciudad Vapor
@@ -100,7 +100,7 @@ Sir Sizzle, a chubby red-orange dragon in a dented tin helmet, sniffles with a b
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Steam City: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, politely tips his cap toward a scowling clockwork cockroach with a wrench, between tall brass towers, screaming pipes, big gears and clouds of white steam, dusk light with warm orange windows. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Steam City: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, politely tips his cap toward a scowling clockwork cockroach with a wrench, between tall brass towers, screaming pipes, big gears and clouds of white steam, dusk light with warm orange windows. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-008 · Historia: Era 4 cierre: la Reina Mecánica se apaga
@@ -114,7 +114,7 @@ Steam City: Squirmy, a bright-green worm with a lighter yellow-green belly, big 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-The Clockwork Queen, a large brass mechanical spider with a small golden crown, sits powered down with her glass dome open; inside the gears a tiny glowing recorder plays sound waves shaped like little hearts and a daisy, and Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, holds his cap in his hands with watery eyes while a little steam drifts by. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+The Clockwork Queen, a large brass mechanical spider with a small golden crown, sits powered down with her glass dome open; inside the gears a tiny glowing recorder plays sound waves shaped like little hearts and a daisy, and Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, holds his cap in his hands with watery eyes while a little steam drifts by. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-009 · Historia: Era 5 apertura: Órbita Neón + Count Magpie
@@ -128,7 +128,7 @@ The Clockwork Queen, a large brass mechanical spider with a small golden crown, 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Neon Orbit: on a floating futuristic platform with a huge ringed planet and stars behind, Count Magpie, a plump dapper black-and-white magpie with an indigo top hat, a gold monocle and a short dark-blue cape, perches smugly on a heap of shiny gadgets holding a golden shard, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks up at him. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Neon Orbit: on a floating futuristic platform with a huge ringed planet and stars behind, Count Magpie, a plump dapper black-and-white magpie with an indigo top hat, a gold monocle and a short dark-blue cape, perches smugly on a heap of shiny gadgets holding a golden shard, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, looks up at him. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-010 · Historia: Era 5 cierre: cae Count Magpie 3000
@@ -142,7 +142,7 @@ Neon Orbit: on a floating futuristic platform with a huge ringed planet and star
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Count Magpie 3000, a giant chrome-and-indigo mechanical magpie, has crashed into a big pile of his own shiny trinkets, sparks flying and one tiny tear on his cheek, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, grabs the last glowing golden shard from the heap. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Count Magpie 3000, a giant chrome-and-indigo mechanical magpie, has crashed into a big pile of his own shiny trinkets, sparks flying and one tiny tear on his cheek, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, grabs the last glowing golden shard from the heap. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-011 · Historia: Final 1: el Núcleo se reensambla
@@ -156,7 +156,7 @@ Count Magpie 3000, a giant chrome-and-indigo mechanical magpie, has crashed into
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, clicks the last of five glowing golden shards into the five round gem sockets of the apple-sized golden-and-teal clockwork orb, the orb humming with bright light and a swirling golden-and-teal portal beginning to open above it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, clicks the last of five glowing golden shards into the five round gem sockets of the apple-sized golden-and-teal clockwork orb, the orb humming with bright light and a swirling golden-and-teal portal beginning to open above it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-012 · Historia: Final 2: Wormina vuelve
@@ -170,7 +170,7 @@ Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, steps out of a swirling golden-and-teal portal with her arms open and a huge happy smile, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, runs toward her with sand falling out of his cap, golden light all around. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, steps out of a swirling golden-and-teal portal with her arms open and a huge happy smile, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, runs toward her with sand falling out of his cap, golden light all around. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-013 · Historia: Final 3, de vuelta en el jardín
@@ -184,7 +184,7 @@ Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a 
 - **Origen:** H12
 
 ```text
-Two small earthworms reunited and snuggling together in a garden at sunset: a bright-green worm with a lighter yellow-green belly and a black baseball cap with a letter A, and a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, with a repaired glowing golden-and-teal clockwork orb resting softly in the grass and one black-and-white feather floating down. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, warm and tender mood, comic-book panel composition with no text, no logos and no UI.
+Two small earthworms reunited and snuggling together in a garden at sunset: a bright-green worm with a lighter yellow-green belly and a black baseball cap with a letter A, and a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, with a repaired glowing golden-and-teal clockwork orb resting softly in the grass and one black-and-white feather floating down. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, warm and tender mood, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-014 · Historia: Final 4: un sexto engarce brilla
@@ -198,7 +198,7 @@ Two small earthworms reunited and snuggling together in a garden at sunset: a br
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-The golden-and-teal clockwork orb rests in the garden grass at dusk, a sixth gem socket now glowing in a new mysterious color, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, lean in with surprised wide eyes. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+The golden-and-teal clockwork orb rests in the garden grass at dusk, a sixth gem socket now glowing in a new mysterious color, while Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, lean in with surprised wide eyes. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### H-015 · Gráfico de funciones de Google Play
@@ -212,7 +212,7 @@ The golden-and-teal clockwork orb rests in the garden grass at dusk, a sixth gem
 - **Origen:** H14
 
 ```text
-A wide banner scene of a bright-green earthworm hero with a black baseball cap with a letter A leading a line of small golden-yellow worm soldiers dressed for different eras (a caveman fur tunic, an Egyptian headdress, a knight helmet, steampunk goggles and a futuristic visor) toward the right, in front of a huge glowing golden-and-teal time portal, with a big sky full of clouds and gears. Leave the left third calm and open for a title to be added later. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 2:1 landscape image with no text, no logos and no UI.
+A wide banner scene of a bright-green earthworm hero with a black baseball cap with a letter A leading a line of small golden-yellow worm soldiers dressed for different eras (a caveman fur tunic, an Egyptian headdress, a knight helmet, steampunk goggles and a futuristic visor) toward the right, in front of a huge glowing golden-and-teal time portal, with a big sky full of clouds and gears. Leave the left third calm and open for a title to be added later. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 2:1 landscape image with no text, no logos and no UI.
 ```
 
 ### H-016 · Portal con vistazos de las eras (opcional)
@@ -226,5 +226,5 @@ A wide banner scene of a bright-green earthworm hero with a black baseball cap w
 - **Origen:** H11
 
 ```text
-Seen from behind, a small bright-green earthworm with a black baseball cap worn backward-tilted stands bravely in front of a huge swirling teal-and-gold time portal in the sky, with small glimpses inside the portal of a dinosaur valley, a pyramid, a castle, a steam city and a planet in space. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, epic and funny mood, comic-book panel composition with no text, no logos and no UI.
+Seen from behind, a small bright-green earthworm with a black baseball cap worn backward-tilted stands bravely in front of a huge swirling teal-and-gold time portal in the sky, with small glimpses inside the portal of a dinosaur valley, a pyramid, a castle, a steam city and a planet in space. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, epic and funny mood, comic-book panel composition with no text, no logos and no UI.
 ```

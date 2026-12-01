@@ -859,7 +859,7 @@ def anim_prompt(c, anim, orig, x2):
     lines = []
     lines.append(f"Using the attached reference image ({c['id']}_ref.png) as the exact design of the character, draw an animation sprite sheet of {who} performing the '{anim}' animation.")
     lines.append(f"Character identity, to stay consistent: {c['identity']}")
-    lines.append(f"Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.")
+    lines.append(f"Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.")
     lines.append(
         "Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). "
         f"Each cell holds exactly one full-body copy of the same character, side view facing {face}, with identical size, identical proportions and {ground} in every cell, "
@@ -891,15 +891,15 @@ SIZE_TXT = {
     "feature": "2:1 apaisada; si Gemini no da 2:1, generar 16:9 y recortar a 1024x500 px finales",
     "tex": "1:1 cuadrada, 1024x1024 px, que se pueda repetir en mosaico",
 }
-ICON_TAIL = ("Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, "
+ICON_TAIL = ("Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, "
              "cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly "
              "flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. "
              "Do not use magenta or pink anywhere on the icon. Square 1:1 image.")
-PROJ_TAIL = ("Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, "
+PROJ_TAIL = ("Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, "
              "cute rounded shapes and friendly saturated colors. One single small object, side view pointing right, centered with a wide empty margin, "
              "drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. "
              "Do not use magenta or pink anywhere on the subject. Square 1:1 image.")
-STORY_TAIL = ("Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, "
+STORY_TAIL = ("Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, "
               "cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.")
 SQ = ("Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A")
 WO = ("Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair")

@@ -16,7 +16,7 @@ Arte de cápsulas y reliquias (12 iconos, 3 insignias de rareza, cápsula abiert
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-The glossy egg-shaped time capsule with a golden half and a teal half, cracked open along its seam with a burst of warm golden light, tiny gears, small stars and sparkles flying out of it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+The glossy egg-shaped time capsule with a golden half and a teal half, cracked open along its seam with a burst of warm golden light, tiny gears, small stars and sparkles flying out of it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-002 · Insignia de rareza: común
@@ -30,7 +30,7 @@ The glossy egg-shaped time capsule with a golden half and a teal half, cracked o
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A rarity badge for a game collection: a round leaf-green medallion with a plain smooth rim and a single small white sparkle, no letters and no symbols other than described. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A rarity badge for a game collection: a round leaf-green medallion with a plain smooth rim and a single small white sparkle, no letters and no symbols other than described. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-003 · Insignia de rareza: rara
@@ -44,7 +44,7 @@ A rarity badge for a game collection: a round leaf-green medallion with a plain 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A rarity badge for a game collection: a round turquoise-blue medallion with a faceted silver rim and two bright white sparkles, no letters and no symbols other than described. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A rarity badge for a game collection: a round turquoise-blue medallion with a faceted silver rim and two bright white sparkles, no letters and no symbols other than described. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-004 · Insignia de rareza: épica
@@ -58,7 +58,7 @@ A rarity badge for a game collection: a round turquoise-blue medallion with a fa
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A rarity badge for a game collection: a round deep-indigo medallion with a thick gold rim, a bright golden star in the center and several glowing sparkles, no letters and no symbols other than described. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A rarity badge for a game collection: a round deep-indigo medallion with a thick gold rim, a bright golden star in the center and several glowing sparkles, no letters and no symbols other than described. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-005 · Reliquia: Sticky Seed (común, comida)
@@ -72,7 +72,7 @@ A rarity badge for a game collection: a round deep-indigo medallion with a thick
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a plump brown seed with a tiny green sprout on top, coated in a drip of golden sticky syrup. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a plump brown seed with a tiny green sprout on top, coated in a drip of golden sticky syrup. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-006 · Reliquia: Lucky Clover (común, monedas)
@@ -86,7 +86,7 @@ A collectible relic icon: a plump brown seed with a tiny green sprout on top, co
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a bright green four-leaf clover with a tiny golden coin glinting in the middle. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a bright green four-leaf clover with a tiny golden coin glinting in the middle. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-007 · Reliquia: Tough Pebble (común, vida de base)
@@ -100,7 +100,7 @@ A collectible relic icon: a bright green four-leaf clover with a tiny golden coi
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a smooth round gray pebble with a darker stripe and a tiny determined face of two dots and a small line. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a smooth round gray pebble with a darker stripe and a tiny determined face of two dots and a small line. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-008 · Reliquia: Sharp Thorn (común, daño)
@@ -114,7 +114,7 @@ A collectible relic icon: a smooth round gray pebble with a darker stripe and a 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a single curved rose thorn, pointy and glossy dark green with a bright white highlight. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a single curved rose thorn, pointy and glossy dark green with a bright white highlight. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-009 · Reliquia: Quick Sprout (común, reducción de espera)
@@ -128,7 +128,7 @@ A collectible relic icon: a single curved rose thorn, pointy and glossy dark gre
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a young green sprout with two leaves bursting out of the soil with small speed lines. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a young green sprout with two leaves bursting out of the soil with small speed lines. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-010 · Reliquia: Cozy Mushroom (común, vida de unidades)
@@ -142,7 +142,7 @@ A collectible relic icon: a young green sprout with two leaves bursting out of t
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a red mushroom cap with cream dots on a short cream stalk, with a warm cozy glow. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a red mushroom cap with cream dots on a short cream stalk, with a warm cozy glow. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-011 · Reliquia: Golden Dewdrop (rara, monedas)
@@ -156,7 +156,7 @@ A collectible relic icon: a red mushroom cap with cream dots on a short cream st
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a perfect golden dewdrop hanging from a small green leaf tip with a bright white highlight. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a perfect golden dewdrop hanging from a small green leaf tip with a bright white highlight. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-012 · Reliquia: Echo Seashell (rara, comida)
@@ -170,7 +170,7 @@ A collectible relic icon: a perfect golden dewdrop hanging from a small green le
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a spiral cream-and-turquoise seashell with three soft curved sound waves coming from its opening. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a spiral cream-and-turquoise seashell with three soft curved sound waves coming from its opening. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-013 · Reliquia: Mini Hourglass (rara, espera de poderes)
@@ -184,7 +184,7 @@ A collectible relic icon: a spiral cream-and-turquoise seashell with three soft 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a tiny hourglass with a golden frame and glowing teal sand, a few sparkles around it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a tiny hourglass with a golden frame and glowing teal sand, a few sparkles around it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-014 · Reliquia: Wormina's Daisy (rara, vida de unidades)
@@ -198,7 +198,7 @@ A collectible relic icon: a tiny hourglass with a golden frame and glowing teal 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a white daisy with a yellow center and a tiny green stem with one leaf, a soft warm glow around it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a white daisy with a yellow center and a tiny green stem with one leaf, a soft warm glow around it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-015 · Reliquia: Chrono Gear (épica, comida)
@@ -212,7 +212,7 @@ A collectible relic icon: a white daisy with a yellow center and a tiny green st
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a polished golden clockwork gear with a glowing teal center and tiny sparks of light. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a polished golden clockwork gear with a glowing teal center and tiny sparks of light. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-016 · Reliquia: Time Crown (épica, daño)
@@ -226,7 +226,7 @@ A collectible relic icon: a polished golden clockwork gear with a glowing teal c
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A collectible relic icon: a small golden crown whose points are tiny gears, with a glowing teal gem in the front and sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A collectible relic icon: a small golden crown whose points are tiny gears, with a glowing teal gem in the front and sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-017 · Tienda: Pack de 80 gemas
@@ -240,7 +240,7 @@ A collectible relic icon: a small golden crown whose points are tiny gears, with
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a tiny pile of three faceted teal-blue gems with white highlights and one sparkle. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a tiny pile of three faceted teal-blue gems with white highlights and one sparkle. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-018 · Tienda: Pack de 450 gemas
@@ -254,7 +254,7 @@ A shop product icon: a tiny pile of three faceted teal-blue gems with white high
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a small brown leather pouch tied with a string, spilling several faceted teal-blue gems with white highlights. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a small brown leather pouch tied with a string, spilling several faceted teal-blue gems with white highlights. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-019 · Tienda: Pack de 1000 gemas
@@ -268,7 +268,7 @@ A shop product icon: a small brown leather pouch tied with a string, spilling se
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a wooden treasure chest, open and overflowing with faceted teal-blue gems and sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a wooden treasure chest, open and overflowing with faceted teal-blue gems and sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-020 · Tienda: Pack de 2200 gemas
@@ -282,7 +282,7 @@ A shop product icon: a wooden treasure chest, open and overflowing with faceted 
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a big golden treasure chest with a mountain of faceted teal-blue gems pouring out and many sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a big golden treasure chest with a mountain of faceted teal-blue gems pouring out and many sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-021 · Tienda: Pack inicial
@@ -296,7 +296,7 @@ A shop product icon: a big golden treasure chest with a mountain of faceted teal
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a small teal gift box tied with a golden ribbon, with a tiny black baseball cap with a letter A and a golden time capsule peeking out of the top. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a small teal gift box tied with a golden ribbon, with a tiny black baseball cap with a letter A and a golden time capsule peeking out of the top. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-022 · Tienda: Golden Pass
@@ -310,7 +310,7 @@ A shop product icon: a small teal gift box tied with a golden ribbon, with a tin
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A shop product icon: a shiny golden ticket with a clock-gear emblem in the center, a scalloped edge and sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A shop product icon: a shiny golden ticket with a clock-gear emblem in the center, a scalloped edge and sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### D-023 · Squirmy skin Pirata: referencia de personaje
@@ -324,7 +324,7 @@ A shop product icon: a shiny golden ticket with a clock-gear emblem in the cente
 - **Origen:** A06 (descripción de diseño)
 
 ```text
-Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as a pirate with a small black tricorn hat with a gold star instead of his cap and a tiny black eyepatch. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as a pirate with a small black tricorn hat with a gold star instead of his cap and a tiny black eyepatch. Clean polished storybook cartoon illustration with smooth soft shading, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### D-024 · Squirmy skin Pirata: idle (reposo)
@@ -340,7 +340,7 @@ Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green seg
 ```text
 Using the attached reference image (squirmy_skin_pirate_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'idle' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a pirate: small black tricorn hat with a gold star and a tiny black eyepatch (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: Squirmy in his pirate outfit stands upright like a friendly question mark and breathes; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -366,7 +366,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_pirate_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_slam' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a pirate: small black tricorn hat with a gold star and a tiny black eyepatch (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting Squirm Slam: Squirmy in his pirate outfit coils like a spring, rises high and slams his front half into the ground. Key moment (impact) on frame 18. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -393,7 +393,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_pirate_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_power' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a pirate: small black tricorn hat with a gold star and a tiny black eyepatch (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting a generic power: Squirmy in his pirate outfit calls on a swirl of golden and teal light. Key moment (light burst) on frame 17. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -420,7 +420,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_pirate_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'hurt' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a pirate: small black tricorn hat with a gold star and a tiny black eyepatch (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Getting hurt: a short flinch and a wobbling recovery; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -446,7 +446,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_pirate_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'celebrate' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a pirate: small black tricorn hat with a gold star and a tiny black eyepatch (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Celebrating: a happy jump with a fist pump, a spin and a tricorn hat tip. Key moment (top of the jump) around frame 12. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -471,7 +471,7 @@ Motion by frames:
 - **Origen:** A07 (descripción de diseño)
 
 ```text
-Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as a knight with a tiny shiny silver helmet with a blue plume instead of his cap and a small round silver shield strapped to his body. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as a knight with a tiny shiny silver helmet with a blue plume instead of his cap and a small round silver shield strapped to his body. Clean polished storybook cartoon illustration with smooth soft shading, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### D-030 · Squirmy skin Caballero: idle (reposo)
@@ -487,7 +487,7 @@ Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green seg
 ```text
 Using the attached reference image (squirmy_skin_knight_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'idle' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a knight: tiny shiny silver helmet with a blue plume and a small round silver shield strapped on (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: Squirmy in his knight outfit stands upright like a friendly question mark and breathes; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -513,7 +513,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_knight_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_slam' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a knight: tiny shiny silver helmet with a blue plume and a small round silver shield strapped on (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting Squirm Slam: Squirmy in his knight outfit coils like a spring, rises high and slams his front half into the ground. Key moment (impact) on frame 18. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -540,7 +540,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_knight_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_power' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a knight: tiny shiny silver helmet with a blue plume and a small round silver shield strapped on (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting a generic power: Squirmy in his knight outfit calls on a swirl of golden and teal light. Key moment (light burst) on frame 17. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -567,7 +567,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_knight_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'hurt' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a knight: tiny shiny silver helmet with a blue plume and a small round silver shield strapped on (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Getting hurt: a short flinch and a wobbling recovery; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -593,7 +593,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_knight_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'celebrate' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as a knight: tiny shiny silver helmet with a blue plume and a small round silver shield strapped on (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Celebrating: a happy jump with a fist pump, a spin and a helmet tip. Key moment (top of the jump) around frame 12. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -618,7 +618,7 @@ Motion by frames:
 - **Origen:** A08 (descripción de diseño)
 
 ```text
-Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as an astronaut with a round clear glass space helmet instead of his cap and a small white backpack with a tiny antenna. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green segmented belly, big round brown eyes with white highlights, soft peach-pink blushing cheeks and two small simple hands, dressed as an astronaut with a round clear glass space helmet instead of his cap and a small white backpack with a tiny antenna. Clean polished storybook cartoon illustration with smooth soft shading, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### D-036 · Squirmy skin Astronauta: idle (reposo)
@@ -634,7 +634,7 @@ Squirmy, a small cheerful bright-green earthworm with a lighter yellow-green seg
 ```text
 Using the attached reference image (squirmy_skin_astronaut_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'idle' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as an astronaut: round clear glass space helmet and a small white backpack with a tiny antenna (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: Squirmy in his astronaut outfit stands upright like a friendly question mark and breathes; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -660,7 +660,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_astronaut_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_slam' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as an astronaut: round clear glass space helmet and a small white backpack with a tiny antenna (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting Squirm Slam: Squirmy in his astronaut outfit coils like a spring, rises high and slams his front half into the ground. Key moment (impact) on frame 18. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -687,7 +687,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_astronaut_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'cast_power' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as an astronaut: round clear glass space helmet and a small white backpack with a tiny antenna (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Casting a generic power: Squirmy in his astronaut outfit calls on a swirl of golden and teal light. Key moment (light burst) on frame 17. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -714,7 +714,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_astronaut_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'hurt' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as an astronaut: round clear glass space helmet and a small white backpack with a tiny antenna (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Getting hurt: a short flinch and a wobbling recovery; he stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -740,7 +740,7 @@ Motion by frames:
 ```text
 Using the attached reference image (squirmy_skin_astronaut_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'celebrate' animation.
 Character identity, to stay consistent: Squirmy the bright-green worm dressed as an astronaut: round clear glass space helmet and a small white backpack with a tiny antenna (no cap).
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: Celebrating: a happy jump with a fist pump, a spin and a helmet tip. Key moment (top of the jump) around frame 12. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.

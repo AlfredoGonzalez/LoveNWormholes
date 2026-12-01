@@ -13,7 +13,7 @@ Colores de referencia: crema #FFF7E6, marrón de borde #5B3A22, naranja #F28C28,
 - **Archivo de salida:** `bg_home_static.png`
 
 ```text
-A sunny storybook forest clearing seen from a slightly high front view in a vertical 9:16 composition: dense green tree canopy and tree trunks across the top 14%, a calm open meadow with a winding dirt path running horizontally across the middle (45% to 55% of the height), clovers, daisies and small ferns, soft golden light, gentle haze in the background. The lower 40% is soft quiet grass with very little detail. Keep the center of the image uncluttered and keep important details away from the left and right edges. No characters, no animals, no house, no burrow, no text, no interface. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Vertical 9:16 image.
+A sunny storybook forest clearing seen from a slightly high front view in a vertical 9:16 composition: dense green tree canopy and tree trunks across the top 14%, a calm open meadow with a winding dirt path running horizontally across the middle (45% to 55% of the height), clovers, daisies and small ferns, soft golden light, gentle haze in the background. The lower 40% is soft quiet grass with very little detail. Keep the center of the image uncluttered and keep important details away from the left and right edges. No characters, no animals, no house, no burrow, no text, no interface. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Vertical 9:16 image.
 ```
 
 ### I-002 · Marco de ficha (monedas, gemas, cápsulas)
@@ -26,7 +26,7 @@ A sunny storybook forest clearing seen from a slightly high front view in a vert
 - **Archivo de salida:** `ui_chip.png`
 
 ```text
-A single empty horizontal pill-shaped UI frame, about 4 times wider than tall, filled with warm cream (#FFF7E6) with a thin parchment texture, a thick warm dark-brown outline (#5B3A22) and a subtle inner lighter edge. Completely empty inside: no icon, no text, no number. Perfectly symmetrical left and right. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty horizontal pill-shaped UI frame, about 4 times wider than tall, filled with warm cream (#FFF7E6) with a thin parchment texture, a thick warm dark-brown outline (#5B3A22) and a subtle inner lighter edge. Completely empty inside: no icon, no text, no number. Perfectly symmetrical left and right. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-003 · Marco de botón cuadrado (ajustes y diario)
@@ -39,7 +39,7 @@ A single empty horizontal pill-shaped UI frame, about 4 times wider than tall, f
 - **Archivo de salida:** `ui_btn_square.png`
 
 ```text
-A single empty rounded-square UI button frame, warm cream (#FFF7E6) fill with a thin parchment texture, a thick warm dark-brown outline (#5B3A22), a soft lighter bevel on the top edge and a small darker bottom edge to suggest a raised button. Completely empty inside: no icon, no text. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty rounded-square UI button frame, warm cream (#FFF7E6) fill with a thin parchment texture, a thick warm dark-brown outline (#5B3A22), a soft lighter bevel on the top edge and a small darker bottom edge to suggest a raised button. Completely empty inside: no icon, no text. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-004 · Insignia roja de aviso
@@ -52,7 +52,7 @@ A single empty rounded-square UI button frame, warm cream (#FFF7E6) fill with a 
 - **Archivo de salida:** `ui_badge.png`
 
 ```text
-A single empty round red notification badge, glossy tomato red (#C8453B) with a small white highlight, a thick warm dark-brown outline (#5B3A22). Completely empty: no number, no text. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty round red notification badge, glossy tomato red (#C8453B) with a small white highlight, a thick warm dark-brown outline (#5B3A22). Completely empty: no number, no text. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-005 · Tarjeta de etapa
@@ -65,7 +65,7 @@ A single empty round red notification badge, glossy tomato red (#C8453B) with a 
 - **Archivo de salida:** `ui_panel_stage.png`
 
 ```text
-A single empty horizontal UI card, about 2.6 times wider than tall, warm cream parchment paper (#FFF7E6) with subtle paper grain, rounded corners, a thick warm dark-brown outline (#5B3A22) and a thin lighter inner border line. Completely empty inside: no text, no icons, no decoration in the middle; corners and edges slightly ornamented with tiny leaf details only on the outline. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty horizontal UI card, about 2.6 times wider than tall, warm cream parchment paper (#FFF7E6) with subtle paper grain, rounded corners, a thick warm dark-brown outline (#5B3A22) and a thin lighter inner border line. Completely empty inside: no text, no icons, no decoration in the middle; corners and edges slightly ornamented with tiny leaf details only on the outline. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-006 · Botón Jugar
@@ -78,7 +78,7 @@ A single empty horizontal UI card, about 2.6 times wider than tall, warm cream p
 - **Archivo de salida:** `ui_btn_play.png`
 
 ```text
-A single empty wide horizontal game button, about 5 times wider than tall, vivid orange (#F28C28) with a glossy lighter top half, a thick warm dark-brown outline (#5B3A22) and a darker orange bottom edge to look raised. Completely empty: no text, no icon, no arrow. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty wide horizontal game button, about 5 times wider than tall, vivid orange (#F28C28) with a glossy lighter top half, a thick warm dark-brown outline (#5B3A22) and a darker orange bottom edge to look raised. Completely empty: no text, no icon, no arrow. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-007 · Pestaña de navegación (normal)
@@ -91,7 +91,7 @@ A single empty wide horizontal game button, about 5 times wider than tall, vivid
 - **Archivo de salida:** `ui_tab.png`
 
 ```text
-A single empty rounded UI tab button frame, slightly taller than wide, a soft beige-cream (#EADFC4) fill, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty rounded UI tab button frame, slightly taller than wide, a soft beige-cream (#EADFC4) fill, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-008 · Pestaña de navegación (activa)
@@ -104,7 +104,7 @@ A single empty rounded UI tab button frame, slightly taller than wide, a soft be
 - **Archivo de salida:** `ui_tab_active.png`
 
 ```text
-A single empty rounded UI tab button frame, slightly taller than wide, a bright warm cream (#FFF7E6) fill, a thin orange (#F28C28) line along the top edge and a slightly stronger outline, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty rounded UI tab button frame, slightly taller than wide, a bright warm cream (#FFF7E6) fill, a thin orange (#F28C28) line along the top edge and a slightly stronger outline, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-009 · Pestaña de navegación (bloqueada)
@@ -117,7 +117,7 @@ A single empty rounded UI tab button frame, slightly taller than wide, a bright 
 - **Archivo de salida:** `ui_tab_locked.png`
 
 ```text
-A single empty rounded UI tab button frame, slightly taller than wide, a muted dusty tan-grey (#D9CDB4) fill with no highlights, flat and dull, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single empty rounded UI tab button frame, slightly taller than wide, a muted dusty tan-grey (#D9CDB4) fill with no highlights, flat and dull, a thick warm dark-brown outline (#5B3A22) with a soft bevel. Completely empty: no icon, no text. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-010 · Etiqueta pequeña (rol enemigo)
@@ -130,7 +130,7 @@ A single empty rounded UI tab button frame, slightly taller than wide, a muted d
 - **Archivo de salida:** `ui_tag.png`
 
 ```text
-A single small empty pill-shaped label frame, about 3 times wider than tall, warm cream (#FFF7E6), a medium warm dark-brown outline (#5B3A22). Completely empty: no text, no icon. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
+A single small empty pill-shaped label frame, about 3 times wider than tall, warm cream (#FFF7E6), a medium warm dark-brown outline (#5B3A22). Completely empty: no text, no icon. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. Front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object.
 ```
 
 ### I-011 · Icono de fragmento del Núcleo
@@ -143,7 +143,7 @@ A single small empty pill-shaped label frame, about 3 times wider than tall, war
 - **Archivo de salida:** `icon_shard.png`
 
 ```text
-A single jagged shard of a golden-and-teal crystal with a glowing core, a tiny gear engraved on its surface and two small sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single jagged shard of a golden-and-teal crystal with a glowing core, a tiny gear engraved on its surface and two small sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-012 · Icono de ajustes
@@ -156,7 +156,7 @@ A single jagged shard of a golden-and-teal crystal with a glowing core, a tiny g
 - **Archivo de salida:** `icon_settings.png`
 
 ```text
-A single chunky friendly gear with eight rounded teeth, warm brown-gold color with a lighter highlight and a round hole in the center. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single chunky friendly gear with eight rounded teeth, warm brown-gold color with a lighter highlight and a round hole in the center. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-013 · Icono de misiones diarias
@@ -169,7 +169,7 @@ A single chunky friendly gear with eight rounded teeth, warm brown-gold color wi
 - **Archivo de salida:** `icon_quests.png`
 
 ```text
-A single rolled parchment scroll with curled ends, tied with a small red ribbon, with a golden star on the paper. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single rolled parchment scroll with curled ends, tied with a small red ribbon, with a golden star on the paper. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-014 · Icono de candado
@@ -182,7 +182,7 @@ A single rolled parchment scroll with curled ends, tied with a small red ribbon,
 - **Archivo de salida:** `icon_lock.png`
 
 ```text
-A single small chunky golden padlock, closed, with a tiny keyhole and a soft highlight. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single small chunky golden padlock, closed, with a tiny keyhole and a soft highlight. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-015 · Icono de nav: Escuadrón
@@ -195,7 +195,7 @@ A single small chunky golden padlock, closed, with a tiny keyhole and a soft hig
 - **Archivo de salida:** `icon_nav_squad.png`
 
 ```text
-A single round little worm-soldier helmet with a small shield behind it, warm leather brown and gold. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single round little worm-soldier helmet with a small shield behind it, warm leather brown and gold. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-016 · Icono de nav: Mejoras
@@ -208,7 +208,7 @@ A single round little worm-soldier helmet with a small shield behind it, warm le
 - **Archivo de salida:** `icon_nav_upgrades.png`
 
 ```text
-A single bold green upward arrow rising from a small wooden hammer, with two small sparkles. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single bold green upward arrow rising from a small wooden hammer, with two small sparkles. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-017 · Icono de nav: Tienda
@@ -221,7 +221,7 @@ A single bold green upward arrow rising from a small wooden hammer, with two sma
 - **Archivo de salida:** `icon_nav_shop.png`
 
 ```text
-A single tiny market stall with a red-and-cream striped awning, a wooden counter and a small coin on it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single tiny market stall with a red-and-cream striped awning, a wooden counter and a small coin on it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-018 · Icono de nav: Mapa
@@ -234,7 +234,7 @@ A single tiny market stall with a red-and-cream striped awning, a wooden counter
 - **Archivo de salida:** `icon_nav_map.png`
 
 ```text
-A single unrolled treasure map with curled corners, a dotted path and a red X mark. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
+A single unrolled treasure map with curled corners, a dotted path and a red X mark. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines (#5B3A22), cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text. Crisp clean edges. Do not use magenta or pink anywhere on the object. Square 1:1 image.
 ```
 
 ### I-019 · Squirmy: rest (reposo tranquilo de Home)
@@ -249,7 +249,7 @@ A single unrolled treasure map with curled corners, a dotted path and a red X ma
 ```text
 Using the attached reference image (squirmy_ref.png) as the exact design of the character, draw an animation sprite sheet of the hero Squirmy performing the 'rest' animation.
 Character identity, to stay consistent: Squirmy: small bright-green earthworm, lighter yellow-green belly, big round brown eyes, peach-pink cheeks, curly dark hair on his head and no hat.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A very calm looping rest: Squirmy stands upright, relaxed, smiling softly, both little hands resting at his sides, only breathing and blinking. He does NOT wave and does not move his arms. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.

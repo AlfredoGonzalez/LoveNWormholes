@@ -16,7 +16,7 @@ Lo que ve el jugador al abrir el juego: logo, Home, mapa, textura de papel, icon
 - **Origen:** H08
 
 ```text
-A game logo with the words "Love 'n Wormholes" spelled exactly, on two lines ("Love 'n" smaller above and "Wormholes" larger below), written in chunky rounded hand-painted letters in warm orange with a thick teal outline, a small cute bright-green worm wearing a black baseball cap with a letter A peeking playfully over the top of the first letter, and below it a smaller golden banner shaped like a clock gear with the words "Lost in Time" spelled exactly. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no gradient and no border. Crisp clean edges. Do not use magenta or pink anywhere on the logo. Square 1:1 image.
+A game logo with the words "Love 'n Wormholes" spelled exactly, on two lines ("Love 'n" smaller above and "Wormholes" larger below), written in chunky rounded hand-painted letters in warm orange with a thick teal outline, a small cute bright-green worm wearing a black baseball cap with a letter A peeking playfully over the top of the first letter, and below it a smaller golden banner shaped like a clock gear with the words "Lost in Time" spelled exactly. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no gradient and no border. Crisp clean edges. Do not use magenta or pink anywhere on the logo. Square 1:1 image.
 ```
 
 ### B-002 · Fondo de título y Home
@@ -30,7 +30,7 @@ A game logo with the words "Love 'n Wormholes" spelled exactly, on two lines ("L
 - **Origen:** H06
 
 ```text
-A cozy garden at golden hour with soft grass, big colorful flowers, a small dirt burrow hole with a tiny wooden door in the lower left, and high in the sky a glowing golden-and-teal swirling time portal made of clockwork gears and light. Leave the upper center calm and empty for a logo. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no logos and no UI.
+A cozy garden at golden hour with soft grass, big colorful flowers, a small dirt burrow hole with a tiny wooden door in the lower left, and high in the sky a glowing golden-and-teal swirling time portal made of clockwork gears and light. Leave the upper center calm and empty for a logo. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no logos and no UI.
 ```
 
 ### B-003 · Textura de papel para paneles
@@ -44,7 +44,7 @@ A cozy garden at golden hour with soft grass, big colorful flowers, a small dirt
 - **Origen:** H15
 
 ```text
-A flat evenly lit warm cream paper texture with subtle watercolor stains, tiny paper fibers and soft slightly darker edges, with no objects, no patterns and no text, suitable as a repeating background for menu panels. Storybook watercolor style with soft hand-painted washes and subtle paper grain. Square 1:1 image.
+A flat evenly lit warm cream paper texture with subtle watercolor stains, tiny paper fibers and soft slightly darker edges, with no objects, no patterns and no text, suitable as a repeating background for menu panels. Clean storybook cartoon style with soft hand-painted washes and subtle paper grain. Square 1:1 image.
 ```
 
 ### B-004 · Icono de gema
@@ -58,7 +58,7 @@ A flat evenly lit warm cream paper texture with subtle watercolor stains, tiny p
 - **Origen:** G03
 
 ```text
-A faceted teal-blue gem shaped like a rounded diamond with bright white highlights on its facets and two tiny sparkles beside it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A faceted teal-blue gem shaped like a rounded diamond with bright white highlights on its facets and two tiny sparkles beside it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### B-005 · Icono de cápsula del tiempo
@@ -72,7 +72,7 @@ A faceted teal-blue gem shaped like a rounded diamond with bright white highligh
 - **Origen:** G05
 
 ```text
-A glossy egg-shaped time capsule split into a golden half and a teal half, with a small round clock face in the middle, tiny gears around the seam and a few sparkles around it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A glossy egg-shaped time capsule split into a golden half and a teal half, with a small round clock face in the middle, tiny gears around the seam and a few sparkles around it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### B-006 · Icono de Chrono Dust
@@ -86,7 +86,7 @@ A glossy egg-shaped time capsule split into a golden half and a teal half, with 
 - **Origen:** G04
 
 ```text
-A small glowing mound of golden-and-teal sparkling dust with a few tiny gear shapes mixed in and little stars floating above it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A small glowing mound of golden-and-teal sparkling dust with a few tiny gear shapes mixed in and little stars floating above it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### B-007 · Mapa del mundo (selección de etapa)
@@ -100,7 +100,7 @@ A small glowing mound of golden-and-teal sparkling dust with a few tiny gear sha
 - **Origen:** H07
 
 ```text
-A hand-painted storybook treasure map on aged cream paper with a winding dotted path running from the bottom to the top through five regions stacked vertically: a jungle with a smoking volcano, a desert with pyramids, green hills with a castle, a steampunk city with chimneys and a floating space island with a ringed planet, plus a small clockwork compass in one corner. Leave the path areas clear and open. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no labels, no logos and no UI.
+A hand-painted storybook treasure map on aged cream paper with a winding dotted path running from the bottom to the top through five regions stacked vertically: a jungle with a smoking volcano, a desert with pyramids, green hills with a castle, a steampunk city with chimneys and a floating space island with a ringed planet, plus a small clockwork compass in one corner. Leave the path areas clear and open. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no labels, no logos and no UI.
 ```
 
 ### B-008 · Insignia de era: Edad de Piedra
@@ -114,7 +114,7 @@ A hand-painted storybook treasure map on aged cream paper with a winding dotted 
 - **Origen:** G12
 
 ```text
-A round stone medallion with a carved dinosaur footprint in the center, a small green fern leaf on one side and a rough chiseled rim. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A round stone medallion with a carved dinosaur footprint in the center, a small green fern leaf on one side and a rough chiseled rim. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### B-009 · Icono de poder: Time Freeze
@@ -128,7 +128,7 @@ A round stone medallion with a carved dinosaur footprint in the center, a small 
 - **Origen:** G08
 
 ```text
-A round golden pocket watch frozen inside pale-blue ice crystals, with small icicles hanging from it and snowflake sparkles around it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A round golden pocket watch frozen inside pale-blue ice crystals, with small icicles hanging from it and snowflake sparkles around it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### B-010 · Wormina
@@ -142,7 +142,7 @@ A round golden pocket watch frozen inside pale-blue ice crystals, with small ici
 - **Origen:** A03
 
 ```text
-Wormina, a small cheerful soft-pink earthworm girl with a lighter pink segmented belly, long wavy bubblegum-pink hair with a pretty curl on top, a white daisy with a yellow center tucked into the hair, round thin-framed glasses over big sparkling eyes with long lashes, rosy cheeks, a happy smile with tiny braces and two small simple hands, standing upright in a neutral pose with her body gently curved, looking forward with wonder. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin dark-rose ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, side view facing right, centered with a wide empty margin, drawn on a perfectly flat solid pure blue background (#0000FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use blue anywhere on the subject. Square 1:1 image.
+Wormina, a small cheerful soft-pink earthworm girl with a lighter pink segmented belly, long wavy bubblegum-pink hair with a pretty curl on top, a white daisy with a yellow center tucked into the hair, round thin-framed glasses over big sparkling eyes with long lashes, rosy cheeks, a happy smile with tiny braces and two small simple hands, standing upright in a neutral pose with her body gently curved, looking forward with wonder. Clean polished storybook cartoon illustration with smooth soft shading, thin dark-rose ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, side view facing right, centered with a wide empty margin, drawn on a perfectly flat solid pure blue background (#0000FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use blue anywhere on the subject. Square 1:1 image.
 ```
 
 ### B-011 · El Núcleo Crono
@@ -156,7 +156,7 @@ Wormina, a small cheerful soft-pink earthworm girl with a lighter pink segmented
 - **Origen:** A05
 
 ```text
-The Chrono Core, a glowing apple-sized clockwork orb made of polished gold and teal metal with tiny visible gears, five small round gem sockets around its middle and hairline cracks letting warm golden light leak out, floating slightly with a few sparkles around it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single object, front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
+The Chrono Core, a glowing apple-sized clockwork orb made of polished gold and teal metal with tiny visible gears, five small round gem sockets around its middle and hairline cracks letting warm golden light leak out, floating slightly with a few sparkles around it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single object, front view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
 ```
 
 ### B-012 · Historia, intro 1: picnic en el jardín
@@ -170,7 +170,7 @@ The Chrono Core, a glowing apple-sized clockwork orb made of polished gold and t
 - **Origen:** nuevo (no estaba en el original)
 
 ```text
-A romantic dirt picnic in a sunny garden: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, sitting close together on a tiny checkered cloth spread on the soil, sharing two small leaf plates with crumbs, a dewdrop in a tiny acorn cup and a ladybug watching from a flower stem, warm golden light. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
+A romantic dirt picnic in a sunny garden: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, sitting close together on a tiny checkered cloth spread on the soil, sharing two small leaf plates with crumbs, a dewdrop in a tiny acorn cup and a ladybug watching from a flower stem, warm golden light. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### B-013 · Historia, intro 2: la esfera dorada
@@ -184,7 +184,7 @@ A romantic dirt picnic in a sunny garden: Squirmy, a bright-green worm with a li
 - **Origen:** H09
 
 ```text
-Two small earthworms in a sunny garden looking at a glowing golden-and-teal clockwork orb resting in the grass: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, both leaning forward with curiosity. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, warm light, comic-book panel composition with no text, no logos and no UI.
+Two small earthworms in a sunny garden looking at a glowing golden-and-teal clockwork orb resting in the grass: Squirmy, a bright-green worm with a lighter yellow-green belly, big brown eyes, small hands and a black baseball cap with a letter A, and Wormina, a soft-pink worm with long wavy pink hair, round glasses, braces and a white daisy in her hair, both leaning forward with curiosity. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, warm light, comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### B-014 · Historia, intro 3: flash y portal
@@ -198,7 +198,7 @@ Two small earthworms in a sunny garden looking at a glowing golden-and-teal cloc
 - **Origen:** H10
 
 ```text
-A dramatic bright flash as Wormina, a soft-pink worm with long wavy pink hair, round glasses and a white daisy in her hair, is pulled into a glowing golden-and-teal clockwork orb in a swirl of golden light and flying gears, with five golden shards of the orb flying outward, while Squirmy, a bright-green worm with a lighter yellow-green belly and a black baseball cap with a letter A, reaches out in shock, his cap flying off in the wind. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, dynamic comic-book panel composition with no text, no logos and no UI.
+A dramatic bright flash as Wormina, a soft-pink worm with long wavy pink hair, round glasses and a white daisy in her hair, is pulled into a glowing golden-and-teal clockwork orb in a swirl of golden light and flying gears, with five golden shards of the orb flying outward, while Squirmy, a bright-green worm with a lighter yellow-green belly and a black baseball cap with a letter A, reaches out in shock, his cap flying off in the wind. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Wide 16:9 landscape image, dynamic comic-book panel composition with no text, no logos and no UI.
 ```
 
 ### B-015 · Count Magpie (villano de la historia)
@@ -212,7 +212,7 @@ A dramatic bright flash as Wormina, a soft-pink worm with long wavy pink hair, r
 - **Origen:** A04
 
 ```text
-Count Magpie, a plump dapper magpie with glossy black-and-white feathers, iridescent blue-green wing tips, a deep indigo top hat, a gold monocle and a short dark-blue cape, wearing a smug grin and holding a tiny glowing golden gear in one claw, standing proudly with his chest puffed out. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, side view facing left, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
+Count Magpie, a plump dapper magpie with glossy black-and-white feathers, iridescent blue-green wing tips, a deep indigo top hat, a gold monocle and a short dark-blue cape, wearing a smug grin and holding a tiny glowing golden gear in one claw, standing proudly with his chest puffed out. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, side view facing left, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
 ```
 
 ### B-016 · Icono de la app
@@ -226,5 +226,5 @@ Count Magpie, a plump dapper magpie with glossy black-and-white feathers, irides
 - **Origen:** H13
 
 ```text
-A square mobile game app icon showing a close-up of Squirmy, a cheerful bright-green earthworm with big round brown eyes with white highlights, a lighter yellow-green belly, soft peach-pink cheeks and a black baseball cap with a letter A, with a brave grin, in front of a glowing golden clockwork gear and a swirl of teal and golden light that fills the whole background. Bold simple composition that stays readable at a small size, subject centered with a small margin, full-bleed background. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. No text, no logos and no border. Square 1:1 image.
+A square mobile game app icon showing a close-up of Squirmy, a cheerful bright-green earthworm with big round brown eyes with white highlights, a lighter yellow-green belly, soft peach-pink cheeks and a black baseball cap with a letter A, with a brave grin, in front of a glowing golden clockwork gear and a swirl of teal and golden light that fills the whole background. Bold simple composition that stays readable at a small size, subject centered with a small margin, full-bleed background. Clean polished storybook cartoon illustration with smooth soft shading, thin dark-green ink outlines, cute rounded shapes and friendly saturated colors. No text, no logos and no border. Square 1:1 image.
 ```

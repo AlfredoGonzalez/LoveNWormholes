@@ -16,7 +16,7 @@ Todo lo de la Era 2: 3 unidades, 3 enemigos, Pharaoh Scarab, bases, flecha, insi
 - **Origen:** H02
 
 ```text
-A hot Egyptian desert at noon with golden sand dunes, three sandstone pyramids in the distance, a small stretch of blue river with papyrus reeds and a few palm trees, a pale turquoise sky and a flat packed-sand path running horizontally across the middle of the image. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no logos and no UI. Place the horizontal path at about 55 to 62 percent of the image height, keep the top 12 percent calm for the game HUD, and keep the bottom 30 percent calm and low-contrast so game buttons stay readable.
+A hot Egyptian desert at noon with golden sand dunes, three sandstone pyramids in the distance, a small stretch of blue river with papyrus reeds and a few palm trees, a pale turquoise sky and a flat packed-sand path running horizontally across the middle of the image. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. Tall 9:16 portrait image with no characters, no text, no logos and no UI. Place the horizontal path at about 55 to 62 percent of the image height, keep the top 12 percent calm for the game HUD, and keep the bottom 30 percent calm and low-contrast so game buttons stay readable.
 ```
 
 ### C-002 · Base del jugador, Era 2
@@ -30,7 +30,7 @@ A hot Egyptian desert at noon with golden sand dunes, three sandstone pyramids i
 - **Origen:** E02
 
 ```text
-A small sandstone pyramid-shaped worm burrow base with a dark arched doorway, simple carved hieroglyph patterns, a turquoise gem at the peak, a blue banner hanging from the top and a little palm tree beside it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single building, side view with the entrance facing right, centered with a wide empty margin, with only a small patch of sand directly under it, drawn on a perfectly flat solid magenta background (#FF00FF) with no cast shadow, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
+A small sandstone pyramid-shaped worm burrow base with a dark arched doorway, simple carved hieroglyph patterns, a turquoise gem at the peak, a blue banner hanging from the top and a little palm tree beside it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single building, side view with the entrance facing right, centered with a wide empty margin, with only a small patch of sand directly under it, drawn on a perfectly flat solid magenta background (#FF00FF) with no cast shadow, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
 ```
 
 ### C-003 · Base enemiga, Era 2
@@ -44,7 +44,7 @@ A small sandstone pyramid-shaped worm burrow base with a dark arched doorway, si
 - **Origen:** E07
 
 ```text
-A golden scarab temple with sandstone columns, a big golden scarab beetle statue on its roof, a dark entrance with a stepped front and red banners hanging at both sides. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single building, side view with the entrance facing left, centered with a wide empty margin, with only a small patch of sand directly under it, drawn on a perfectly flat solid magenta background (#FF00FF) with no cast shadow, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
+A golden scarab temple with sandstone columns, a big golden scarab beetle statue on its roof, a dark entrance with a stepped front and red banners hanging at both sides. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single building, side view with the entrance facing left, centered with a wide empty margin, with only a small patch of sand directly under it, drawn on a perfectly flat solid magenta background (#FF00FF) with no cast shadow, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
 ```
 
 ### C-004 · Shield Bearer Worm: referencia de personaje
@@ -58,7 +58,7 @@ A golden scarab temple with sandstone columns, a big golden scarab beetle statue
 - **Origen:** B04 (descripción de diseño)
 
 ```text
-A small golden-yellow earthworm soldier with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a gold-and-turquoise striped Egyptian headdress, carrying a big round gold shield with a turquoise scarab beetle emblem in front of him and a short bronze spear. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A small golden-yellow earthworm soldier with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a gold-and-turquoise striped Egyptian headdress, carrying a big round gold shield with a turquoise scarab beetle emblem in front of him and a short bronze spear. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-005 · Shield Bearer Worm: idle (reposo)
@@ -74,7 +74,7 @@ A small golden-yellow earthworm soldier with a cream-colored segmented belly, bi
 ```text
 Using the attached reference image (p2_shield_bearer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Shield Bearer Worm performing the 'idle' animation.
 Character identity, to stay consistent: Golden-yellow earthworm soldier, blue headband, gold-and-turquoise striped Egyptian headdress, big round gold shield with a turquoise scarab, short bronze spear.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -100,7 +100,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_shield_bearer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Shield Bearer Worm performing the 'walk' animation.
 Character identity, to stay consistent: Golden-yellow earthworm soldier, blue headband, gold-and-turquoise striped Egyptian headdress, big round gold shield with a turquoise scarab, short bronze spear.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (walk): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -126,7 +126,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_shield_bearer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Shield Bearer Worm performing the 'attack' animation.
 Character identity, to stay consistent: Golden-yellow earthworm soldier, blue headband, gold-and-turquoise striped Egyptian headdress, big round gold shield with a turquoise scarab, short bronze spear.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -153,7 +153,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_shield_bearer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Shield Bearer Worm performing the 'hurt' animation.
 Character identity, to stay consistent: Golden-yellow earthworm soldier, blue headband, gold-and-turquoise striped Egyptian headdress, big round gold shield with a turquoise scarab, short bronze spear.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -176,7 +176,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_shield_bearer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Shield Bearer Worm performing the 'defeat' animation.
 Character identity, to stay consistent: Golden-yellow earthworm soldier, blue headband, gold-and-turquoise striped Egyptian headdress, big round gold shield with a turquoise scarab, short bronze spear.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -197,7 +197,7 @@ Motion by frames:
 - **Origen:** C04 (descripción de diseño)
 
 ```text
-A golden scarab beetle soldier with a shiny turquoise-edged shell, big round eyes, a red cloth sash across its body as team color, wearing a small gold helmet and carrying a curved bronze blade. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A golden scarab beetle soldier with a shiny turquoise-edged shell, big round eyes, a red cloth sash across its body as team color, wearing a small gold helmet and carrying a curved bronze blade. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-011 · Scarab Soldier: idle (reposo)
@@ -213,7 +213,7 @@ A golden scarab beetle soldier with a shiny turquoise-edged shell, big round eye
 ```text
 Using the attached reference image (e2_scarab_soldier_ref.png) as the exact design of the character, draw an animation sprite sheet of Scarab Soldier performing the 'idle' animation.
 Character identity, to stay consistent: Golden scarab beetle soldier, shiny turquoise-edged shell, red cloth sash, small gold helmet, curved bronze blade.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -239,7 +239,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_scarab_soldier_ref.png) as the exact design of the character, draw an animation sprite sheet of Scarab Soldier performing the 'walk' animation.
 Character identity, to stay consistent: Golden scarab beetle soldier, shiny turquoise-edged shell, red cloth sash, small gold helmet, curved bronze blade.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (march): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -265,7 +265,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_scarab_soldier_ref.png) as the exact design of the character, draw an animation sprite sheet of Scarab Soldier performing the 'attack' animation.
 Character identity, to stay consistent: Golden scarab beetle soldier, shiny turquoise-edged shell, red cloth sash, small gold helmet, curved bronze blade.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -292,7 +292,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_scarab_soldier_ref.png) as the exact design of the character, draw an animation sprite sheet of Scarab Soldier performing the 'hurt' animation.
 Character identity, to stay consistent: Golden scarab beetle soldier, shiny turquoise-edged shell, red cloth sash, small gold helmet, curved bronze blade.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -316,7 +316,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_scarab_soldier_ref.png) as the exact design of the character, draw an animation sprite sheet of Scarab Soldier performing the 'defeat' animation.
 Character identity, to stay consistent: Golden scarab beetle soldier, shiny turquoise-edged shell, red cloth sash, small gold helmet, curved bronze blade.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -337,7 +337,7 @@ Motion by frames:
 - **Origen:** B05 (descripción de diseño)
 
 ```text
-A small golden-yellow earthworm archer with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a white linen Egyptian headcloth with a thin gold band, holding a small curved wooden bow with an arrow. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A small golden-yellow earthworm archer with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a white linen Egyptian headcloth with a thin gold band, holding a small curved wooden bow with an arrow. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-017 · Bow Worm: idle (reposo)
@@ -353,7 +353,7 @@ A small golden-yellow earthworm archer with a cream-colored segmented belly, big
 ```text
 Using the attached reference image (p2_bow_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Bow Worm performing the 'idle' animation.
 Character identity, to stay consistent: Golden-yellow earthworm archer, blue headband, white linen Egyptian headcloth with a thin gold band, small curved wooden bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -379,7 +379,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_bow_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Bow Worm performing the 'walk' animation.
 Character identity, to stay consistent: Golden-yellow earthworm archer, blue headband, white linen Egyptian headcloth with a thin gold band, small curved wooden bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (walk): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -405,7 +405,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_bow_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Bow Worm performing the 'attack' animation.
 Character identity, to stay consistent: Golden-yellow earthworm archer, blue headband, white linen Egyptian headcloth with a thin gold band, small curved wooden bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -432,7 +432,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_bow_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Bow Worm performing the 'hurt' animation.
 Character identity, to stay consistent: Golden-yellow earthworm archer, blue headband, white linen Egyptian headcloth with a thin gold band, small curved wooden bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -456,7 +456,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_bow_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Bow Worm performing the 'defeat' animation.
 Character identity, to stay consistent: Golden-yellow earthworm archer, blue headband, white linen Egyptian headcloth with a thin gold band, small curved wooden bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -478,7 +478,7 @@ Motion by frames:
 - **Origen:** F02
 
 ```text
-A single small wooden arrow with a gray stone tip and white feather fletching, pointing right, with a faint motion swoosh behind it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single small object, side view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
+A single small wooden arrow with a gray stone tip and white feather fletching, pointing right, with a faint motion swoosh behind it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single small object, side view, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the subject. Square 1:1 image.
 ```
 
 ### C-023 · Locust Archer: referencia de personaje
@@ -492,7 +492,7 @@ A single small wooden arrow with a gray stone tip and white feather fletching, p
 - **Origen:** C05 (descripción de diseño)
 
 ```text
-A slender green-and-brown locust with long bent back legs and big round eyes, a red cloth band tied around its head as team color, holding a small curved bow with an arrow, with a sly smirk. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A slender green-and-brown locust with long bent back legs and big round eyes, a red cloth band tied around its head as team color, holding a small curved bow with an arrow, with a sly smirk. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-024 · Locust Archer: idle (reposo)
@@ -508,7 +508,7 @@ A slender green-and-brown locust with long bent back legs and big round eyes, a 
 ```text
 Using the attached reference image (e2_locust_archer_ref.png) as the exact design of the character, draw an animation sprite sheet of Locust Archer performing the 'idle' animation.
 Character identity, to stay consistent: Slender green-and-brown locust with long bent back legs, red cloth band on the head, sly smirk, small curved bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -534,7 +534,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_locust_archer_ref.png) as the exact design of the character, draw an animation sprite sheet of Locust Archer performing the 'walk' animation.
 Character identity, to stay consistent: Slender green-and-brown locust with long bent back legs, red cloth band on the head, sly smirk, small curved bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (hop): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -560,7 +560,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_locust_archer_ref.png) as the exact design of the character, draw an animation sprite sheet of Locust Archer performing the 'attack' animation.
 Character identity, to stay consistent: Slender green-and-brown locust with long bent back legs, red cloth band on the head, sly smirk, small curved bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -587,7 +587,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_locust_archer_ref.png) as the exact design of the character, draw an animation sprite sheet of Locust Archer performing the 'hurt' animation.
 Character identity, to stay consistent: Slender green-and-brown locust with long bent back legs, red cloth band on the head, sly smirk, small curved bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -611,7 +611,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_locust_archer_ref.png) as the exact design of the character, draw an animation sprite sheet of Locust Archer performing the 'defeat' animation.
 Character identity, to stay consistent: Slender green-and-brown locust with long bent back legs, red cloth band on the head, sly smirk, small curved bow with an arrow.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -632,7 +632,7 @@ Motion by frames:
 - **Origen:** B06 (descripción de diseño)
 
 ```text
-A small golden-yellow earthworm musician with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a turquoise turban with a small gold jewel and playing a little wooden flute, while a friendly sand-yellow cobra with a gentle smile rises from a woven basket beside him. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A small golden-yellow earthworm musician with a cream-colored segmented belly, big round dark eyes and a small blue cloth headband as team color, wearing a turquoise turban with a small gold jewel and playing a little wooden flute, while a friendly sand-yellow cobra with a gentle smile rises from a woven basket beside him. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the right, facing right, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-030 · Cobra Charmer Worm: idle (reposo)
@@ -648,7 +648,7 @@ A small golden-yellow earthworm musician with a cream-colored segmented belly, b
 ```text
 Using the attached reference image (p2_cobra_charmer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Cobra Charmer Worm performing the 'idle' animation.
 Character identity, to stay consistent: Golden-yellow earthworm musician, blue headband, turquoise turban with a small gold jewel, little wooden flute; a friendly sand-yellow cobra rising from a woven basket beside him.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -674,7 +674,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_cobra_charmer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Cobra Charmer Worm performing the 'walk' animation.
 Character identity, to stay consistent: Golden-yellow earthworm musician, blue headband, turquoise turban with a small gold jewel, little wooden flute; a friendly sand-yellow cobra rising from a woven basket beside him.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (walk): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -700,7 +700,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_cobra_charmer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Cobra Charmer Worm performing the 'attack' animation.
 Character identity, to stay consistent: Golden-yellow earthworm musician, blue headband, turquoise turban with a small gold jewel, little wooden flute; a friendly sand-yellow cobra rising from a woven basket beside him.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -727,7 +727,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_cobra_charmer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Cobra Charmer Worm performing the 'hurt' animation.
 Character identity, to stay consistent: Golden-yellow earthworm musician, blue headband, turquoise turban with a small gold jewel, little wooden flute; a friendly sand-yellow cobra rising from a woven basket beside him.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -750,7 +750,7 @@ Motion by frames:
 ```text
 Using the attached reference image (p2_cobra_charmer_worm_ref.png) as the exact design of the character, draw an animation sprite sheet of Cobra Charmer Worm performing the 'defeat' animation.
 Character identity, to stay consistent: Golden-yellow earthworm musician, blue headband, turquoise turban with a small gold jewel, little wooden flute; a friendly sand-yellow cobra rising from a woven basket beside him.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing right, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -772,7 +772,7 @@ Motion by frames:
 - **Origen:** C06 (descripción de diseño)
 
 ```text
-A fluffy beige moth with soft dusty wings loosely wrapped in old linen bandages, big sleepy round eyes, a red cloth ribbon tied on one wing as team color, holding a fresh roll of bandage in one leg with a gentle caring expression. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, hovering with slow wing beats, in a neutral pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+A fluffy beige moth with soft dusty wings loosely wrapped in old linen bandages, big sleepy round eyes, a red cloth ribbon tied on one wing as team color, holding a fresh roll of bandage in one leg with a gentle caring expression. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, hovering with slow wing beats, in a neutral pose, three-quarter view slightly turned toward the left, facing left, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-036 · Mummy Moth: idle (reposo)
@@ -788,7 +788,7 @@ A fluffy beige moth with soft dusty wings loosely wrapped in old linen bandages,
 ```text
 Using the attached reference image (e2_mummy_moth_ref.png) as the exact design of the character, draw an animation sprite sheet of Mummy Moth performing the 'idle' animation.
 Character identity, to stay consistent: Fluffy beige moth with dusty wings loosely wrapped in old linen bandages, sleepy round eyes, red ribbon on one wing, a fresh roll of bandage in one leg.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same height line (hover height) in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -814,7 +814,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_mummy_moth_ref.png) as the exact design of the character, draw an animation sprite sheet of Mummy Moth performing the 'walk' animation.
 Character identity, to stay consistent: Fluffy beige moth with dusty wings loosely wrapped in old linen bandages, sleepy round eyes, red ribbon on one wing, a fresh roll of bandage in one leg.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same height line (hover height) in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (fly): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -840,7 +840,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_mummy_moth_ref.png) as the exact design of the character, draw an animation sprite sheet of Mummy Moth performing the 'attack' animation.
 Character identity, to stay consistent: Fluffy beige moth with dusty wings loosely wrapped in old linen bandages, sleepy round eyes, red ribbon on one wing, a fresh roll of bandage in one leg.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same height line (hover height) in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single HEAL cast with anticipation, release and recovery back to the starting pose. Key moment (the ring of light expands) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -867,7 +867,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_mummy_moth_ref.png) as the exact design of the character, draw an animation sprite sheet of Mummy Moth performing the 'hurt' animation.
 Character identity, to stay consistent: Fluffy beige moth with dusty wings loosely wrapped in old linen bandages, sleepy round eyes, red ribbon on one wing, a fresh roll of bandage in one leg.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same height line (hover height) in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -891,7 +891,7 @@ Motion by frames:
 ```text
 Using the attached reference image (e2_mummy_moth_ref.png) as the exact design of the character, draw an animation sprite sheet of Mummy Moth performing the 'defeat' animation.
 Character identity, to stay consistent: Fluffy beige moth with dusty wings loosely wrapped in old linen bandages, sleepy round eyes, red ribbon on one wing, a fresh roll of bandage in one leg.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same height line (hover height) in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -913,7 +913,7 @@ Motion by frames:
 - **Origen:** D02 (descripción de diseño)
 
 ```text
-The Pharaoh Scarab, a giant golden scarab beetle with a shiny turquoise-and-gold shell, a tall striped royal pharaoh headdress, big dramatic eyes, a red cloth cape draped over his back, holding a golden crook and flail, wearing a solemn proud grin. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, filling most of the frame, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
+The Pharaoh Scarab, a giant golden scarab beetle with a shiny turquoise-and-gold shell, a tall striped royal pharaoh headdress, big dramatic eyes, a red cloth cape draped over his back, holding a golden crook and flail, wearing a solemn proud grin. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. One single full-body subject, standing in a relaxed neutral idle pose, three-quarter view slightly turned toward the left, facing left, filling most of the frame, the whole body and all held items fully visible, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF). Crisp clean edges, no shadow, no ground, no gradient, no text and no border. Do not use magenta or pink anywhere on the subject. Square 1:1 image, high resolution.
 ```
 
 ### C-042 · Pharaoh Scarab (jefe Era 2): idle (reposo)
@@ -929,7 +929,7 @@ The Pharaoh Scarab, a giant golden scarab beetle with a shiny turquoise-and-gold
 ```text
 Using the attached reference image (b2_pharaoh_scarab_ref.png) as the exact design of the character, draw an animation sprite sheet of Pharaoh Scarab performing the 'idle' animation.
 Character identity, to stay consistent: Pharaoh Scarab: giant golden scarab beetle, turquoise-and-gold shell, tall striped pharaoh headdress, red cape, golden crook and flail.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A calm looping idle: subtle breathing motion, the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -955,7 +955,7 @@ Motion by frames:
 ```text
 Using the attached reference image (b2_pharaoh_scarab_ref.png) as the exact design of the character, draw an animation sprite sheet of Pharaoh Scarab performing the 'walk' animation.
 Character identity, to stay consistent: Pharaoh Scarab: giant golden scarab beetle, turquoise-and-gold shell, tall striped pharaoh headdress, red cape, golden crook and flail.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A looping move cycle (walk): it stays in place inside the cell (no travel across the cell, the game moves the sprite). It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -981,7 +981,7 @@ Motion by frames:
 ```text
 Using the attached reference image (b2_pharaoh_scarab_ref.png) as the exact design of the character, draw an animation sprite sheet of Pharaoh Scarab performing the 'attack' animation.
 Character identity, to stay consistent: Pharaoh Scarab: giant golden scarab beetle, turquoise-and-gold shell, tall striped pharaoh headdress, red cape, golden crook and flail.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A single attack with anticipation, strike and recovery back to the starting pose. Key moment (damage or release) on frame 13. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -1008,7 +1008,7 @@ Motion by frames:
 ```text
 Using the attached reference image (b2_pharaoh_scarab_ref.png) as the exact design of the character, draw an animation sprite sheet of Pharaoh Scarab performing the 'hurt' animation.
 Character identity, to stay consistent: Pharaoh Scarab: giant golden scarab beetle, turquoise-and-gold shell, tall striped pharaoh headdress, red cape, golden crook and flail.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A short flinch from a hit and a recovery to the idle pose; the character stays in place. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -1032,7 +1032,7 @@ Motion by frames:
 ```text
 Using the attached reference image (b2_pharaoh_scarab_ref.png) as the exact design of the character, draw an animation sprite sheet of Pharaoh Scarab performing the 'defeat' animation.
 Character identity, to stay consistent: Pharaoh Scarab: giant golden scarab beetle, turquoise-and-gold shell, tall striped pharaoh headdress, red cape, golden crook and flail.
-Same storybook watercolor look as the reference: soft hand-painted washes, subtle paper grain, thin ink outlines, cute rounded shapes, friendly saturated colors.
+Same clean storybook cartoon look as the reference: smooth soft shading, thin ink outlines, cute rounded shapes, friendly saturated colors.
 Layout: one strict grid of 5 columns by 5 rows, 25 equal square cells, read left to right then top to bottom (frame 1 is the top-left cell, frame 25 the bottom-right cell). Each cell holds exactly one full-body copy of the same character, side view facing left, with identical size, identical proportions and the same standing line in every cell, centered in its cell with an empty margin so nothing touches the cell edges. The cells are deliberately roomy: draw the character at the same scale as in the reference and keep it in the central half of each cell, so weapon swings, effects and falls have space and never cross into a neighbouring cell.
 Background: one perfectly flat solid magenta (#FF00FF) with no grid lines, no borders, no labels, no numbers, no text, no shadows and no ground. Do not use magenta or pink anywhere on the character. Square 1:1 image.
 Animation: A defeat that ends lying still: the final pose is held, almost unchanged, from frame 21 to frame 25. It must be smooth and fluid, like a hand-drawn animation: use all 25 frames, draw gentle in-between poses so no pose jumps from one frame to the next, and keep the volumes and the character design identical in every frame.
@@ -1054,7 +1054,7 @@ Motion by frames:
 - **Origen:** G13
 
 ```text
-A round golden medallion with a turquoise scarab beetle in the center, a decorative border of tiny triangles and a polished shine. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A round golden medallion with a turquoise scarab beetle in the center, a decorative border of tiny triangles and a polished shine. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
 
 ### C-048 · Icono de poder: Rewind
@@ -1068,5 +1068,5 @@ A round golden medallion with a turquoise scarab beetle in the center, a decorat
 - **Origen:** G09
 
 ```text
-A round golden clock face with a big curved teal arrow circling counterclockwise around it and small gears and sparkles behind it. Storybook watercolor illustration with soft hand-painted washes, subtle paper grain, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
+A round golden clock face with a big curved teal arrow circling counterclockwise around it and small gears and sparkles behind it. Clean polished storybook cartoon illustration with smooth soft shading, thin warm dark-brown ink outlines, cute rounded shapes and friendly saturated colors. A single front-facing game icon, centered with a wide empty margin, drawn on a perfectly flat solid magenta background (#FF00FF) with no shadow, no ground, no gradient, no text and no border. Crisp clean edges. Do not use magenta or pink anywhere on the icon. Square 1:1 image.
 ```
