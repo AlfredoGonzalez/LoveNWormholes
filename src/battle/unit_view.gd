@@ -5,6 +5,11 @@ extends Node2D
 
 const K := BattleWorld.SCALE
 const MARKER_Y := 6.0 * K
+## Heavies are drawn bigger than the rest (the mount + rider would otherwise look tiny next to a worm).
+const ROLE_SCALE := {"heavy": 1.7}
+## A moving unit only changes x on sim ticks (30 Hz) but the view updates every frame (60 Hz): without a hold the row
+## flipped walk <-> idle between ticks and restarted the walk cycle all the time (it looked too fast).
+const WALK_HOLD_S := 0.18
 const PLAYER_MARK := Color("2F6DB5")
 const ENEMY_MARK := Color("C8453B")
 
@@ -18,6 +23,7 @@ var base_scale := 1.0
 var current_row := ""
 var _last_state := -1
 var _last_x := -1.0
+var _walk_hold := 0.0     # seconds the unit still counts as walking after its last step (see update_from)
 var _time := 0.0
 var _attack_t := 0.0
 var _boss := false
@@ -36,7 +42,7 @@ func setup(u: SimUnit) -> void:
 	var facing := "right" if side == BattleSim.PLAYER else "left"
 	actor = SpriteFactory.make_animated(u.id, facing)
 	add_child(actor)
-	_height = (110.0 if _boss else 70.0) * K
+	_height = (110.0 if _boss else 70.0 * ROLE_SCALE.get(u.role, 1.0)) * K
 	var fh := 0.0
 	var fs: Variant = actor.get("frame_size")
 	if fs is Vector2i:
@@ -62,8 +68,10 @@ func update_from(u: SimUnit, sx: float, sy: float, dt := 0.0) -> void:
 	position = Vector2(sx, sy)
 	_time += dt
 	var dir := 1.0 if side == BattleSim.PLAYER else -1.0
-	var moved := absf(u.x - _last_x) > 0.001
+	var stepped := absf(u.x - _last_x) > 0.001
 	_last_x = u.x
+	_walk_hold = WALK_HOLD_S if stepped else maxf(0.0, _walk_hold - dt)
+	var moved := _walk_hold > 0.0
 	var row := "idle"
 	match u.state:
 		SimUnit.State.ATTACK:
@@ -127,7 +135,7 @@ func _draw() -> void:
 		draw_arc(c, 2.5 * K, 0.0, TAU * 0.8, 8, Color(0.4, 0.25, 0.05, a), 1.2 * K)
 		draw_line(c + Vector2(-6, 6) * K, c + Vector2(9, 6) * K, Color(0.4, 0.25, 0.05, a), 2.0 * K)
 	if show_hp:
-		var w := (70.0 if _boss else 40.0) * K
+		var w := (70.0 if _boss else 40.0 * (_height / (70.0 * K))) * K
 		var r := Rect2(-w / 2.0, -_height - 10.0 * K, w, 5.0 * K)
 		draw_rect(r.grow(1.5), Color(0, 0, 0, 0.7))
 		draw_rect(Rect2(r.position, Vector2(w * hp_frac, r.size.y)), UI.GREEN if hp_frac > 0.35 else UI.RED)
