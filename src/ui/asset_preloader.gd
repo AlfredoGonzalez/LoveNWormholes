@@ -46,11 +46,7 @@ static func _collect_paths() -> Array:
 		var candidates: Array = []
 		if e.has("path"):
 			candidates.append(str(e["path"]))
-		var anims: Variant = e.get("anims", {})
-		if anims is Dictionary:
-			for a in (anims as Dictionary).values():
-				if a is Dictionary and (a as Dictionary).has("path"):
-					candidates.append(str((a as Dictionary)["path"]))
+		# Animation sheets are NOT preloaded: they are big (tens of MB each) and are loaded when a unit appears.
 		for c in candidates:
 			var res_path := SpriteManifest.resolve_path(c)
 			if ResourceLoader.exists(res_path):

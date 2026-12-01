@@ -41,9 +41,12 @@ func go(screen_name: String, params: Dictionary = {}) -> bool:
 		push_warning("Navigator: screen '%s' is not available" % screen_name)
 		return false
 	clear_overlays()
+	var leaving_battle := current_name == "battle" and screen_name != "battle"
 	if current != null:
 		current.queue_free()
 		current = null
+	if leaving_battle:   # drop the battle's big sprite sheets from the texture cache (they free with the screen)
+		SpriteFactory.clear_caches.call_deferred()
 	var script: GDScript = load(str(SCREENS[screen_name]))
 	var s: Screen = script.new()
 	s.setup(params)

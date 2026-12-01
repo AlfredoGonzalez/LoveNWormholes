@@ -25,9 +25,17 @@ window/handheld/orientation=1
 renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_bptc=true
 
 [physics]
 common/physics_ticks_per_second=30
 
 [debug]
 gdscript/warnings/exclude_addons=true
+
+[importer_defaults]
+
+texture={
+"compress/mode": 2,
+"mipmaps/generate": false
+}
