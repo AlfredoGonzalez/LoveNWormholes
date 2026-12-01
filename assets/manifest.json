@@ -831,6 +831,102 @@
       "kind": "sheet",
       "nominal_h": 256
     },
+    "p1_dino_rider_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            256,
+            470
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p1_dino_rider_worm_attack_x2_sheet.png",
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            256,
+            474
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p1_dino_rider_worm_defeat_x2_sheet.png",
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            102,
+            196
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 202,
+          "frame_w": 193,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p1_dino_rider_worm_hurt_sheet.png",
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            96,
+            182
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 186,
+          "frame_w": 186,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p1_dino_rider_worm_idle_sheet.png",
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            96,
+            180
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 184,
+          "frame_w": 192,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p1_dino_rider_worm_walk_sheet.png",
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 186,
+      "id": "p1_dino_rider_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
     "p1_slinger_worm": {
       "anims": {
         "attack": {
@@ -1033,6 +1129,22 @@
     },
     "squirmy": {
       "anims": {
+        "cast_power": {
+          "anchor": [
+            384,
+            710
+          ],
+          "cols": 5,
+          "fps": 16,
+          "frame_h": 768,
+          "frame_w": 768,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 16,
+          "loop": false,
+          "path": "assets/sprites/hero/squirmy_cast_power_x2_sheet.png",
+          "x2": true
+        },
         "cast_slam": {
           "anchor": [
             384,

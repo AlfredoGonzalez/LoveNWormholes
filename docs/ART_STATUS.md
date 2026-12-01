@@ -2,11 +2,11 @@
 
 Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver su `README.md`).
 
-**30 de 324 piezas listas o en inbox.**
+**41 de 324 piezas listas o en inbox.**
 
 | Fase | Contenido | Total | Integrado | En inbox | Pendiente |
 |---|---|---|---|---|---|
-| A | Era 1 jugable | 58 | 26 | 0 | 32 |
+| A | Era 1 jugable | 58 | 37 | 0 | 21 |
 | B | Menús y Home | 16 | 4 | 0 | 12 |
 | C | Era 2 (Egipto) | 48 | 0 | 0 | 48 |
 | D | Tienda, cápsulas y reliquias | 40 | 0 | 0 | 40 |
@@ -14,13 +14,13 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | F | Era 4 (Industrial) | 49 | 0 | 0 | 49 |
 | G | Era 5 (Futuro lejano) | 48 | 0 | 0 | 48 |
 | H | Historia y tienda de Play | 16 | 0 | 0 | 16 |
-| | **Total** | **324** | **30** | **0** | **294** |
+| | **Total** | **324** | **41** | **0** | **283** |
 
 ## Fase A: Era 1 jugable
 
 | ID | Tipo | Pieza | Archivo esperado | Estado |
 |---|---|---|---|---|
-| A-001 | ref | Squirmy (héroe): referencia de personaje | `squirmy_ref.png` | pendiente |
+| A-001 | ref | Squirmy (héroe): referencia de personaje | `squirmy_ref.png` | integrado |
 | A-002 | hoja | Squirmy (héroe): idle (reposo) | `squirmy_idle_sheet.png` | integrado |
 | A-003 | hoja | Squirmy (héroe): cast_slam (poder Squirm Slam) | `squirmy_cast_slam_x2_sheet.png` | integrado |
 | A-004 | hoja | Squirmy (héroe): cast_power (poder genérico) | `squirmy_cast_power_x2_sheet.png` | integrado |
@@ -48,11 +48,11 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | A-026 | estático | Icono de poder: Squirm Slam | `power_squirm_slam.png` | integrado |
 | A-027 | estático | Icono de poder: Apple Rain | `power_apple_rain.png` | integrado |
 | A-028 | ref | Slinger Worm: referencia de personaje | `p1_slinger_worm_ref.png` | pendiente |
-| A-029 | hoja | Slinger Worm: idle (reposo) | `p1_slinger_worm_idle_sheet.png` | pendiente |
-| A-030 | hoja | Slinger Worm: walk (desplazamiento) | `p1_slinger_worm_walk_sheet.png` | pendiente |
-| A-031 | hoja | Slinger Worm: attack (ataque) | `p1_slinger_worm_attack_x2_sheet.png` | pendiente |
-| A-032 | hoja | Slinger Worm: hurt (herido) | `p1_slinger_worm_hurt_sheet.png` | pendiente |
-| A-033 | hoja | Slinger Worm: defeat (derrota) | `p1_slinger_worm_defeat_sheet.png` | pendiente |
+| A-029 | hoja | Slinger Worm: idle (reposo) | `p1_slinger_worm_idle_sheet.png` | integrado |
+| A-030 | hoja | Slinger Worm: walk (desplazamiento) | `p1_slinger_worm_walk_sheet.png` | integrado |
+| A-031 | hoja | Slinger Worm: attack (ataque) | `p1_slinger_worm_attack_x2_sheet.png` | integrado |
+| A-032 | hoja | Slinger Worm: hurt (herido) | `p1_slinger_worm_hurt_sheet.png` | integrado |
+| A-033 | hoja | Slinger Worm: defeat (derrota) | `p1_slinger_worm_defeat_sheet.png` | integrado |
 | A-034 | ref | Ant Spitter: referencia de personaje | `e1_ant_spitter_ref.png` | pendiente |
 | A-035 | hoja | Ant Spitter: idle (reposo) | `e1_ant_spitter_idle_sheet.png` | pendiente |
 | A-036 | hoja | Ant Spitter: walk (desplazamiento) | `e1_ant_spitter_walk_sheet.png` | pendiente |
@@ -61,11 +61,11 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | A-039 | hoja | Ant Spitter: defeat (derrota) | `e1_ant_spitter_defeat_sheet.png` | pendiente |
 | A-040 | estático | Proyectil: gota de ácido | `proj_acid.png` | pendiente |
 | A-041 | ref | Dino Rider Worm: referencia de personaje | `p1_dino_rider_worm_ref.png` | pendiente |
-| A-042 | hoja | Dino Rider Worm: idle (reposo) | `p1_dino_rider_worm_idle_sheet.png` | pendiente |
-| A-043 | hoja | Dino Rider Worm: walk (desplazamiento) | `p1_dino_rider_worm_walk_sheet.png` | pendiente |
-| A-044 | hoja | Dino Rider Worm: attack (ataque) | `p1_dino_rider_worm_attack_x2_sheet.png` | pendiente |
-| A-045 | hoja | Dino Rider Worm: hurt (herido) | `p1_dino_rider_worm_hurt_sheet.png` | pendiente |
-| A-046 | hoja | Dino Rider Worm: defeat (derrota) | `p1_dino_rider_worm_defeat_x2_sheet.png` | pendiente |
+| A-042 | hoja | Dino Rider Worm: idle (reposo) | `p1_dino_rider_worm_idle_sheet.png` | integrado |
+| A-043 | hoja | Dino Rider Worm: walk (desplazamiento) | `p1_dino_rider_worm_walk_sheet.png` | integrado |
+| A-044 | hoja | Dino Rider Worm: attack (ataque) | `p1_dino_rider_worm_attack_x2_sheet.png` | integrado |
+| A-045 | hoja | Dino Rider Worm: hurt (herido) | `p1_dino_rider_worm_hurt_sheet.png` | integrado |
+| A-046 | hoja | Dino Rider Worm: defeat (derrota) | `p1_dino_rider_worm_defeat_x2_sheet.png` | integrado |
 | A-047 | ref | Stone Beetle: referencia de personaje | `e1_stone_beetle_ref.png` | pendiente |
 | A-048 | hoja | Stone Beetle: idle (reposo) | `e1_stone_beetle_idle_sheet.png` | pendiente |
 | A-049 | hoja | Stone Beetle: walk (desplazamiento) | `e1_stone_beetle_walk_sheet.png` | pendiente |
