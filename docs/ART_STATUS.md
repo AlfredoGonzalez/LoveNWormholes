@@ -2,11 +2,11 @@
 
 Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver su `README.md`).
 
-**41 de 324 piezas listas o en inbox.**
+**47 de 324 piezas listas o en inbox.**
 
 | Fase | Contenido | Total | Integrado | En inbox | Pendiente |
 |---|---|---|---|---|---|
-| A | Era 1 jugable | 58 | 37 | 0 | 21 |
+| A | Era 1 jugable | 58 | 43 | 0 | 15 |
 | B | Menús y Home | 16 | 4 | 0 | 12 |
 | C | Era 2 (Egipto) | 48 | 0 | 0 | 48 |
 | D | Tienda, cápsulas y reliquias | 40 | 0 | 0 | 40 |
@@ -14,7 +14,7 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | F | Era 4 (Industrial) | 49 | 0 | 0 | 49 |
 | G | Era 5 (Futuro lejano) | 48 | 0 | 0 | 48 |
 | H | Historia y tienda de Play | 16 | 0 | 0 | 16 |
-| | **Total** | **324** | **41** | **0** | **283** |
+| | **Total** | **324** | **47** | **0** | **277** |
 
 ## Fase A: Era 1 jugable
 
@@ -54,12 +54,12 @@ Generado por `python3 tools/art_status.py`. Prompts en `docs/art-prompts/` (ver 
 | A-032 | hoja | Slinger Worm: hurt (herido) | `p1_slinger_worm_hurt_sheet.png` | integrado |
 | A-033 | hoja | Slinger Worm: defeat (derrota) | `p1_slinger_worm_defeat_sheet.png` | integrado |
 | A-034 | ref | Ant Spitter: referencia de personaje | `e1_ant_spitter_ref.png` | pendiente |
-| A-035 | hoja | Ant Spitter: idle (reposo) | `e1_ant_spitter_idle_sheet.png` | pendiente |
-| A-036 | hoja | Ant Spitter: walk (desplazamiento) | `e1_ant_spitter_walk_sheet.png` | pendiente |
-| A-037 | hoja | Ant Spitter: attack (ataque) | `e1_ant_spitter_attack_x2_sheet.png` | pendiente |
-| A-038 | hoja | Ant Spitter: hurt (herido) | `e1_ant_spitter_hurt_sheet.png` | pendiente |
-| A-039 | hoja | Ant Spitter: defeat (derrota) | `e1_ant_spitter_defeat_sheet.png` | pendiente |
-| A-040 | estático | Proyectil: gota de ácido | `proj_acid.png` | pendiente |
+| A-035 | hoja | Ant Spitter: idle (reposo) | `e1_ant_spitter_idle_sheet.png` | integrado |
+| A-036 | hoja | Ant Spitter: walk (desplazamiento) | `e1_ant_spitter_walk_sheet.png` | integrado |
+| A-037 | hoja | Ant Spitter: attack (ataque) | `e1_ant_spitter_attack_x2_sheet.png` | integrado |
+| A-038 | hoja | Ant Spitter: hurt (herido) | `e1_ant_spitter_hurt_sheet.png` | integrado |
+| A-039 | hoja | Ant Spitter: defeat (derrota) | `e1_ant_spitter_defeat_sheet.png` | integrado |
+| A-040 | estático | Proyectil: gota de ácido | `proj_acid.png` | integrado |
 | A-041 | ref | Dino Rider Worm: referencia de personaje | `p1_dino_rider_worm_ref.png` | pendiente |
 | A-042 | hoja | Dino Rider Worm: idle (reposo) | `p1_dino_rider_worm_idle_sheet.png` | integrado |
 | A-043 | hoja | Dino Rider Worm: walk (desplazamiento) | `p1_dino_rider_worm_walk_sheet.png` | integrado |
