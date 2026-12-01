@@ -755,13 +755,13 @@
         },
         "defeat": {
           "anchor": [
-            99,
-            152
+            114,
+            189
           ],
           "cols": 5,
           "fps": 14,
-          "frame_h": 162,
-          "frame_w": 206,
+          "frame_h": 200,
+          "frame_w": 234,
           "frames": 25,
           "frames_used": 25,
           "loop": false,
@@ -770,13 +770,13 @@
         },
         "hurt": {
           "anchor": [
-            88,
-            138
+            98,
+            189
           ],
           "cols": 5,
           "fps": 15,
-          "frame_h": 140,
-          "frame_w": 172,
+          "frame_h": 192,
+          "frame_w": 181,
           "frames": 25,
           "frames_used": 25,
           "loop": false,
@@ -785,7 +785,7 @@
         },
         "idle": {
           "anchor": [
-            98,
+            99,
             197
           ],
           "cols": 5,
@@ -800,13 +800,13 @@
         },
         "walk": {
           "anchor": [
-            94,
-            174
+            114,
+            189
           ],
           "cols": 5,
           "fps": 14,
-          "frame_h": 178,
-          "frame_w": 191,
+          "frame_h": 196,
+          "frame_w": 234,
           "frames": 25,
           "frames_used": 25,
           "loop": true,

@@ -284,6 +284,20 @@ def sample_indices(n_used, total=GRID * GRID):
     return [int(round(i * (total - 1) / (n - 1))) for i in range(n)]
 
 
+def feather_cell_edges(cell, frac=0.03):
+    """Effects (dust, slashes, bursts) that run into the cell border would show a hard straight cut: fade the alpha
+    over the outer `frac` of the cell so they dissolve instead. The character itself never reaches that margin."""
+    w, h = cell.size
+    m = max(2, int(round(min(w, h) * frac)))
+    a = np.asarray(cell.getchannel("A")).astype(np.float32)
+    ramp_x = np.minimum(1.0, np.minimum(np.arange(w) + 1, w - np.arange(w)) / float(m))
+    ramp_y = np.minimum(1.0, np.minimum(np.arange(h) + 1, h - np.arange(h)) / float(m))
+    a = a * ramp_y[:, None] * ramp_x[None, :]
+    out = cell.copy()
+    out.putalpha(Image.fromarray(a.astype(np.uint8)))
+    return out
+
+
 def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFAULT):
     """One animation = one 5x5 sheet of 25 frames. No per-frame crop/rescale: every frame uses
     the same scale, crop box and anchor, so the character does not jitter.
@@ -295,7 +309,7 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
     cells = []
     for i in idx:
         r, c = divmod(i, GRID)
-        cells.append(remove_key(img.crop((c * cw, r * ch, (c + 1) * cw, (r + 1) * ch)), key_rgb))
+        cells.append(feather_cell_edges(remove_key(img.crop((c * cw, r * ch, (c + 1) * cw, (r + 1) * ch)), key_rgb)))
     box = bbox_union(cells)
     if box is None:
         raise ValueError("sheet is empty after key removal")
@@ -308,7 +322,9 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
     else:
         crop = (max(0, min(box[0], int(ax)) - CROP_PAD), max(0, box[1] - CROP_PAD),
                 min(cw, max(box[2], int(math.ceil(ax))) + CROP_PAD), min(ch, box[3] + CROP_PAD))
-    scale = SHEET_HEIGHT[cat] * (2 if x2 else 1) / ch
+    # A "x2" sheet is a roomier canvas: the character is drawn at its normal size, in a canvas twice as wide and tall.
+    xf = 2 if x2 else 1
+    scale = SHEET_HEIGHT[cat] * xf / ch
     fw = max(1, int(round((crop[2] - crop[0]) * scale)))
     fh = max(1, int(round((crop[3] - crop[1]) * scale)))
     cols = GRID
