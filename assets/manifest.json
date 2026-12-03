@@ -1,5 +1,6 @@
 {
   "refs": {
+    "b1_rexy": "assets/sprites/refs/b1_rexy_ref.png",
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
@@ -109,6 +110,102 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/characters/ant-hit_react-v1.png"
+    },
+    "b1_rexy": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            461,
+            469
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 533,
+          "frame_w": 921,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/bosses/b1_rexy_attack_x2_sheet.png",
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            461,
+            468
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 533,
+          "frame_w": 921,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b1_rexy_defeat_x2_sheet.png",
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            156,
+            312
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 312,
+          "frame_w": 312,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b1_rexy_hurt_sheet.png",
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            178,
+            328
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 334,
+          "frame_w": 372,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b1_rexy_idle_sheet.png",
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            240,
+            343
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 349,
+          "frame_w": 473,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b1_rexy_walk_sheet.png",
+          "x2": false
+        }
+      },
+      "category": "boss",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 512,
+      "frame_w": 372,
+      "id": "b1_rexy",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 512
     },
     "background": {
       "category": "image",

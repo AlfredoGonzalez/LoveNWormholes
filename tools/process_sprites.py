@@ -301,6 +301,9 @@ def feather_cell_edges(cell, frac=0.03):
 # Hand fixes for sheets where Gemini drew the character smaller than the x2 canvas promises:
 # (id, anim) -> (crop window as fractions of the cell (x0, y0, x1, y1), extra scale multiplier).
 SHEET_FIX = {
+    ("b1_rexy", "hurt"): (None, 0.61),  # drawn filling the whole cell: shrink to match idle
+    ("b1_rexy", "attack"): ((0.05, 0.45, 0.95, 0.97), 1.0),  # big canvas: keep only the useful window (memory)
+    ("b1_rexy", "defeat"): ((0.05, 0.45, 0.95, 0.97), 1.0),
 }
 
 
@@ -332,8 +335,9 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
     xf = 2 if x2 else 1
     boost = 1.0
     if fix:
-        (fx0, fy0, fx1, fy1), boost = fix
-        crop = (int(fx0 * cw), int(fy0 * ch), int(fx1 * cw), int(fy1 * ch))
+        win, boost = fix
+        if win:
+            crop = (int(win[0] * cw), int(win[1] * ch), int(win[2] * cw), int(win[3] * ch))
     scale = SHEET_HEIGHT[cat] * xf * boost / ch
     fw = max(1, int(round((crop[2] - crop[0]) * scale)))
     fh = max(1, int(round((crop[3] - crop[1]) * scale)))
