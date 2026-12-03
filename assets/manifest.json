@@ -3,6 +3,7 @@
     "b1_rexy": "assets/sprites/refs/b1_rexy_ref.png",
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
+    "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
     "squirmy": "assets/sprites/refs/squirmy_ref.png"
   },
@@ -358,6 +359,46 @@
       "id": "bg_era1_sky",
       "kind": "image",
       "path": "assets/images/backgrounds/bg_era1_sky.jpg"
+    },
+    "bg_era2_far": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era2_far",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era2_far.png"
+    },
+    "bg_era2_front": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era2_front",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era2_front.png"
+    },
+    "bg_era2_ground": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era2_ground",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era2_ground.png"
+    },
+    "bg_era2_mid": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era2_mid",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era2_mid.png"
+    },
+    "bg_era2_sky": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era2_sky",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era2_sky.jpg"
     },
     "bg_home": {
       "category": "image",

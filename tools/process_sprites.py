@@ -371,6 +371,22 @@ def image_rel(sid):
     return f"assets/images/{sub}/{sid}.{ext}"
 
 
+DEPINK = {"bg_era2_mid"}   # layers where hazy parts blended with the magenta key and came out pink
+
+
+def depink(img, to_hue_deg=35):
+    """Turn magenta/pink-tinted pixels (hue 295-360 and 0-11 deg) into sand tones, keeping alpha, saturation and value."""
+    rgba = img.convert("RGBA")
+    a = rgba.getchannel("A")
+    hsv = np.asarray(rgba.convert("RGB").convert("HSV")).copy()
+    h = hsv[..., 0].astype(int)
+    pink = ((h >= int(295 / 360 * 255)) | (h <= int(11 / 360 * 255))) & (hsv[..., 1] > 70)
+    hsv[..., 0] = np.where(pink, int(to_hue_deg / 360 * 255), hsv[..., 0])
+    out = Image.fromarray(hsv, "HSV").convert("RGB").convert("RGBA")
+    out.putalpha(a)
+    return out
+
+
 def process_image(src, out, sid, rel):
     """A finished picture: resized to its target width (never enlarged), no key removal. Backgrounds/panels -> JPEG.
     A PNG/WEBP that already has transparency (logo, buttons) keeps its alpha and is trimmed to the visible area."""
@@ -385,6 +401,8 @@ def process_image(src, out, sid, rel):
             img = despill_magenta(remove_key(img.convert("RGB"), (255, 0, 255), t0=95.0, t1=175.0))
             if layer and layer.group(1) == "front":
                 img = clear_white_band(img)
+            if sid in DEPINK:
+                img = depink(img)
         else:
             img = white_to_alpha(img)
             box = alpha_bbox(img)
