@@ -298,7 +298,13 @@ def feather_cell_edges(cell, frac=0.03):
     return out
 
 
-def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFAULT):
+# Hand fixes for sheets where Gemini drew the character smaller than the x2 canvas promises:
+# (id, anim) -> (crop window as fractions of the cell (x0, y0, x1, y1), extra scale multiplier).
+SHEET_FIX = {
+}
+
+
+def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFAULT, fix=None):
     """One animation = one 5x5 sheet of 25 frames. No per-frame crop/rescale: every frame uses
     the same scale, crop box and anchor, so the character does not jitter.
     Returns (atlas, frame_w, frame_h, (anchor_x, anchor_y), n_frames)."""
@@ -324,7 +330,11 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
                 min(cw, max(box[2], int(math.ceil(ax))) + CROP_PAD), min(ch, box[3] + CROP_PAD))
     # A "x2" sheet is a roomier canvas: the character is drawn at its normal size, in a canvas twice as wide and tall.
     xf = 2 if x2 else 1
-    scale = SHEET_HEIGHT[cat] * xf / ch
+    boost = 1.0
+    if fix:
+        (fx0, fy0, fx1, fy1), boost = fix
+        crop = (int(fx0 * cw), int(fy0 * ch), int(fx1 * cw), int(fy1 * ch))
+    scale = SHEET_HEIGHT[cat] * xf * boost / ch
     fw = max(1, int(round((crop[2] - crop[0]) * scale)))
     fh = max(1, int(round((crop[3] - crop[1]) * scale)))
     cols = GRID
@@ -419,7 +429,7 @@ def process_anim_file(root, src, info, sprites):
     key = prev.get("key_color") or KEY_OVERRIDES.get(sid, DEFAULT_KEY)
     old = prev.get("anims", {}).get(anim, {})
     used = int(old.get("frames_used", FRAMES_USED_DEFAULT))
-    atlas, fw, fh, anchor, n = process_anim_sheet(src, hex_to_rgb(key), cat, x2, used)
+    atlas, fw, fh, anchor, n = process_anim_sheet(src, hex_to_rgb(key), cat, x2, used, SHEET_FIX.get((sid, anim)))
     rel = f"assets/sprites/{CATEGORY_DIR[cat]}/{sid}_{anim}{'_x2' if x2 else ''}_sheet.png"
     out = root / rel
     out.parent.mkdir(parents=True, exist_ok=True)
