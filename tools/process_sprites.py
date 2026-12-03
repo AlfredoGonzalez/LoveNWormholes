@@ -441,6 +441,12 @@ def process_anim_file(root, src, info, sprites):
     a = {"path": rel, "frame_w": fw, "frame_h": fh, "anchor": list(anchor), "cols": GRID,
          "frames": n, "frames_used": used, "fps": old.get("fps", ANIM_FPS[anim]),
          "loop": ANIM_LOOP.get(anim, False), "x2": x2}
+    # Visible box of frame 0 (grown 4 px): unit cards crop to it without reading pixels at run time
+    # (VRAM-compressed textures cannot be read back).
+    fb = atlas.crop((0, 0, fw, fh)).getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
+    if fb:
+        x0, y0, x1, y1 = max(0, fb[0] - 4), max(0, fb[1] - 4), min(fw, fb[2] + 4), min(fh, fb[3] + 4)
+        a["trim"] = [x0, y0, x1 - x0, y1 - y0]
     if anim in ("attack", "cast_slam", "cast_power"):
         ratio = {"cast_slam": 0.68, "cast_power": 0.64}.get(anim, ATTACK_HIT_RATIO)   # prompts: hit on frame 13 / 18 / 17 of 25
         a["hit_frame"] = old.get("hit_frame", max(0, min(n - 1, int(n * ratio))))

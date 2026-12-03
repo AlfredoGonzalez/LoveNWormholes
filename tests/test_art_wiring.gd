@@ -27,7 +27,8 @@ func _full_manifest() -> Dictionary:
 		"base_e1": _static("base_e1", _png("base_e1", 128, 96), 128, 96, "right"),   # facing right: must be flipped
 		"bg_era1": {"id": "bg_era1", "kind": "image", "path": _png("bg_era1", 108, 193), "frame_w": 108, "frame_h": 193},
 		"p1_club_worm": {"id": "p1_club_worm", "kind": "sheet", "facing": "right", "anims": {"idle": {
-			"path": sheet, "cols": 5, "frames": 25, "frame_w": 40, "frame_h": 40, "fps": 6, "loop": true}}},
+			"path": sheet, "cols": 5, "frames": 25, "frame_w": 40, "frame_h": 40, "fps": 6, "loop": true,
+			"trim": [4, 4, 32, 32]}}},
 	}
 
 func test_missing_everything_falls_back() -> void:

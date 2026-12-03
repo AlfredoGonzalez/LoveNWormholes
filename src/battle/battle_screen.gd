@@ -608,6 +608,9 @@ func _handle_event(e: Dictionary) -> void:
 				effects.add_puff(Vector2(bx, lane_y - 20.0 * K), Color(0.8, 0.3, 0.9, 0.8))
 		"phase2":
 			effects.add_flash(Color(0.9, 0.1, 0.1), 0.6)
+			var rv: Variant = unit_views.get(int(e.get("uid", -1)))
+			if rv is UnitView:
+				(rv as UnitView).roar()
 		"teleport":   # Count Magpie 3000 hop (phase 2)
 			effects.add_puff(Vector2(_sx(float(e["x"])), lane_y - 20.0 * K), Color(0.3, 0.9, 1.0, 0.8))
 			effects.add_puff(Vector2(_sx(float(e["to"])), lane_y - 20.0 * K), Color(0.3, 0.9, 1.0, 0.8))

@@ -22,6 +22,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/characters/ally_walk_sheet.png",
+          "trim": [
+            0,
+            1,
+            317,
+            286
+          ],
           "x2": false
         }
       },
@@ -53,6 +59,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/characters/ally_ally_defeat_sheet.png",
+          "trim": [
+            8,
+            25,
+            271,
+            287
+          ],
           "x2": false
         },
         "hurt": {
@@ -68,6 +80,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/characters/ally_ally_hurt_sheet.png",
+          "trim": [
+            7,
+            10,
+            270,
+            287
+          ],
           "x2": false
         },
         "idle": {
@@ -83,6 +101,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/characters/ally_ally_idle_sheet.png",
+          "trim": [
+            0,
+            7,
+            252,
+            297
+          ],
           "x2": false
         }
       },
@@ -127,7 +151,35 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/bosses/b1_rexy_attack_x2_sheet.png",
+          "trim": [
+            286,
+            153,
+            352,
+            320
+          ],
           "x2": true
+        },
+        "cast_power": {
+          "anchor": [
+            256,
+            418
+          ],
+          "cols": 5,
+          "fps": 16,
+          "frame_h": 425,
+          "frame_w": 466,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 16,
+          "loop": false,
+          "path": "assets/sprites/bosses/b1_rexy_cast_power_sheet.png",
+          "trim": [
+            81,
+            101,
+            352,
+            321
+          ],
+          "x2": false
         },
         "defeat": {
           "anchor": [
@@ -142,6 +194,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/bosses/b1_rexy_defeat_x2_sheet.png",
+          "trim": [
+            286,
+            153,
+            352,
+            320
+          ],
           "x2": true
         },
         "hurt": {
@@ -157,6 +215,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/bosses/b1_rexy_hurt_sheet.png",
+          "trim": [
+            0,
+            0,
+            312,
+            312
+          ],
           "x2": false
         },
         "idle": {
@@ -172,6 +236,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/bosses/b1_rexy_idle_sheet.png",
+          "trim": [
+            3,
+            11,
+            352,
+            321
+          ],
           "x2": false
         },
         "walk": {
@@ -187,6 +257,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/bosses/b1_rexy_walk_sheet.png",
+          "trim": [
+            65,
+            26,
+            352,
+            321
+          ],
           "x2": false
         }
       },
@@ -339,6 +415,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_clubber_attack_x2_sheet.png",
+          "trim": [
+            166,
+            274,
+            195,
+            218
+          ],
           "x2": true
         },
         "defeat": {
@@ -354,6 +436,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_clubber_defeat_sheet.png",
+          "trim": [
+            4,
+            4,
+            129,
+            206
+          ],
           "x2": false
         },
         "hurt": {
@@ -369,6 +457,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_clubber_hurt_sheet.png",
+          "trim": [
+            12,
+            10,
+            169,
+            214
+          ],
           "x2": false
         },
         "idle": {
@@ -384,6 +478,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_ant_clubber_idle_sheet.png",
+          "trim": [
+            1,
+            0,
+            162,
+            212
+          ],
           "x2": false
         },
         "walk": {
@@ -399,6 +499,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_ant_clubber_walk_sheet.png",
+          "trim": [
+            8,
+            0,
+            178,
+            207
+          ],
           "x2": false
         }
       },
@@ -435,6 +541,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_spitter_attack_x2_sheet.png",
+          "trim": [
+            179,
+            281,
+            150,
+            205
+          ],
           "x2": true
         },
         "defeat": {
@@ -450,6 +562,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_spitter_defeat_sheet.png",
+          "trim": [
+            29,
+            1,
+            151,
+            205
+          ],
           "x2": false
         },
         "hurt": {
@@ -465,6 +583,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_ant_spitter_hurt_sheet.png",
+          "trim": [
+            0,
+            13,
+            151,
+            203
+          ],
           "x2": false
         },
         "idle": {
@@ -480,6 +604,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_ant_spitter_idle_sheet.png",
+          "trim": [
+            2,
+            8,
+            150,
+            204
+          ],
           "x2": false
         },
         "walk": {
@@ -495,6 +625,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_ant_spitter_walk_sheet.png",
+          "trim": [
+            0,
+            9,
+            151,
+            204
+          ],
           "x2": false
         }
       },
@@ -531,6 +667,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/enemies/e1_stone_beetle_attack_x2_sheet.png",
+          "trim": [
+            160,
+            315,
+            190,
+            138
+          ],
           "x2": true
         },
         "defeat": {
@@ -546,6 +688,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_stone_beetle_defeat_x2_sheet.png",
+          "trim": [
+            69,
+            121,
+            370,
+            269
+          ],
           "x2": true
         },
         "hurt": {
@@ -561,6 +709,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e1_stone_beetle_hurt_sheet.png",
+          "trim": [
+            13,
+            48,
+            189,
+            138
+          ],
           "x2": false
         },
         "idle": {
@@ -576,6 +730,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_stone_beetle_idle_sheet.png",
+          "trim": [
+            0,
+            2,
+            188,
+            138
+          ],
           "x2": false
         },
         "walk": {
@@ -591,6 +751,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/enemies/e1_stone_beetle_walk_sheet.png",
+          "trim": [
+            20,
+            9,
+            189,
+            139
+          ],
           "x2": false
         }
       },
@@ -1041,6 +1207,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/units/p1_club_worm_attack_x2_sheet.png",
+          "trim": [
+            157,
+            284,
+            184,
+            194
+          ],
           "x2": true
         },
         "defeat": {
@@ -1056,6 +1228,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_club_worm_defeat_sheet.png",
+          "trim": [
+            16,
+            0,
+            184,
+            193
+          ],
           "x2": false
         },
         "hurt": {
@@ -1071,6 +1249,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_club_worm_hurt_sheet.png",
+          "trim": [
+            0,
+            0,
+            181,
+            192
+          ],
           "x2": false
         },
         "idle": {
@@ -1086,6 +1270,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_club_worm_idle_sheet.png",
+          "trim": [
+            0,
+            9,
+            182,
+            193
+          ],
           "x2": false
         },
         "walk": {
@@ -1101,6 +1291,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_club_worm_walk_sheet.png",
+          "trim": [
+            16,
+            0,
+            183,
+            194
+          ],
           "x2": false
         }
       },
@@ -1137,6 +1333,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/units/p1_dino_rider_worm_attack_x2_sheet.png",
+          "trim": [
+            161,
+            292,
+            184,
+            183
+          ],
           "x2": true
         },
         "defeat": {
@@ -1152,6 +1354,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_dino_rider_worm_defeat_x2_sheet.png",
+          "trim": [
+            161,
+            292,
+            184,
+            183
+          ],
           "x2": true
         },
         "hurt": {
@@ -1167,6 +1375,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_dino_rider_worm_hurt_sheet.png",
+          "trim": [
+            7,
+            21,
+            184,
+            181
+          ],
           "x2": false
         },
         "idle": {
@@ -1182,6 +1396,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_dino_rider_worm_idle_sheet.png",
+          "trim": [
+            1,
+            4,
+            184,
+            182
+          ],
           "x2": false
         },
         "walk": {
@@ -1197,6 +1417,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_dino_rider_worm_walk_sheet.png",
+          "trim": [
+            1,
+            2,
+            184,
+            182
+          ],
           "x2": false
         }
       },
@@ -1233,6 +1459,12 @@
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/units/p1_slinger_worm_attack_x2_sheet.png",
+          "trim": [
+            157,
+            293,
+            193,
+            184
+          ],
           "x2": true
         },
         "defeat": {
@@ -1248,6 +1480,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_slinger_worm_defeat_sheet.png",
+          "trim": [
+            19,
+            0,
+            192,
+            184
+          ],
           "x2": false
         },
         "hurt": {
@@ -1263,6 +1501,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/units/p1_slinger_worm_hurt_sheet.png",
+          "trim": [
+            0,
+            2,
+            191,
+            183
+          ],
           "x2": false
         },
         "idle": {
@@ -1278,6 +1522,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_slinger_worm_idle_sheet.png",
+          "trim": [
+            0,
+            4,
+            190,
+            184
+          ],
           "x2": false
         },
         "walk": {
@@ -1293,6 +1543,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/units/p1_slinger_worm_walk_sheet.png",
+          "trim": [
+            24,
+            0,
+            192,
+            184
+          ],
           "x2": false
         }
       },
@@ -1443,6 +1699,12 @@
           "hit_frame": 16,
           "loop": false,
           "path": "assets/sprites/hero/squirmy_cast_power_x2_sheet.png",
+          "trim": [
+            238,
+            417,
+            253,
+            297
+          ],
           "x2": true
         },
         "cast_slam": {
@@ -1459,6 +1721,12 @@
           "hit_frame": 18,
           "loop": false,
           "path": "assets/sprites/hero/squirmy_cast_slam_x2_sheet.png",
+          "trim": [
+            238,
+            417,
+            253,
+            297
+          ],
           "x2": true
         },
         "celebrate": {
@@ -1474,6 +1742,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/hero/squirmy_celebrate_sheet.png",
+          "trim": [
+            6,
+            33,
+            253,
+            297
+          ],
           "x2": false
         },
         "hurt": {
@@ -1489,6 +1763,12 @@
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/hero/squirmy_hurt_sheet.png",
+          "trim": [
+            7,
+            5,
+            253,
+            297
+          ],
           "x2": false
         },
         "idle": {
@@ -1504,6 +1784,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/hero/squirmy_idle_sheet.png",
+          "trim": [
+            5,
+            13,
+            253,
+            296
+          ],
           "x2": false
         },
         "rest": {
@@ -1519,6 +1805,12 @@
           "frames_used": 25,
           "loop": true,
           "path": "assets/sprites/hero/squirmy_rest_sheet.png",
+          "trim": [
+            4,
+            5,
+            254,
+            296
+          ],
           "x2": false
         }
       },

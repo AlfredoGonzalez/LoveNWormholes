@@ -308,27 +308,18 @@ static func portrait_trimmed(id: String) -> Texture2D:
 		return _trim_cache[id]
 	var t := portrait_of(id)
 	var out := t
+	# Trim box precomputed by tools/process_sprites.py: textures are VRAM-compressed, so no pixel reads at run time.
 	if t is AtlasTexture:
 		var at := t as AtlasTexture
-		var img := at.get_image()
-		if img != null and not img.is_empty():
-			var ur := img.get_used_rect()
-			if ur.size.x > 0 and ur.size.y > 0:
-				ur = ur.grow(4).intersection(Rect2i(Vector2i.ZERO, img.get_size()))
+		for anim in ["idle"] + SpriteManifest.anim_names(id):
+			var a := SpriteManifest.get_anim(id, str(anim))
+			var tr: Variant = a.get("trim")
+			if typeof(tr) == TYPE_ARRAY and (tr as Array).size() == 4 and frame_texture(id, str(anim), 0) != null:
 				var at2 := AtlasTexture.new()
 				at2.atlas = at.atlas
-				at2.region = Rect2(at.region.position + Vector2(ur.position), Vector2(ur.size))
+				at2.region = Rect2(at.region.position + Vector2(float(tr[0]), float(tr[1])), Vector2(float(tr[2]), float(tr[3])))
 				out = at2
-	elif t != null:
-		var img2 := t.get_image()
-		if img2 != null and not img2.is_empty():
-			var ur2 := img2.get_used_rect()
-			if ur2.size.x > 0 and ur2.size.y > 0:
-				ur2 = ur2.grow(4).intersection(Rect2i(Vector2i.ZERO, img2.get_size()))
-				var at3 := AtlasTexture.new()
-				at3.atlas = t
-				at3.region = Rect2(ur2)
-				out = at3
+				break
 	if out != null:
 		_trim_cache[id] = out
 	return out

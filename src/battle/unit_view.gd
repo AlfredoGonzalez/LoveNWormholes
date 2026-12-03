@@ -30,6 +30,7 @@ var _boss := false
 var slowed := false      # standing on a sand patch
 var _height := 70.0 * K
 var _die_time := 0.6
+var _roar_t := 0.0       # seconds left of the boss phase-2 roar (cast_power row, if the art has it)
 var _die_view_t := 0.0   # own clock so the fade-out still plays while the sim is stopped
 
 
@@ -64,6 +65,11 @@ func screen_height() -> float:
 
 
 ## u: sim unit. sx/sy: screen position of the feet. dt: real seconds since the last call.
+## Boss phase 2: play the roar animation (cast_power) once. Does nothing if the art has no such row.
+func roar() -> void:
+	if actor != null and actor.has_method("has_row") and actor.call("has_row", "cast_power"):
+		_roar_t = 25.0 / 16.0
+
 func update_from(u: SimUnit, sx: float, sy: float, dt := 0.0) -> void:
 	position = Vector2(sx, sy)
 	_time += dt
@@ -82,6 +88,10 @@ func update_from(u: SimUnit, sx: float, sy: float, dt := 0.0) -> void:
 			row = "walk" if moved else "idle"
 	if u.hit_flash > 0.0 and u.state == SimUnit.State.WALK:
 		row = "hurt"
+	if _roar_t > 0.0:
+		_roar_t -= dt
+		if u.state != SimUnit.State.DIE:
+			row = "cast_power"
 	if row != current_row:
 		if row == "attack":
 			_attack_t = 0.0
