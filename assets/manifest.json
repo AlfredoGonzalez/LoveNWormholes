@@ -5,6 +5,7 @@
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
     "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
+    "p2_shield_bearer_worm": "assets/sprites/refs/p2_shield_bearer_worm_ref.png",
     "squirmy": "assets/sprites/refs/squirmy_ref.png"
   },
   "sprites": {
@@ -1606,6 +1607,132 @@
       "frame_h": 256,
       "frame_w": 190,
       "id": "p1_slinger_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "p2_shield_bearer_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            256,
+            474
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p2_shield_bearer_worm_attack_x2_sheet.png",
+          "trim": [
+            159,
+            289,
+            189,
+            189
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            256,
+            475
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p2_shield_bearer_worm_defeat_x2_sheet.png",
+          "trim": [
+            160,
+            289,
+            188,
+            189
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            98,
+            188
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 192,
+          "frame_w": 226,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p2_shield_bearer_worm_hurt_sheet.png",
+          "trim": [
+            2,
+            3,
+            189,
+            189
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            96,
+            190
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 194,
+          "frame_w": 186,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p2_shield_bearer_worm_idle_sheet.png",
+          "trim": [
+            0,
+            5,
+            186,
+            189
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            128,
+            185
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 190,
+          "frame_w": 256,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p2_shield_bearer_worm_walk_sheet.png",
+          "trim": [
+            31,
+            0,
+            189,
+            190
+          ],
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 186,
+      "id": "p2_shield_bearer_worm",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
