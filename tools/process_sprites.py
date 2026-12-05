@@ -301,10 +301,24 @@ def feather_cell_edges(cell, frac=0.03):
 # Hand fixes for sheets where Gemini drew the character smaller than the x2 canvas promises:
 # (id, anim) -> (crop window as fractions of the cell (x0, y0, x1, y1), extra scale multiplier).
 SHEET_FIX = {
+    ("p2_cobra_charmer_worm", "attack"): (None, 1.0, 0.22),  # the music wave overflows the cell: fade it out near the borders
     ("b1_rexy", "hurt"): (None, 0.61),  # drawn filling the whole cell: shrink to match idle
     ("b1_rexy", "attack"): ((0.05, 0.45, 0.95, 0.97), 1.0),  # big canvas: keep only the useful window (memory)
     ("b1_rexy", "defeat"): ((0.05, 0.45, 0.95, 0.97), 1.0),
 }
+
+
+def fade_borders(cell, frac):
+    """Ramp alpha to 0 over the outer `frac` of the cell on the RIGHT and TOP sides (effects that overflow the cell;
+    the character stands at the left/bottom, so those sides stay untouched)."""
+    a = np.asarray(cell.getchannel("A")).astype(np.float32)
+    h, w = a.shape
+    xs = np.arange(w)[::-1] / max(1.0, w * frac)
+    ys = np.arange(h) / max(1.0, h * frac)
+    ramp = np.clip(np.minimum(xs[None, :], ys[:, None]), 0.0, 1.0)
+    out = cell.copy()
+    out.putalpha(Image.fromarray((a * ramp).astype(np.uint8)))
+    return out
 
 
 def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFAULT, fix=None):
@@ -335,7 +349,9 @@ def process_anim_sheet(src, key_rgb, cat, x2=False, frames_used=FRAMES_USED_DEFA
     xf = 2 if x2 else 1
     boost = 1.0
     if fix:
-        win, boost = fix
+        win, boost = fix[0], fix[1]
+        if len(fix) > 2 and fix[2] > 0:
+            cells = [fade_borders(c, fix[2]) for c in cells]
         if win:
             crop = (int(win[0] * cw), int(win[1] * ch), int(win[2] * cw), int(win[3] * ch))
     scale = SHEET_HEIGHT[cat] * xf * boost / ch

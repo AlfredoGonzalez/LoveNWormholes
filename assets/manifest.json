@@ -6,6 +6,7 @@
     "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
     "p2_bow_worm": "assets/sprites/refs/p2_bow_worm_ref.png",
+    "p2_cobra_charmer_worm": "assets/sprites/refs/p2_cobra_charmer_worm_ref.png",
     "p2_shield_bearer_worm": "assets/sprites/refs/p2_shield_bearer_worm_ref.png",
     "squirmy": "assets/sprites/refs/squirmy_ref.png"
   },
@@ -1734,6 +1735,132 @@
       "frame_h": 256,
       "frame_w": 188,
       "id": "p2_bow_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "p2_cobra_charmer_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            256,
+            474
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p2_cobra_charmer_worm_attack_x2_sheet.png",
+          "trim": [
+            160,
+            290,
+            197,
+            188
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            256,
+            482
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p2_cobra_charmer_worm_defeat_x2_sheet.png",
+          "trim": [
+            160,
+            290,
+            197,
+            188
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            128,
+            188
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 191,
+          "frame_w": 256,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p2_cobra_charmer_worm_hurt_sheet.png",
+          "trim": [
+            32,
+            5,
+            197,
+            186
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            95,
+            186
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 190,
+          "frame_w": 194,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p2_cobra_charmer_worm_idle_sheet.png",
+          "trim": [
+            0,
+            3,
+            194,
+            187
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            128,
+            192
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 198,
+          "frame_w": 251,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p2_cobra_charmer_worm_walk_sheet.png",
+          "trim": [
+            32,
+            9,
+            197,
+            187
+          ],
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 194,
+      "id": "p2_cobra_charmer_worm",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
