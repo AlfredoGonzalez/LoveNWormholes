@@ -1,6 +1,7 @@
 {
   "refs": {
     "b1_rexy": "assets/sprites/refs/b1_rexy_ref.png",
+    "b2_pharaoh_scarab": "assets/sprites/refs/b2_pharaoh_scarab_ref.png",
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
     "e2_locust_archer": "assets/sprites/refs/e2_locust_archer_ref.png",
@@ -286,6 +287,154 @@
       "frame_h": 512,
       "frame_w": 372,
       "id": "b1_rexy",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 512
+    },
+    "b2_pharaoh_scarab": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            248,
+            479
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 493,
+          "frame_w": 494,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_attack_x2_sheet.png",
+          "trim": [
+            10,
+            44,
+            460,
+            440
+          ],
+          "x2": true
+        },
+        "cast_power": {
+          "anchor": [
+            287,
+            535
+          ],
+          "cols": 5,
+          "fps": 16,
+          "frame_h": 573,
+          "frame_w": 573,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 16,
+          "loop": false,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_cast_power_x2_sheet.png",
+          "trim": [
+            28,
+            48,
+            536,
+            464
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            276,
+            404
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 430,
+          "frame_w": 550,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_defeat_x2_sheet.png",
+          "trim": [
+            9,
+            24,
+            534,
+            385
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            150,
+            416
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 428,
+          "frame_w": 406,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_hurt_sheet.png",
+          "trim": [
+            9,
+            45,
+            292,
+            374
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            150,
+            384
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 396,
+          "frame_w": 326,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_idle_sheet.png",
+          "trim": [
+            9,
+            13,
+            292,
+            374
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            150,
+            388
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 402,
+          "frame_w": 312,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b2_pharaoh_scarab_walk_sheet.png",
+          "trim": [
+            9,
+            17,
+            292,
+            374
+          ],
+          "x2": false
+        }
+      },
+      "category": "boss",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 512,
+      "frame_w": 326,
+      "id": "b2_pharaoh_scarab",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 512

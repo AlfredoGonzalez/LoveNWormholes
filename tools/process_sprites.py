@@ -305,6 +305,10 @@ SHEET_FIX = {
     ("b1_rexy", "hurt"): (None, 0.61),  # drawn filling the whole cell: shrink to match idle
     ("b1_rexy", "attack"): ((0.05, 0.45, 0.95, 0.97), 1.0),  # big canvas: keep only the useful window (memory)
     ("b1_rexy", "defeat"): ((0.05, 0.45, 0.95, 0.97), 1.0),
+    ("b2_pharaoh_scarab", "hurt"): (None, 1.0, 0.12),  # dust puffs overflow the right edge: fade them out near the border
+    ("b2_pharaoh_scarab", "attack"): ((0.07, 0.04, 0.93, 0.90), 0.56),  # drawn ~1.8x bigger than idle in the x2 canvas: shrink to match; window = memory
+    ("b2_pharaoh_scarab", "defeat"): ((0.02, 0.11, 0.98, 0.86), 0.56),
+    ("b2_pharaoh_scarab", "cast_power"): (None, 0.56),  # same: the sandstorm fills the whole canvas
 }
 
 
