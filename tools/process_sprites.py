@@ -309,6 +309,22 @@ SHEET_FIX = {
     ("b2_pharaoh_scarab", "attack"): ((0.07, 0.04, 0.93, 0.90), 0.56),  # drawn ~1.8x bigger than idle in the x2 canvas: shrink to match; window = memory
     ("b2_pharaoh_scarab", "defeat"): ((0.02, 0.11, 0.98, 0.86), 0.56),
     ("b2_pharaoh_scarab", "cast_power"): (None, 0.56),  # same: the sandstorm fills the whole canvas
+    # Era 3 (AutoSprite): x2 canvases draw the character bigger than idle; the Knight Worm ref was drawn small overall.
+    ("p3_knight_worm", "idle"): (None, 1.57),
+    ("p3_knight_worm", "walk"): (None, 1.57),
+    ("p3_knight_worm", "hurt"): (None, 1.57),
+    ("p3_knight_worm", "attack"): (None, 0.79),
+    ("p3_knight_worm", "defeat"): (None, 0.79),
+    ("p3_wizard_worm", "attack"): (None, 0.71),
+    ("e3_hornet_scout", "attack"): (None, 0.5),
+    ("e3_hornet_scout", "defeat"): (None, 0.5),
+    ("e3_dung_catapult", "defeat"): (None, 0.55),
+    ("b3_sir_sizzle", "cast_power"): ((0.10, 0.04, 0.90, 0.80), 0.9),  # roar smoke on top; window = memory
+    ("b3_sir_sizzle", "attack"): ((0.06, 0.24, 0.80, 0.80), 1.0),  # fire breath to the left; stray specks outside the window are dropped
+    ("b3_sir_sizzle", "defeat"): ((0.08, 0.26, 0.90, 0.80), 1.0),
+    ("e3_beetle_knight", "attack"): ((0.08, 0.30, 0.92, 0.80), 1.0),
+    ("e3_beetle_knight", "defeat"): ((0.0, 0.30, 1.0, 0.80), 1.0),
+    ("e3_dung_catapult", "attack"): ((0.20, 0.20, 0.80, 0.80), 1.0),
 }
 
 

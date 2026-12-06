@@ -2,16 +2,23 @@
   "refs": {
     "b1_rexy": "assets/sprites/refs/b1_rexy_ref.png",
     "b2_pharaoh_scarab": "assets/sprites/refs/b2_pharaoh_scarab_ref.png",
+    "b3_sir_sizzle": "assets/sprites/refs/b3_sir_sizzle_ref.png",
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
     "e2_locust_archer": "assets/sprites/refs/e2_locust_archer_ref.png",
     "e2_mummy_moth": "assets/sprites/refs/e2_mummy_moth_ref.png",
     "e2_scarab_soldier": "assets/sprites/refs/e2_scarab_soldier_ref.png",
+    "e3_beetle_knight": "assets/sprites/refs/e3_beetle_knight_ref.png",
+    "e3_dung_catapult": "assets/sprites/refs/e3_dung_catapult_ref.png",
+    "e3_hornet_scout": "assets/sprites/refs/e3_hornet_scout_ref.png",
     "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
     "p2_bow_worm": "assets/sprites/refs/p2_bow_worm_ref.png",
     "p2_cobra_charmer_worm": "assets/sprites/refs/p2_cobra_charmer_worm_ref.png",
     "p2_shield_bearer_worm": "assets/sprites/refs/p2_shield_bearer_worm_ref.png",
+    "p3_crossbow_worm": "assets/sprites/refs/p3_crossbow_worm_ref.png",
+    "p3_knight_worm": "assets/sprites/refs/p3_knight_worm_ref.png",
+    "p3_wizard_worm": "assets/sprites/refs/p3_wizard_worm_ref.png",
     "squirmy": "assets/sprites/refs/squirmy_ref.png"
   },
   "sprites": {
@@ -435,6 +442,154 @@
       "frame_h": 512,
       "frame_w": 326,
       "id": "b2_pharaoh_scarab",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 512
+    },
+    "b3_sir_sizzle": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            452,
+            464
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 574,
+          "frame_w": 758,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_attack_x2_sheet.png",
+          "trim": [
+            273,
+            85,
+            391,
+            382
+          ],
+          "x2": true
+        },
+        "cast_power": {
+          "anchor": [
+            369,
+            601
+          ],
+          "cols": 5,
+          "fps": 16,
+          "frame_h": 700,
+          "frame_w": 736,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 16,
+          "loop": false,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_cast_power_x2_sheet.png",
+          "trim": [
+            207,
+            260,
+            353,
+            344
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            432,
+            450
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 552,
+          "frame_w": 840,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_defeat_x2_sheet.png",
+          "trim": [
+            253,
+            63,
+            391,
+            382
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            192,
+            406
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 420,
+          "frame_w": 444,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_hurt_sheet.png",
+          "trim": [
+            13,
+            29,
+            392,
+            382
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            194,
+            384
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 396,
+          "frame_w": 428,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_idle_sheet.png",
+          "trim": [
+            15,
+            7,
+            392,
+            382
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            200,
+            398
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 412,
+          "frame_w": 456,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/bosses/b3_sir_sizzle_walk_sheet.png",
+          "trim": [
+            21,
+            21,
+            392,
+            382
+          ],
+          "x2": false
+        }
+      },
+      "category": "boss",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 512,
+      "frame_w": 428,
+      "id": "b3_sir_sizzle",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 512
@@ -1407,6 +1562,384 @@
       "frame_h": 256,
       "frame_w": 201,
       "id": "e2_scarab_soldier",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "e3_beetle_knight": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            216,
+            215
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 256,
+          "frame_w": 431,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_beetle_knight_attack_x2_sheet.png",
+          "trim": [
+            118,
+            30,
+            189,
+            188
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            256,
+            215
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 256,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_beetle_knight_defeat_x2_sheet.png",
+          "trim": [
+            158,
+            30,
+            190,
+            189
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            101,
+            204
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 210,
+          "frame_w": 228,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_beetle_knight_hurt_sheet.png",
+          "trim": [
+            3,
+            19,
+            190,
+            189
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            100,
+            188
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 194,
+          "frame_w": 194,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_beetle_knight_idle_sheet.png",
+          "trim": [
+            2,
+            3,
+            190,
+            189
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            100,
+            194
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 201,
+          "frame_w": 194,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_beetle_knight_walk_sheet.png",
+          "trim": [
+            2,
+            9,
+            190,
+            189
+          ],
+          "x2": false
+        }
+      },
+      "category": "enemy",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 194,
+      "id": "e3_beetle_knight",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "e3_dung_catapult": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            154,
+            229
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 307,
+          "frame_w": 307,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_dung_catapult_attack_x2_sheet.png",
+          "trim": [
+            67,
+            77,
+            185,
+            156
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            141,
+            232
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 282,
+          "frame_w": 282,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_dung_catapult_defeat_x2_sheet.png",
+          "trim": [
+            65,
+            65,
+            151,
+            151
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            92,
+            159
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 166,
+          "frame_w": 220,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_dung_catapult_hurt_sheet.png",
+          "trim": [
+            5,
+            8,
+            185,
+            156
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            89,
+            154
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 160,
+          "frame_w": 192,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_dung_catapult_idle_sheet.png",
+          "trim": [
+            2,
+            2,
+            185,
+            156
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            98,
+            158
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 164,
+          "frame_w": 198,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_dung_catapult_walk_sheet.png",
+          "trim": [
+            11,
+            5,
+            185,
+            156
+          ],
+          "x2": false
+        }
+      },
+      "category": "enemy",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 192,
+      "id": "e3_dung_catapult",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "e3_hornet_scout": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            128,
+            186
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 256,
+          "frame_w": 256,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_hornet_scout_attack_x2_sheet.png",
+          "trim": [
+            40,
+            55,
+            167,
+            130
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            128,
+            218
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 256,
+          "frame_w": 256,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_hornet_scout_defeat_x2_sheet.png",
+          "trim": [
+            40,
+            55,
+            167,
+            130
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            90,
+            158
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 170,
+          "frame_w": 218,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e3_hornet_scout_hurt_sheet.png",
+          "trim": [
+            2,
+            26,
+            167,
+            131
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            90,
+            133
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 144,
+          "frame_w": 185,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_hornet_scout_idle_sheet.png",
+          "trim": [
+            2,
+            6,
+            167,
+            131
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            91,
+            143
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 152,
+          "frame_w": 182,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e3_hornet_scout_walk_sheet.png",
+          "trim": [
+            3,
+            14,
+            167,
+            131
+          ],
+          "x2": false
+        }
+      },
+      "category": "enemy",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 185,
+      "id": "e3_hornet_scout",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
@@ -2587,6 +3120,384 @@
       "frame_h": 256,
       "frame_w": 186,
       "id": "p2_shield_bearer_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "p3_crossbow_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            90,
+            175
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 182,
+          "frame_w": 218,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p3_crossbow_worm_attack_sheet.png",
+          "trim": [
+            2,
+            2,
+            175,
+            177
+          ],
+          "x2": false
+        },
+        "defeat": {
+          "anchor": [
+            102,
+            177
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 206,
+          "frame_w": 208,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_crossbow_worm_defeat_sheet.png",
+          "trim": [
+            14,
+            3,
+            175,
+            177
+          ],
+          "x2": false
+        },
+        "hurt": {
+          "anchor": [
+            94,
+            178
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 186,
+          "frame_w": 184,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_crossbow_worm_hurt_sheet.png",
+          "trim": [
+            6,
+            5,
+            175,
+            177
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            90,
+            175
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 182,
+          "frame_w": 180,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_crossbow_worm_idle_sheet.png",
+          "trim": [
+            2,
+            2,
+            175,
+            177
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            90,
+            175
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 182,
+          "frame_w": 181,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_crossbow_worm_walk_sheet.png",
+          "trim": [
+            2,
+            2,
+            175,
+            177
+          ],
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 180,
+      "id": "p3_crossbow_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "p3_knight_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            202,
+            285
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 404,
+          "frame_w": 404,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p3_knight_worm_attack_x2_sheet.png",
+          "trim": [
+            120,
+            114,
+            151,
+            175
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            202,
+            296
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 404,
+          "frame_w": 404,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_knight_worm_defeat_x2_sheet.png",
+          "trim": [
+            120,
+            114,
+            151,
+            175
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            93,
+            179
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 188,
+          "frame_w": 176,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_knight_worm_hurt_sheet.png",
+          "trim": [
+            11,
+            8,
+            151,
+            174
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            89,
+            177
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 187,
+          "frame_w": 166,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_knight_worm_idle_sheet.png",
+          "trim": [
+            7,
+            6,
+            152,
+            175
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            94,
+            177
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 187,
+          "frame_w": 181,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_knight_worm_walk_sheet.png",
+          "trim": [
+            12,
+            6,
+            152,
+            175
+          ],
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 166,
+      "id": "p3_knight_worm",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "p3_wizard_worm": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            182,
+            284
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 364,
+          "frame_w": 364,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/units/p3_wizard_worm_attack_x2_sheet.png",
+          "trim": [
+            83,
+            121,
+            170,
+            167
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            126,
+            175
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 183,
+          "frame_w": 250,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_wizard_worm_defeat_sheet.png",
+          "trim": [
+            39,
+            2,
+            173,
+            169
+          ],
+          "x2": false
+        },
+        "hurt": {
+          "anchor": [
+            113,
+            167
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 173,
+          "frame_w": 201,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/units/p3_wizard_worm_hurt_sheet.png",
+          "trim": [
+            26,
+            2,
+            173,
+            169
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            89,
+            167
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 173,
+          "frame_w": 182,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_wizard_worm_idle_sheet.png",
+          "trim": [
+            2,
+            2,
+            173,
+            169
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            92,
+            175
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 184,
+          "frame_w": 197,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/units/p3_wizard_worm_walk_sheet.png",
+          "trim": [
+            5,
+            6,
+            173,
+            169
+          ],
+          "x2": false
+        }
+      },
+      "category": "unit",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 182,
+      "id": "p3_wizard_worm",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
