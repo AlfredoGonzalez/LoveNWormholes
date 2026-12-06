@@ -185,7 +185,7 @@ func _draw() -> void:
 
 
 ## Art id for a projectile: proj_<unit id>, then proj_era<N>, then the era's default (ERA_PROJ). "" when none.
-const ERA_PROJ := {1: "proj_stone"}
+const ERA_PROJ := {1: "proj_stone", 2: "proj_arrow"}
 
 static func projectile_art_id(unit_id: String, era: int) -> String:
 	for cand in ["proj_" + unit_id, "proj_era%d" % era, str(ERA_PROJ.get(era, ""))]:

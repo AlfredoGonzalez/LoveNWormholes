@@ -457,6 +457,16 @@
       "kind": "static",
       "path": "assets/sprites/bases/base_e1.png"
     },
+    "base_e2": {
+      "category": "base",
+      "facing": "left",
+      "frame_h": 428,
+      "frame_w": 512,
+      "id": "base_e2",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/bases/base_e2.png"
+    },
     "base_p1": {
       "category": "base",
       "facing": "right",
@@ -466,6 +476,16 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/bases/base_p1.png"
+    },
+    "base_p2": {
+      "category": "base",
+      "facing": "right",
+      "frame_h": 375,
+      "frame_w": 512,
+      "id": "base_p2",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/bases/base_p2.png"
     },
     "bg_era1": {
       "category": "image",
@@ -1350,6 +1370,16 @@
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
+    },
+    "era_2": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 125,
+      "frame_w": 128,
+      "id": "era_2",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/era_2.png"
     },
     "fx_impact": {
       "category": "icon",
@@ -2579,6 +2609,16 @@
       "kind": "static",
       "path": "assets/sprites/icons/power_apple_rain.png"
     },
+    "power_rewind": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 127,
+      "frame_w": 128,
+      "id": "power_rewind",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/power_rewind.png"
+    },
     "power_squirm_slam": {
       "category": "icon",
       "facing": "right",
@@ -2606,6 +2646,16 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/icons/proj_acid.png"
+    },
+    "proj_arrow": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 44,
+      "frame_w": 128,
+      "id": "proj_arrow",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/proj_arrow.png"
     },
     "proj_stone": {
       "category": "icon",
