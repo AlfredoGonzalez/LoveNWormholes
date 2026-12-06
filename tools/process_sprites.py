@@ -407,6 +407,7 @@ def image_rel(sid):
     return f"assets/images/{sub}/{sid}.{ext}"
 
 
+LEFT_STATICS = {"proj_dung_ball"}   # statics whose art points left (enemy projectile)
 DEPINK = {"bg_era2_mid"}   # layers where hazy parts blended with the magenta key and came out pink
 
 
@@ -462,8 +463,14 @@ def process_image(src, out, sid, rel):
     return {"id": sid, "kind": "image", "category": "image", "path": rel, "frame_w": img.width, "frame_h": img.height}
 
 
+STATIC_DEPINK = {"proj_magic_star": 45, "proj_dung_ball": 30}   # glows / swooshes that picked up the magenta key: hue to turn them into
+
+
 def process_static(src, key_rgb, cat):
     img = remove_key(open_image(src), key_rgb)
+    sid = Path(src).stem
+    if sid in STATIC_DEPINK:
+        img = depink(img, STATIC_DEPINK[sid])
     box = alpha_bbox(img)
     if box is None:
         raise ValueError("image is empty after key removal")
@@ -619,7 +626,7 @@ def main(argv=None):
                 img.save(out, optimize=True)
                 entry = {"id": sid, "kind": "static", "category": cat, "path": rel,
                          "frame_w": img.width, "frame_h": img.height,
-                         "facing": "left" if sid.startswith("base_e") else "right",
+                         "facing": "left" if sid.startswith("base_e") or sid in LEFT_STATICS else "right",
                          "key_color": key}
         except Exception as e:  # keep going on a bad file
             print(f"ERROR {src.name}: {e}", file=sys.stderr)

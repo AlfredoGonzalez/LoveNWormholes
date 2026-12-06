@@ -622,6 +622,16 @@
       "kind": "static",
       "path": "assets/sprites/bases/base_e2.png"
     },
+    "base_e3": {
+      "category": "base",
+      "facing": "left",
+      "frame_h": 541,
+      "frame_w": 512,
+      "id": "base_e3",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/bases/base_e3.png"
+    },
     "base_p1": {
       "category": "base",
       "facing": "right",
@@ -641,6 +651,16 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/bases/base_p2.png"
+    },
+    "base_p3": {
+      "category": "base",
+      "facing": "right",
+      "frame_h": 759,
+      "frame_w": 512,
+      "id": "base_p3",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/bases/base_p3.png"
     },
     "bg_era1": {
       "category": "image",
@@ -1953,6 +1973,16 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/icons/era_2.png"
+    },
+    "era_3": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 128,
+      "id": "era_3",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/era_3.png"
     },
     "fx_impact": {
       "category": "icon",
@@ -3560,6 +3590,16 @@
       "kind": "static",
       "path": "assets/sprites/icons/power_apple_rain.png"
     },
+    "power_dirt_shield": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 128,
+      "frame_w": 114,
+      "id": "power_dirt_shield",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/power_dirt_shield.png"
+    },
     "power_rewind": {
       "category": "icon",
       "facing": "right",
@@ -3607,6 +3647,26 @@
       "key_color": "#FF00FF",
       "kind": "static",
       "path": "assets/sprites/icons/proj_arrow.png"
+    },
+    "proj_dung_ball": {
+      "category": "icon",
+      "facing": "left",
+      "frame_h": 80,
+      "frame_w": 128,
+      "id": "proj_dung_ball",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/proj_dung_ball.png"
+    },
+    "proj_magic_star": {
+      "category": "icon",
+      "facing": "right",
+      "frame_h": 106,
+      "frame_w": 128,
+      "id": "proj_magic_star",
+      "key_color": "#FF00FF",
+      "kind": "static",
+      "path": "assets/sprites/icons/proj_magic_star.png"
     },
     "proj_stone": {
       "category": "icon",

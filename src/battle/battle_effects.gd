@@ -185,10 +185,12 @@ func _draw() -> void:
 
 
 ## Art id for a projectile: proj_<unit id>, then proj_era<N>, then the era's default (ERA_PROJ). "" when none.
-const ERA_PROJ := {1: "proj_stone", 2: "proj_arrow"}
+const ERA_PROJ := {1: "proj_stone", 2: "proj_arrow", 3: "proj_arrow"}   # era 3: the crossbow bolt has no art of its own yet
+## Units with their own projectile art under another name.
+const UNIT_PROJ := {"e3_dung_catapult": "proj_dung_ball", "p3_wizard_worm": "proj_magic_star"}
 
 static func projectile_art_id(unit_id: String, era: int) -> String:
-	for cand in ["proj_" + unit_id, "proj_era%d" % era, str(ERA_PROJ.get(era, ""))]:
+	for cand in ["proj_" + unit_id, str(UNIT_PROJ.get(unit_id, "")), "proj_era%d" % era, str(ERA_PROJ.get(era, ""))]:
 		if cand != "" and cand != "proj_" and SpriteFactory.texture_of(cand) != null:
 			return cand
 	return ""
