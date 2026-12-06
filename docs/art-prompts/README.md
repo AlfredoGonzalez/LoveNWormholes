@@ -5,7 +5,7 @@ Sustituye a `docs/ART_PROMPTS_ORIGINAL.md` (los 89 prompts originales, que se co
 El estado de cada pieza (pendiente, en inbox, integrado) lo genera `python3 tools/art_status.py` en `docs/ART_STATUS.md`.
 
 **Total: 324 prompts** (39 referencias de personaje, 195 hojas de animación, 90 imágenes y sprites estáticos),
-repartidos en 8 fases (más las fases I, J, K, L y M, a mano: `fase-l-mapa-resultado.md` mapa y resultado, `fase-i-home.md` marcos e iconos de Home, `fase-j-casita.md` Mi casita, `fase-k-batalla-era1.md` fondo de batalla de la Era 1, `fase-n-batalla-era2.md` fondo de batalla de la Era 2, `fase-o-batalla-era3.md` fondo de batalla de la Era 3). Los prompts de Gemini están en inglés; todo lo demás, en español.
+repartidos en 8 fases (más las fases I, J, K, L y M, a mano: `fase-l-mapa-resultado.md` mapa y resultado, `fase-i-home.md` marcos e iconos de Home, `fase-j-casita.md` Mi casita, `fase-k-batalla-era1.md` fondo de batalla de la Era 1, `fase-n-batalla-era2.md` fondo de batalla de la Era 2, `fase-o-batalla-era3.md` fondo de batalla de la Era 3, `fase-p-batalla-era4.md` fondo de batalla de la Era 4). Los prompts de Gemini están en inglés; todo lo demás, en español.
 
 ## Qué cambia respecto al original
 
