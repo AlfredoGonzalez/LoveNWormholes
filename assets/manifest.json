@@ -976,22 +976,22 @@
         },
         "defeat": {
           "anchor": [
-            105,
-            189
+            95,
+            194
           ],
           "cols": 5,
           "fps": 14,
-          "frame_h": 196,
-          "frame_w": 219,
+          "frame_h": 205,
+          "frame_w": 207,
           "frames": 25,
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e2_mummy_moth_defeat_sheet.png",
           "trim": [
+            10,
             4,
-            12,
-            180,
-            160
+            163,
+            164
           ],
           "x2": false
         },
