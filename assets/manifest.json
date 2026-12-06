@@ -575,6 +575,46 @@
       "kind": "image",
       "path": "assets/images/backgrounds/bg_era2_sky.jpg"
     },
+    "bg_era3_far": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era3_far",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era3_far.png"
+    },
+    "bg_era3_front": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era3_front",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era3_front.png"
+    },
+    "bg_era3_ground": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era3_ground",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era3_ground.png"
+    },
+    "bg_era3_mid": {
+      "category": "image",
+      "frame_h": 768,
+      "frame_w": 1376,
+      "id": "bg_era3_mid",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era3_mid.png"
+    },
+    "bg_era3_sky": {
+      "category": "image",
+      "frame_h": 1072,
+      "frame_w": 1920,
+      "id": "bg_era3_sky",
+      "kind": "image",
+      "path": "assets/images/backgrounds/bg_era3_sky.jpg"
+    },
     "bg_home": {
       "category": "image",
       "frame_h": 1376,
