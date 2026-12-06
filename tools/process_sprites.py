@@ -411,6 +411,22 @@ LEFT_STATICS = {"proj_dung_ball"}   # statics whose art points left (enemy proje
 DEPINK = {"bg_era2_mid"}   # layers where hazy parts blended with the magenta key and came out pink
 
 
+# Front layers whose pipes/leaves cross the units' band: fade everything out between these fractions of the height
+# (full alpha above a0 and below a1, zero between b0 and b1) so feet and bodies at the screen edges stay visible.
+FRONT_CLEAR = {"bg_era4_front": (0.30, 0.34, 0.66, 0.72)}
+
+
+def clear_band(img, a0, b0, b1, a1):
+    rgba = img.convert("RGBA")
+    arr = np.asarray(rgba).copy()
+    h = arr.shape[0]
+    y = np.arange(h) / h
+    k = np.ones(h, dtype=np.float32)
+    k = np.where(y < a0, 1.0, np.where(y < b0, (b0 - y) / max(1e-6, b0 - a0) * 0 + (1.0 - (y - a0) / max(1e-6, b0 - a0)), np.where(y <= b1, 0.0, np.where(y < a1, (y - b1) / max(1e-6, a1 - b1), 1.0))))
+    arr[..., 3] = (arr[..., 3].astype(np.float32) * k[:, None]).astype(np.uint8)
+    return Image.fromarray(arr, "RGBA")
+
+
 def depink(img, to_hue_deg=35):
     """Turn magenta/pink-tinted pixels (hue 295-360 and 0-11 deg) into sand tones, keeping alpha, saturation and value."""
     rgba = img.convert("RGBA")
@@ -440,6 +456,8 @@ def process_image(src, out, sid, rel):
                 img = clear_white_band(img)
             if sid in DEPINK:
                 img = depink(img)
+            if sid in FRONT_CLEAR:
+                img = clear_band(img, *FRONT_CLEAR[sid])
         else:
             img = white_to_alpha(img)
             box = alpha_bbox(img)
