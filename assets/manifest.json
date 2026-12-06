@@ -3,6 +3,7 @@
     "b1_rexy": "assets/sprites/refs/b1_rexy_ref.png",
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
+    "e2_scarab_soldier": "assets/sprites/refs/e2_scarab_soldier_ref.png",
     "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
     "p2_bow_worm": "assets/sprites/refs/p2_bow_worm_ref.png",
@@ -817,6 +818,132 @@
       "frame_h": 256,
       "frame_w": 188,
       "id": "e1_stone_beetle",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "e2_scarab_soldier": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            256,
+            460
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_scarab_soldier_attack_x2_sheet.png",
+          "trim": [
+            153,
+            304,
+            203,
+            158
+          ],
+          "x2": true
+        },
+        "defeat": {
+          "anchor": [
+            256,
+            463
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 512,
+          "frame_w": 512,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_scarab_soldier_defeat_x2_sheet.png",
+          "trim": [
+            153,
+            304,
+            203,
+            158
+          ],
+          "x2": true
+        },
+        "hurt": {
+          "anchor": [
+            102,
+            182
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 191,
+          "frame_w": 230,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_scarab_soldier_hurt_sheet.png",
+          "trim": [
+            0,
+            28,
+            202,
+            158
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            102,
+            152
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 156,
+          "frame_w": 201,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e2_scarab_soldier_idle_sheet.png",
+          "trim": [
+            0,
+            0,
+            201,
+            156
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            106,
+            158
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 164,
+          "frame_w": 234,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e2_scarab_soldier_walk_sheet.png",
+          "trim": [
+            3,
+            2,
+            203,
+            157
+          ],
+          "x2": false
+        }
+      },
+      "category": "enemy",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "left",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 201,
+      "id": "e2_scarab_soldier",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
