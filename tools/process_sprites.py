@@ -318,13 +318,13 @@ SHEET_FIX = {
     ("p3_wizard_worm", "attack"): (None, 0.71),
     ("e3_hornet_scout", "attack"): (None, 0.5),
     ("e3_hornet_scout", "defeat"): (None, 0.5),
-    ("e3_dung_catapult", "defeat"): (None, 0.55),
+    ("e3_dung_catapult", "defeat"): ((0.0, 0.15, 1.0, 0.88), 0.5),  # regenerated: drawn 2x idle in the x2 canvas; window = memory
     ("b3_sir_sizzle", "cast_power"): ((0.10, 0.04, 0.90, 0.80), 0.9),  # roar smoke on top; window = memory
     ("b3_sir_sizzle", "attack"): ((0.06, 0.24, 0.80, 0.80), 1.0),  # fire breath to the left; stray specks outside the window are dropped
     ("b3_sir_sizzle", "defeat"): ((0.08, 0.26, 0.90, 0.80), 1.0),
     ("e3_beetle_knight", "attack"): ((0.08, 0.30, 0.92, 0.80), 1.0),
     ("e3_beetle_knight", "defeat"): ((0.0, 0.30, 1.0, 0.80), 1.0),
-    ("e3_dung_catapult", "attack"): ((0.20, 0.20, 0.80, 0.80), 1.0),
+    ("e3_dung_catapult", "attack"): ((0.10, 0.15, 0.95, 0.85), 0.5),
 }
 
 

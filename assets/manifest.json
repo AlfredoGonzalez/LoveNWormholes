@@ -1716,44 +1716,44 @@
       "anims": {
         "attack": {
           "anchor": [
-            154,
-            229
+            102,
+            165
           ],
           "cols": 5,
           "fps": 18,
-          "frame_h": 307,
-          "frame_w": 307,
+          "frame_h": 180,
+          "frame_w": 218,
           "frames": 25,
           "frames_used": 25,
           "hit_frame": 12,
           "loop": false,
           "path": "assets/sprites/enemies/e3_dung_catapult_attack_x2_sheet.png",
           "trim": [
-            67,
-            77,
+            16,
+            13,
             185,
-            156
+            157
           ],
           "x2": true
         },
         "defeat": {
           "anchor": [
-            141,
-            232
+            128,
+            171
           ],
           "cols": 5,
           "fps": 14,
-          "frame_h": 282,
-          "frame_w": 282,
+          "frame_h": 187,
+          "frame_w": 256,
           "frames": 25,
           "frames_used": 25,
           "loop": false,
           "path": "assets/sprites/enemies/e3_dung_catapult_defeat_x2_sheet.png",
           "trim": [
-            65,
-            65,
-            151,
-            151
+            41,
+            13,
+            185,
+            156
           ],
           "x2": true
         },
