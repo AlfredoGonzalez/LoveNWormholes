@@ -4,6 +4,7 @@
     "e1_ant_clubber": "assets/sprites/refs/e1_ant_clubber_ref.png",
     "e1_stone_beetle": "assets/sprites/refs/e1_stone_beetle_ref.png",
     "e2_locust_archer": "assets/sprites/refs/e2_locust_archer_ref.png",
+    "e2_mummy_moth": "assets/sprites/refs/e2_mummy_moth_ref.png",
     "e2_scarab_soldier": "assets/sprites/refs/e2_scarab_soldier_ref.png",
     "egypt": "assets/sprites/refs/egypt_ref.png",
     "p1_club_worm": "assets/sprites/refs/p1_club_worm_ref.png",
@@ -945,6 +946,132 @@
       "frame_h": 256,
       "frame_w": 191,
       "id": "e2_locust_archer",
+      "key_color": "#FF00FF",
+      "kind": "sheet",
+      "nominal_h": 256
+    },
+    "e2_mummy_moth": {
+      "anims": {
+        "attack": {
+          "anchor": [
+            103,
+            155
+          ],
+          "cols": 5,
+          "fps": 18,
+          "frame_h": 167,
+          "frame_w": 218,
+          "frames": 25,
+          "frames_used": 25,
+          "hit_frame": 12,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_mummy_moth_attack_sheet.png",
+          "trim": [
+            6,
+            10,
+            167,
+            149
+          ],
+          "x2": false
+        },
+        "defeat": {
+          "anchor": [
+            105,
+            189
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 196,
+          "frame_w": 219,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_mummy_moth_defeat_sheet.png",
+          "trim": [
+            4,
+            12,
+            180,
+            160
+          ],
+          "x2": false
+        },
+        "hurt": {
+          "anchor": [
+            118,
+            171
+          ],
+          "cols": 5,
+          "fps": 15,
+          "frame_h": 182,
+          "frame_w": 217,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": false,
+          "path": "assets/sprites/enemies/e2_mummy_moth_hurt_sheet.png",
+          "trim": [
+            22,
+            30,
+            192,
+            145
+          ],
+          "x2": false
+        },
+        "idle": {
+          "anchor": [
+            96,
+            154
+          ],
+          "cols": 5,
+          "fps": 12,
+          "frame_h": 162,
+          "frame_w": 178,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e2_mummy_moth_idle_sheet.png",
+          "trim": [
+            7,
+            6,
+            167,
+            153
+          ],
+          "x2": false
+        },
+        "walk": {
+          "anchor": [
+            103,
+            171
+          ],
+          "cols": 5,
+          "fps": 14,
+          "frame_h": 181,
+          "frame_w": 185,
+          "frames": 25,
+          "frames_used": 25,
+          "loop": true,
+          "path": "assets/sprites/enemies/e2_mummy_moth_walk_sheet.png",
+          "trim": [
+            6,
+            17,
+            175,
+            158
+          ],
+          "x2": false
+        }
+      },
+      "category": "enemy",
+      "expected_anims": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "facing": "right",
+      "format": 2,
+      "frame_h": 256,
+      "frame_w": 178,
+      "id": "e2_mummy_moth",
       "key_color": "#FF00FF",
       "kind": "sheet",
       "nominal_h": 256
