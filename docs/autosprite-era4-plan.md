@@ -8,10 +8,10 @@
 - Pose de inicio: la única pose que tiene cada personaje, **"Original"** (la referencia subida). Se usa como primer frame; si la animación debe cerrar en la misma pose, también como último frame.
 - Loop: idle, walk, attack, hurt y cast_power cierran en la pose inicial (`first_frame_pose_id` = `last_frame_pose_id`, `loop: true`). **defeat no tiene loop ni último frame** y termina quieta en el suelo.
 - `videoTier`: turbo (5 créditos por animación), `turboMode`: first_frame (se activa solo al usar una pose), 25 frames.
-- `frameSize`: 256 px en idle, walk y hurt; **512 px en attack, defeat y cast_power** (en la integración se reescalan para igualar al idle).
+- `frameSize`: **512 px en todas** (idle, walk, attack, hurt, defeat y cast_power). Los archivos se nombran con `_x2_` (`<id>_<anim>_x2_sheet.png`). En la integración las reescalo y recorto para que pesen en memoria lo mismo que antes y todas midan igual.
 - `raw_prompt`: false (la pose fija la orientación y el estilo de lado).
 - Sin sonido.
-- No se usa `pad_character` (en las Eras 2 y 3 la pose no arrastraba el relleno, así que no servía).
+- No se crean poses nuevas ni se usa `pad_character`: solo la pose "Original" que ya tiene cada personaje.
 - Coste: 36 animaciones x 5 = **180 créditos** más reintentos. Saldo ~2634.
 
 ## Personajes y pose usada
@@ -30,10 +30,10 @@
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `gear_gunner_idle` | Original | Original | sí | 256 |
-| `gear_gunner_walk` | Original | Original | sí | 256 |
+| `gear_gunner_idle` | Original | Original | sí  | 512 |
+| `gear_gunner_walk` | Original | Original | sí  | 512 |
 | `gear_gunner_attack` | Original | Original | sí | 512 |
-| `gear_gunner_hurt` | Original | Original | sí | 256 |
+| `gear_gunner_hurt` | Original | Original | sí  | 512 |
 | `gear_gunner_defeat` | Original | (sin último frame) | no | 512 |
 
 **`gear_gunner_idle`**
@@ -65,10 +65,10 @@ The worm collapses backward, the goggles slip off to one side and the rifle drop
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `cog_roach_idle` | Original | Original | sí | 256 |
-| `cog_roach_walk` | Original | Original | sí | 256 |
+| `cog_roach_idle` | Original | Original | sí  | 512 |
+| `cog_roach_walk` | Original | Original | sí  | 512 |
 | `cog_roach_attack` | Original | Original | sí | 512 |
-| `cog_roach_hurt` | Original | Original | sí | 256 |
+| `cog_roach_hurt` | Original | Original | sí  | 512 |
 | `cog_roach_defeat` | Original | (sin último frame) | no | 512 |
 
 **`cog_roach_idle`**
@@ -100,10 +100,10 @@ The roach tips over onto its back, the wrench clatters aside and a loose gear ro
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `boiler_tank_idle` | Original | Original | sí | 256 |
-| `boiler_tank_walk` | Original | Original | sí | 256 |
+| `boiler_tank_idle` | Original | Original | sí  | 512 |
+| `boiler_tank_walk` | Original | Original | sí  | 512 |
 | `boiler_tank_attack` | Original | Original | sí | 512 |
-| `boiler_tank_hurt` | Original | Original | sí | 256 |
+| `boiler_tank_hurt` | Original | Original | sí  | 512 |
 | `boiler_tank_defeat` | Original | (sin último frame) | no | 512 |
 
 **`boiler_tank_idle`**
@@ -135,10 +135,10 @@ The tank shudders, the chimney bends and the hatch pops open, steam escapes, the
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `clank_crab_idle` | Original | Original | sí | 256 |
-| `clank_crab_walk` | Original | Original | sí | 256 |
+| `clank_crab_idle` | Original | Original | sí  | 512 |
+| `clank_crab_walk` | Original | Original | sí  | 512 |
 | `clank_crab_attack` | Original | Original | sí | 512 |
-| `clank_crab_hurt` | Original | Original | sí | 256 |
+| `clank_crab_hurt` | Original | Original | sí  | 512 |
 | `clank_crab_defeat` | Original | (sin último frame) | no | 512 |
 
 **`clank_crab_idle`**
@@ -170,10 +170,10 @@ The crab tips onto its back, the claws drop open, a pipe bursts with steam, the 
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `balloon_bomber_idle` | Original | Original | sí | 256 |
-| `balloon_bomber_walk` | Original | Original | sí | 256 |
+| `balloon_bomber_idle` | Original | Original | sí  | 512 |
+| `balloon_bomber_walk` | Original | Original | sí  | 512 |
 | `balloon_bomber_attack` | Original | Original | sí | 512 |
-| `balloon_bomber_hurt` | Original | Original | sí | 256 |
+| `balloon_bomber_hurt` | Original | Original | sí  | 512 |
 | `balloon_bomber_defeat` | Original | (sin último frame) | no | 512 |
 
 **`balloon_bomber_idle`**
@@ -205,10 +205,10 @@ The balloon deflates and sinks, the basket tilts, the bomb rolls out, the worm s
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `spark_idle` | Original | Original | sí | 256 |
-| `spark_walk` | Original | Original | sí | 256 |
+| `spark_idle` | Original | Original | sí  | 512 |
+| `spark_walk` | Original | Original | sí  | 512 |
 | `spark_attack` | Original | Original | sí | 512 |
-| `spark_hurt` | Original | Original | sí | 256 |
+| `spark_hurt` | Original | Original | sí  | 512 |
 | `spark_defeat` | Original | (sin último frame) | no | 512 |
 
 **`spark_idle`**
@@ -240,10 +240,10 @@ The propellers sputter and stop, the lantern flickers out and the firefly falls 
 
 | Nombre | Primer frame | Último frame | Loop | frameSize |
 |---|---|---|---|---|
-| `queen_idle` | Original | Original | sí | 256 |
-| `queen_walk` | Original | Original | sí | 256 |
+| `queen_idle` | Original | Original | sí  | 512 |
+| `queen_walk` | Original | Original | sí  | 512 |
 | `queen_attack` | Original | Original | sí | 512 |
-| `queen_hurt` | Original | Original | sí | 256 |
+| `queen_hurt` | Original | Original | sí  | 512 |
 | `queen_defeat` | Original | (sin último frame) | no | 512 |
 | `queen_cast_power` | Original | Original | sí | 512 |
 
